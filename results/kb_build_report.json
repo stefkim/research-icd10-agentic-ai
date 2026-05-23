@@ -1,0 +1,23 @@
+{
+  "build_timestamp": "2026-04-22T16:03:57.256415",
+  "embedding_model": "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext",
+  "embedding_dimension": 768,
+  "chromadb_path": "chromadb",
+  "collections": {
+    "icd10": {
+      "collection": "icd10",
+      "status": "success",
+      "files_found": 1,
+      "files_processed": 1,
+      "files_failed": 0,
+      "chunks_total": 15498,
+      "chunks_upserted": 15498,
+      "duration_seconds": 174.18,
+      "errors": [],
+      "smoke_test": {
+        "status": "failed",
+        "error": "'EmbeddingModel' object has no attribute 'name'"
+      }
+    }
+  }
+}

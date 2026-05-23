@@ -1,0 +1,32 @@
+2026-04-23 22:57:09,141 [INFO] ICD10_Runner — Mode: infer
+2026-04-23 22:57:09,699 [INFO] ICD10_Runner — Loaded 19 records from data/cppt_test_set.json
+2026-04-23 22:57:13,059 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 22:57:21,891 [INFO] Agent.DocumentFinder — DocumentFinderAgent ready | llm=deepseek-v3.2 | embed=microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-23 22:57:21,892 [INFO] ICD10_Runner — DocumentFinderAgent ready | model=deepseek-v3.2
+2026-04-23 22:57:21,896 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=deepseek-v3.2 | model=deepseek/deepseek-v3.2
+2026-04-23 22:57:46,618 [INFO] Agent.ICD10Coder — [1/19] #96 | codes=['I11.9', 'I50.9'] | rag=True | ETA 445s
+2026-04-23 22:57:57,912 [INFO] Agent.ICD10Coder — [2/19] #23 | codes=['I35.2', 'I11.9'] | rag=True | ETA 306s
+2026-04-23 22:58:35,622 [INFO] Agent.ICD10Coder — [3/19] #10 | codes=['I50.9', 'N18.9', 'E11.9', 'K30', 'A15.0'] | rag=True | ETA 393s
+2026-04-23 22:59:04,911 [INFO] Agent.ICD10Coder — [4/19] #110 | codes=['I25.1', 'K21.9'] | rag=True | ETA 386s
+2026-04-23 22:59:22,802 [INFO] Agent.ICD10Coder — [5/19] #46 | codes=['I25.1', 'I50.1', 'I10'] | rag=True | ETA 339s
+2026-04-23 23:00:15,119 [INFO] Agent.ICD10Coder — [6/19] #42 | codes=['I25.1', 'E11.9', 'K21.9', 'I10'] | rag=True | ETA 375s
+2026-04-23 23:00:29,465 [INFO] Agent.ICD10Coder — [7/19] #39 | codes=['I50.9', 'K30', 'E11.9', 'R73.9', 'N19'] | rag=True | ETA 322s
+2026-04-23 23:00:39,871 [INFO] Agent.ICD10Coder — [8/19] #26 | codes=['I25.1'] | rag=True | ETA 272s
+2026-04-23 23:01:08,172 [INFO] Agent.ICD10Coder — [9/19] #22 | codes=['I25.110', 'I50.9', 'R07.4', 'R06.00', 'K30'] | rag=True | ETA 251s
+2026-04-23 23:01:48,417 [INFO] Agent.ICD10Coder — [10/19] #101 | codes=['I11.9'] | rag=True | ETA 240s
+2026-04-23 23:02:01,009 [INFO] Agent.ICD10Coder — [11/19] #82 | codes=['I25.1', 'I10'] | rag=True | ETA 203s
+2026-04-23 23:02:15,102 [INFO] Agent.ICD10Coder — [12/19] #20 | codes=['I25.1', 'I25.81', 'I73.9'] | rag=False | ETA 171s
+2026-04-23 23:02:31,238 [INFO] Agent.ICD10Coder — [13/19] #90 | codes=['I25.1', 'N18.9'] | rag=True | ETA 143s
+2026-04-23 23:03:20,174 [INFO] Agent.ICD10Coder — [14/19] #65 | codes=['I25.2', 'I11.9', 'I87.2'] | rag=True | ETA 128s
+2026-04-23 23:04:06,886 [INFO] Agent.ICD10Coder — [15/19] #12 | codes=['I50.9', 'I05.1', 'I33.0', 'E87.6', 'R20.8'] | rag=True | ETA 108s
+2026-04-23 23:04:28,295 [INFO] Agent.ICD10Coder — [16/19] #37 | codes=['I11.9', 'E11.9', 'K30', 'R06.0'] | rag=True | ETA 80s
+2026-04-23 23:05:06,439 [INFO] Agent.ICD10Coder — [17/19] #40 | codes=['I25.1', 'I50.9'] | rag=False | ETA 55s
+2026-04-23 23:05:17,962 [INFO] Agent.ICD10Coder — [18/19] #76 | codes=['I20.0', 'I25.1', 'I11.0', 'I10'] | rag=True | ETA 26s
+2026-04-23 23:06:22,340 [INFO] Agent.ICD10Coder — [19/19] #92 | codes=['I11.9'] | rag=False | ETA 0s
+2026-04-23 23:06:22,341 [INFO] Agent.ICD10Coder — Batch done: 19 records in 540.4s
+2026-04-23 23:06:22,351 [INFO] ICD10_Runner — Results saved → results/icd10_deepseek_v3.2.json
+2026-04-23 23:06:22,397 [INFO] Evaluator.ICD10 — Loading embedding model: 'microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext' on mps
+2026-04-23 23:06:31,449 [INFO] Evaluator.ICD10 — Evaluator ready | embed_dim=768
+2026-04-23 23:06:31,449 [INFO] Evaluator.ICD10 — Evaluating 19 records | run=deepseek-v3.2
+2026-04-23 23:06:32,642 [INFO] Evaluator.ICD10 — Report saved → results/icd10_deepseek_v3.2_eval.json
+2026-04-23 23:06:32,642 [INFO] ICD10_Runner — Evaluation report → results/icd10_deepseek_v3.2_eval.json

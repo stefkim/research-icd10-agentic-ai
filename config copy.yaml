@@ -1,0 +1,226 @@
+# =============================================================================
+# config.yaml — Global Configuration: BPJS Agentic AI System
+# Thesis: Designing an Agentic AI Framework for Insurance Setting
+# Author: Stefanus Hermawan — BINUS × UNPAD
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# GENERAL
+# ---------------------------------------------------------------------------
+project:
+  name: "BPJS Agentic AI — Kardiologi RSUD Gunung Jati"
+  random_seed: 42
+  log_level: "INFO"                  # DEBUG | INFO | WARNING | ERROR
+
+# ---------------------------------------------------------------------------
+# PATHS
+# ---------------------------------------------------------------------------
+paths:
+  data_dir: "data"
+  regulatory_docs_dir: "data/regulatory_docs"
+  kb_dir: "chromadb"                 # ChromaDB persistent storage
+  reference_data_dir: "reference_data"
+  results_dir: "results"
+  draft_claims_dir: "results/draft_claims"
+  analysis_dir: "analysis"
+  logs_dir: "logs"
+
+# ---------------------------------------------------------------------------
+# EMBEDDING MODEL
+# ---------------------------------------------------------------------------
+embedding:
+  # Change model_name to switch embedding models without touching any code
+  # Options tested:
+  #   "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext"  ← default (domain-specific)
+  #   "sentence-transformers/all-MiniLM-L6-v2"                         ← fast, general
+  #   "sentence-transformers/all-mpnet-base-v2"                         ← accurate, general
+  #   "intfloat/multilingual-e5-base"                                   ← multilingual (ID+EN)
+  #   "intfloat/multilingual-e5-large"                                  ← multilingual, larger
+  #   "firqaaa/indo-sentence-bert-base"                                  ← Indonesian BERT
+  model_name: "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext"
+  device: "auto"                     # "auto" | "cpu" | "cuda" | "mps"
+  batch_size: 32                     # Embedding batch size
+  normalize_embeddings: true         # L2 normalize for cosine similarity
+
+# ---------------------------------------------------------------------------
+# CHUNKING STRATEGY
+# ---------------------------------------------------------------------------
+chunking:
+  # Default settings (overridable per-collection)
+  default:
+    chunk_size: 512                  # Characters per chunk
+    chunk_overlap: 64                # Overlap between chunks
+    split_by: "sentence"             # "sentence" | "token" | "character"
+    min_chunk_size: 50               # Discard chunks shorter than this
+
+  # Per-collection overrides (merged with default)
+  per_collection:
+    icd10:
+      chunk_size: 256                # ICD entries are short; smaller chunks = better precision
+      chunk_overlap: 32
+      split_by: "character"
+
+    bpjs_regulations:
+      chunk_size: 768                # Regulatory text benefits from larger context
+      chunk_overlap: 128
+      split_by: "sentence"
+
+    inacbg:
+      chunk_size: 384
+      chunk_overlap: 64
+      split_by: "character"
+
+    hospital_sops:
+      chunk_size: 512
+      chunk_overlap: 80
+      split_by: "sentence"
+
+# ---------------------------------------------------------------------------
+# CHROMADB COLLECTIONS
+# ---------------------------------------------------------------------------
+# Each collection maps to one knowledge domain.
+# Add new collections here; build_knowledge_base.py will pick them up automatically.
+collections:
+  icd10:
+    name: "icd10"
+    description: "ICD-10 diagnosis and procedure codes with descriptions"
+    source_dir: "data/regulatory_docs/icd10"   # folder containing source PDFs/CSVs
+    source_extensions: [".pdf", ".csv", ".txt"]
+    distance_metric: "cosine"        # "cosine" | "l2" | "ip"
+
+  bpjs_regulations:
+    name: "bpjs_regulations"
+    description: "BPJS Kesehatan national regulations, peraturan, and keputusan"
+    source_dir: "data/regulatory_docs/bpjs_regulations"
+    source_extensions: [".pdf", ".txt"]
+    distance_metric: "cosine"
+
+  inacbg:
+    name: "inacbg"
+    description: "INA-CBG grouper manual, tariff schedules, and mapping tables"
+    source_dir: "data/regulatory_docs/inacbg"
+    source_extensions: [".pdf", ".csv", ".txt"]
+    distance_metric: "cosine"
+
+  hospital_sops:
+    name: "hospital_sops"
+    description: "Internal SOPs of RSUD Gunung Jati Cirebon — Cardiology Dept"
+    source_dir: "data/regulatory_docs/hospital_sops"
+    source_extensions: [".pdf", ".txt", ".docx"]
+    distance_metric: "cosine"
+
+# ---------------------------------------------------------------------------
+# RETRIEVAL (RAG)
+# ---------------------------------------------------------------------------
+retrieval:
+  top_k: 5                           # Number of chunks returned per query
+  score_threshold: 0.30              # Min similarity score (0–1, cosine); chunks below are discarded
+  include_metadata: true
+  rerank: false                      # Set true if you add a reranker later
+  rerank_model: null                 # e.g. "cross-encoder/ms-marco-MiniLM-L-6-v2"
+
+# ---------------------------------------------------------------------------
+# PDF EXTRACTION
+# ---------------------------------------------------------------------------
+pdf:
+  engine: "pdfplumber"               # "pdfplumber" | "pymupdf" | "pypdf2"
+  fallback_engine: "pypdf2"          # Used if primary engine fails
+  ocr_enabled: false                 # Set true for scanned PDFs (requires tesseract)
+  ocr_lang: "ind+eng"                # Tesseract language codes
+  extract_tables: true               # Attempt table extraction from PDFs
+  table_format: "text"               # "text" | "markdown"
+
+# ---------------------------------------------------------------------------
+# LLM MODEL REGISTRY
+# Tambah model baru di sini — tidak perlu ubah kode apapun.
+# api_key_env = nama environment variable yang menyimpan API key
+# ---------------------------------------------------------------------------
+llm:
+  temperature: 0.5        # Low for deterministic medical coding
+  max_tokens: 1024
+  timeout_seconds: 60
+
+  models:
+    # ── All models via OpenRouter (one endpoint, one API key) ──────────────
+    # Docs : https://openrouter.ai/models
+    # Key  : export OPENROUTER_API_KEY="sk-or-..."
+
+    gemma-4:
+      model:       "google/gemma-4-31b-it"
+      base_url:    "https://openrouter.ai/api/v1"
+      api_key_env: "OPENROUTER_API_KEY"
+
+    qwen-3.5:
+      model:       "qwen/qwen3.5-27b"
+      base_url:    "https://openrouter.ai/api/v1"
+      api_key_env: "OPENROUTER_API_KEY"
+
+    kimi-k2.5:
+      model:       "moonshotai/kimi-k2.5"
+      base_url:    "https://openrouter.ai/api/v1"
+      api_key_env: "OPENROUTER_API_KEY"
+
+    deepseek-v3.2:
+      model:       "deepseek/deepseek-v3.2"
+      base_url:    "https://openrouter.ai/api/v1"
+      api_key_env: "OPENROUTER_API_KEY"
+
+      
+
+    
+
+# ---------------------------------------------------------------------------
+# AGENTS
+# ---------------------------------------------------------------------------
+agents:
+  document_finder:
+    default_model: "gemma-4"   # model untuk LLM reasoning di Document Finder
+    top_k: 5                         # chunks per query
+
+  icd10_coder:
+    default_model: "gemma-4"   # alias dari MODEL_REGISTRY di agents/icd10_coder.py
+    top_k_context: 5                 # RAG chunks injected into prompt
+    collections_to_query: ["icd10"]
+    max_codes_per_patient: 6
+
+  inacbg_coder:
+    top_k_context: 5
+    collections_to_query: ["inacbg", "icd10"]
+
+  bpjs_compliance:
+    top_k_context: 5
+    collections_to_query: ["bpjs_regulations"]
+
+  hospital_compliance:
+    top_k_context: 5
+    collections_to_query: ["hospital_sops"]
+
+  claim_drafter:
+    top_k_context: 5
+    collections_to_query: ["bpjs_regulations", "hospital_sops"]
+
+# ---------------------------------------------------------------------------
+# EVALUATION
+# ---------------------------------------------------------------------------
+evaluation:
+  test_set_path: "data/cppt_test_set.json"
+  metrics:
+    icd10_ccr_target: 0.80           # Coding Concordance Rate target ≥ 80%
+    max_processing_time_minutes: 2   # Per-claim SLA
+    hallucination_rate_target: 0.05  # Max 5% unsourced facts in drafts
+  output_path: "results/evaluation_report.json"
+
+# ---------------------------------------------------------------------------
+# BUILD SETTINGS (for build_knowledge_base.py)
+# ---------------------------------------------------------------------------
+build:
+  force_rebuild: false               # true = drop & rebuild collection even if exists
+  show_progress: true
+  save_build_report: true
+  build_report_path: "results/kb_build_report.json"
+  verify_after_build: true           # Run a smoke-test query after each collection
+  smoke_test_queries:
+    icd10: "coronary artery disease"
+    bpjs_regulations: "syarat pengajuan klaim rawat jalan"
+    inacbg: "tarif INA-CBG jantung"
+    hospital_sops: "prosedur klaim BPJS poli jantung"

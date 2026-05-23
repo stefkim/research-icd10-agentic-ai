@@ -1,0 +1,35 @@
+# requirements.txt — BPJS Agentic AI Knowledge Base
+# Install: pip install -r requirements.txt
+
+# ── Core ──────────────────────────────────────────────────────────────────
+chromadb>=0.5.0
+sentence-transformers>=2.7.0
+torch>=2.0.0                        # CPU or CUDA, auto-detected
+transformers>=4.40.0
+pyyaml>=6.0
+
+# ── PDF extraction ────────────────────────────────────────────────────────
+pdfplumber>=0.11.0                  # Primary PDF engine
+pypdf>=4.0.0                        # Fallback PDF engine
+# pymupdf>=1.24.0                   # Optional: uncomment for PyMuPDF engine
+
+# ── DOCX support (hospital_sops may contain .docx) ───────────────────────
+python-docx>=1.1.0
+
+# ── Data handling ─────────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.26.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+tqdm>=4.66.0                        # Progress bars
+tabulate>=0.9.0                     # Pretty tables in reports
+
+# ── LangChain / LangGraph (for agent pipeline — later phases) ────────────
+# langchain>=0.2.0
+# langgraph>=0.1.0
+# langchain-community>=0.2.0
+
+# ── Stats analysis (for evaluation phase) ────────────────────────────────
+# scipy>=1.13.0
+# matplotlib>=3.9.0
+# scikit-learn>=1.5.0

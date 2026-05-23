@@ -1,0 +1,235 @@
+2026-04-23 10:17:36,721 [INFO] ICD10_Runner — Mode: infer
+2026-04-23 10:17:37,279 [INFO] ICD10_Runner — Loaded 19 records from data/cppt_test_set.json
+2026-04-23 10:17:40,661 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:40,971 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:17:40,972 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 10:17:40,974 [INFO] sentence_transformers.base.model — No modules.json found for microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext, initializing a new SentenceTransformer model.
+2026-04-23 10:17:41,313 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:41,626 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:17:42,042 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:42,444 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:42,491 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-23 10:17:42,830 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/model.safetensors "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:43,468 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:43,801 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:17:44,192 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:44,557 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:17:44,907 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:45,329 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:17:45,722 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:46,088 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:17:46,416 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:46,857 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:46,945 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 10:17:47,361 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:47,771 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:47,840 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-23 10:17:48,179 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:48,501 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:48,547 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-23 10:17:48,869 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:49,156 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:49,212 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 10:17:49,530 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:49,923 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 10:17:50,337 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:50,740 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 10:17:51,152 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:17:51,563 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext "HTTP/1.1 200 OK"
+2026-04-23 10:17:51,944 [INFO] Agent.DocumentFinder — DocumentFinderAgent ready | llm=gemma-4 | embed=microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-23 10:17:51,944 [INFO] ICD10_Runner — DocumentFinderAgent ready | model=gemma-4
+2026-04-23 10:17:51,948 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=gpt-5 | model=openai/gpt-5
+2026-04-23 10:17:53,810 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:18:00,745 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:18:24,460 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:18:28,014 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:18:44,021 [WARNING] Agent.ICD10Coder — JSON parse failed: '{\n  "diagnosis_codes": ["I50.9", "I11.9"],\n  "diagnosis_descriptions": [\n    "Heart failure, unspecified",\n    "Hypertensive heart disease without heart failure"\n  ],\n  "coding_notes": "CHF documented'
+2026-04-23 10:18:44,021 [INFO] Agent.ICD10Coder — [1/19] #96 | codes=[] | rag=True | ETA 937s
+2026-04-23 10:18:45,528 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:18:49,807 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:19:11,919 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:19:15,404 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:19:40,052 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:19:46,963 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:20:04,070 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:20:16,076 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:20:16,077 [INFO] Agent.ICD10Coder — [2/19] #23 | codes=[] | rag=True | ETA 1225s
+2026-04-23 10:20:17,587 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:20:27,109 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:20:48,934 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:20:52,811 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:21:33,568 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:21:47,102 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:22:07,381 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:22:19,388 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:22:19,389 [INFO] Agent.ICD10Coder — [3/19] #10 | codes=[] | rag=True | ETA 1426s
+2026-04-23 10:22:22,004 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:22:27,479 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:22:48,578 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:22:52,595 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:23:22,423 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:23:29,481 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:23:54,129 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:24:06,138 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:24:06,140 [INFO] Agent.ICD10Coder — [4/19] #110 | codes=[] | rag=True | ETA 1403s
+2026-04-23 10:24:07,385 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:24:13,518 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:24:45,324 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:24:49,862 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:25:19,877 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:25:26,632 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:25:40,558 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:25:52,567 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:25:52,568 [INFO] Agent.ICD10Coder — [5/19] #46 | codes=[] | rag=True | ETA 1346s
+2026-04-23 10:25:55,003 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:26:01,552 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:26:34,594 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:26:38,111 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:26:54,062 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:27:01,044 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:27:24,902 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:27:36,909 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:27:36,910 [INFO] Agent.ICD10Coder — [6/19] #42 | codes=[] | rag=True | ETA 1267s
+2026-04-23 10:27:39,629 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:27:48,260 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:28:11,805 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:28:15,394 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:28:45,494 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:28:52,387 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:29:18,881 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:29:30,883 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:29:30,883 [INFO] Agent.ICD10Coder — [7/19] #39 | codes=[] | rag=True | ETA 1198s
+2026-04-23 10:29:32,194 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:29:37,514 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:29:59,736 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:30:03,217 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:30:26,361 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:30:33,577 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:30:56,071 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:31:08,077 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:31:08,077 [INFO] Agent.ICD10Coder — [8/19] #26 | codes=[] | rag=True | ETA 1095s
+2026-04-23 10:31:09,126 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:31:18,645 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:31:43,169 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:31:47,768 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:32:08,474 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:32:15,371 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:33:16,918 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:33:28,926 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:33:28,927 [INFO] Agent.ICD10Coder — [9/19] #22 | codes=[] | rag=True | ETA 1041s
+2026-04-23 10:33:30,642 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:33:33,759 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:33:48,177 [INFO] Agent.ICD10Coder — [10/19] #101 | codes=['I11.9'] | rag=False | ETA 861s
+2026-04-23 10:33:49,532 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:33:53,315 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:34:07,920 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:34:11,436 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:34:30,014 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:34:36,838 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:34:55,044 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:35:07,055 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:35:07,056 [INFO] Agent.ICD10Coder — [11/19] #82 | codes=[] | rag=True | ETA 753s
+2026-04-23 10:35:08,476 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:35:13,291 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:35:25,987 [INFO] Agent.ICD10Coder — [12/19] #20 | codes=['I70.2', 'Z95.1'] | rag=True | ETA 615s
+2026-04-23 10:35:27,722 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:35:35,117 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:35:47,457 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:35:50,968 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:36:19,076 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:36:26,111 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:46:55,804 [INFO] openai._base_client — Retrying request to /chat/completions in 0.467234 seconds
+2026-04-23 10:46:57,341 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:47:15,877 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:47:27,883 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:47:27,884 [INFO] Agent.ICD10Coder — [13/19] #90 | codes=[] | rag=True | ETA 820s
+2026-04-23 10:47:30,336 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:47:38,579 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:48:06,101 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:48:09,699 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:48:59,099 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:49:05,913 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:49:31,156 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:49:43,157 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:49:43,158 [INFO] Agent.ICD10Coder — [14/19] #65 | codes=[] | rag=True | ETA 683s
+2026-04-23 10:49:45,418 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:49:50,664 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:50:13,067 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:50:16,526 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:50:49,153 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:50:56,326 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:51:34,972 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:51:46,975 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:51:46,976 [INFO] Agent.ICD10Coder — [15/19] #12 | codes=[] | rag=True | ETA 543s
+2026-04-23 10:51:48,766 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:51:57,859 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:52:19,306 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:52:22,726 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:52:51,924 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:52:58,944 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:53:20,084 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:53:32,088 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:53:32,089 [INFO] Agent.ICD10Coder — [16/19] #37 | codes=[] | rag=True | ETA 401s
+2026-04-23 10:53:33,649 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:53:39,167 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:53:59,194 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:54:02,673 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:54:26,315 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:54:33,209 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:55:01,913 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:55:13,918 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:55:13,919 [INFO] Agent.ICD10Coder — [17/19] #40 | codes=[] | rag=True | ETA 264s
+2026-04-23 10:55:15,638 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:55:29,044 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:55:51,024 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 10:55:54,455 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:56:32,444 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 10:56:39,418 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:57:06,159 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 10:57:18,164 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 10:57:18,165 [INFO] Agent.ICD10Coder — [18/19] #76 | codes=[] | rag=True | ETA 131s
+2026-04-23 10:57:19,442 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:57:33,501 [INFO] httpx — HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-23 10:57:49,217 [INFO] Agent.ICD10Coder — [19/19] #92 | codes=['I11.9'] | rag=False | ETA 0s
+2026-04-23 10:57:49,218 [INFO] Agent.ICD10Coder — Batch done: 19 records in 2397.3s
+2026-04-23 10:57:49,235 [INFO] ICD10_Runner — Results saved → results/icd10_gpt_5.json
+2026-04-23 10:57:49,286 [INFO] Evaluator.ICD10 — Loading embedding model: 'microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext' on mps
+2026-04-23 10:57:50,062 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:50,468 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:57:50,473 [INFO] sentence_transformers.base.model — No modules.json found for microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext, initializing a new SentenceTransformer model.
+2026-04-23 10:57:50,887 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:51,296 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:57:51,798 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:52,112 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:52,188 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-23 10:57:52,525 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/model.safetensors "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:53,142 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:53,454 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:57:53,846 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:54,172 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:57:54,563 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:55,001 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:57:55,335 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:55,691 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-23 10:57:56,108 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:56,520 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:56,581 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 10:57:56,924 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:57,333 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:57,404 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-23 10:57:57,750 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:58,156 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:58,223 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-23 10:57:58,576 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:58,973 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:59,048 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-23 10:57:59,371 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:57:59,734 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-23 10:58:00,140 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:58:00,502 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-23 10:58:01,026 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext "HTTP/1.1 307 Temporary Redirect"
+2026-04-23 10:58:01,438 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext "HTTP/1.1 200 OK"
+2026-04-23 10:58:01,692 [INFO] Evaluator.ICD10 — Evaluator ready | embed_dim=768
+2026-04-23 10:58:01,692 [INFO] Evaluator.ICD10 — Evaluating 19 records | run=gpt-5
+2026-04-23 10:58:01,868 [INFO] Evaluator.ICD10 — Report saved → results/icd10_gpt_5_eval.json
+2026-04-23 10:58:01,868 [INFO] ICD10_Runner — Evaluation report → results/icd10_gpt_5_eval.json

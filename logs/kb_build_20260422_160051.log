@@ -1,0 +1,74 @@
+2026-04-22 16:00:51,642 [INFO] KB_Builder — Log file: logs/kb_build_20260422_160051.log
+2026-04-22 16:00:51,642 [INFO] KB_Builder — ============================================================
+2026-04-22 16:00:51,642 [INFO] KB_Builder — BPJS Agentic AI — Knowledge Base Builder
+2026-04-22 16:00:51,642 [INFO] KB_Builder — Config: config.yaml
+2026-04-22 16:00:51,642 [INFO] KB_Builder — Embedding model: microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-22 16:00:51,642 [INFO] KB_Builder — ChromaDB path: chromadb
+2026-04-22 16:00:51,642 [INFO] KB_Builder — Force rebuild: False
+2026-04-22 16:00:51,642 [INFO] KB_Builder — Dry run: False
+2026-04-22 16:00:51,642 [INFO] KB_Builder — ============================================================
+2026-04-22 16:00:51,665 [INFO] KB_Builder — Loading embedding model: 'microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext' on mps
+2026-04-22 16:00:52,532 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:52,837 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 404 Not Found"
+2026-04-22 16:00:52,838 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-22 16:00:52,842 [INFO] sentence_transformers.base.model — No modules.json found for microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext, initializing a new SentenceTransformer model.
+2026-04-22 16:00:53,151 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:53,450 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 16:00:53,752 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:54,042 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:54,108 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 16:00:54,444 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/model.safetensors "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:55,005 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:55,398 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 16:00:55,721 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:56,118 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 16:00:56,527 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:56,933 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 16:00:57,345 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:57,756 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 16:00:58,124 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:58,457 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:58,527 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 16:00:58,840 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:59,122 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:59,181 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 16:00:59,499 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:59,841 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:00:59,904 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 16:01:00,312 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:01:00,722 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:01:00,759 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 16:01:01,116 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:01:01,418 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 16:01:01,710 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:01:02,053 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-22 16:01:02,404 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 16:01:02,777 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext "HTTP/1.1 200 OK"
+2026-04-22 16:01:02,992 [INFO] KB_Builder — Model loaded in 11.3s
+2026-04-22 16:01:02,993 [INFO] KB_Builder — Embedding dimension: 768
+2026-04-22 16:01:03,069 [INFO] KB_Builder — ============================================================
+2026-04-22 16:01:03,069 [INFO] KB_Builder — Collection: 'icd10'
+2026-04-22 16:01:03,069 [INFO] KB_Builder — Source dir: data/regulatory_docs/icd10
+2026-04-22 16:01:03,069 [INFO] KB_Builder — Chunking:   {'chunk_size': 256, 'chunk_overlap': 32, 'split_by': 'character', 'min_chunk_size': 50}
+2026-04-22 16:01:03,069 [INFO] KB_Builder — Found 1 file(s) to process.
+2026-04-22 16:01:03,071 [INFO] KB_Builder — Creating new collection: 'icd10' (metric=cosine)
+2026-04-22 16:01:03,078 [INFO] KB_Builder — Existing chunks in collection: 0
+2026-04-22 16:01:03,078 [INFO] KB_Builder —   Processing: ICD10_2010.pdf
+2026-04-22 16:02:16,435 [INFO] KB_Builder —     → 15498 chunks from 1999 pages
+2026-04-22 16:03:57,252 [INFO] KB_Builder — ✅  icd10: 1 files, 15498 chunks upserted (174.18s)
+2026-04-22 16:03:57,255 [INFO] KB_Builder — Running smoke test for 'icd10'…
+2026-04-22 16:03:57,256 [ERROR] KB_Builder —   Smoke test FAILED for icd10: 'EmbeddingModel' object has no attribute 'name'
+2026-04-22 16:03:57,256 [INFO] KB_Builder — 
+============================================================
+2026-04-22 16:03:57,256 [INFO] KB_Builder — BUILD SUMMARY
+2026-04-22 16:03:57,256 [INFO] KB_Builder — ============================================================
+2026-04-22 16:03:57,256 [INFO] KB_Builder — ✅ icd10                  | files=1/1 | chunks=15498 | 174.18s
+2026-04-22 16:03:57,256 [INFO] KB_Builder — 
+Total chunks indexed: 15498
+2026-04-22 16:03:57,256 [INFO] KB_Builder — 
+Build report saved: results/kb_build_report.json
+2026-04-22 16:03:57,257 [INFO] KB_Builder — 
+All collections in ChromaDB (1):
+2026-04-22 16:03:57,258 [INFO] KB_Builder —   • icd10                     (15498 chunks)
+2026-04-22 16:03:57,258 [INFO] KB_Builder — 
+✅  Knowledge base build complete.

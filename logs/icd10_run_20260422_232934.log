@@ -1,0 +1,160 @@
+2026-04-22 23:29:34,910 [INFO] ICD10_Runner — Mode: infer
+2026-04-22 23:29:35,675 [INFO] ICD10_Runner — Loaded 19 records from data/cppt_test_set.json
+2026-04-22 23:29:40,042 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:40,314 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:29:40,318 [INFO] sentence_transformers.base.model — No modules.json found for microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext, initializing a new SentenceTransformer model.
+2026-04-22 23:29:40,699 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:40,958 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:29:41,216 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:41,518 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:41,520 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-22 23:29:41,530 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 23:29:41,834 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/model.safetensors "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:42,440 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:42,747 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:29:43,056 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:43,360 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:29:43,667 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:43,976 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:29:44,283 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:44,692 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:29:44,999 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:45,307 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:45,320 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 23:29:45,613 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:45,921 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:45,934 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 23:29:46,191 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:46,453 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:46,464 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 23:29:46,724 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:47,048 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:47,062 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 23:29:47,319 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:47,662 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 23:29:47,969 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:48,275 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-22 23:29:48,547 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:29:48,812 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext "HTTP/1.1 200 OK"
+2026-04-22 23:29:49,043 [INFO] Agent.DocumentFinder — DocumentFinderAgent ready | llm=gemini-3 | embed=microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-22 23:29:49,043 [INFO] ICD10_Runner — DocumentFinderAgent ready | model=gemini-3
+2026-04-22 23:29:49,049 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=gemini-3 | model=gemini-3-flash-preview
+2026-04-22 23:29:59,643 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:30:14,737 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:30:14,741 [INFO] Agent.ICD10Coder — [1/19] #96 | codes=['I11.0', 'R00.1'] | rag=True | ETA 462s
+2026-04-22 23:30:31,496 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:30:53,177 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:30:53,180 [INFO] Agent.ICD10Coder — [2/19] #23 | codes=['I35.1', 'I11.9'] | rag=True | ETA 545s
+2026-04-22 23:31:04,662 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:31:05,833 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-04-22 23:31:05,834 [INFO] openai._base_client — Retrying request to /chat/completions in 0.498335 seconds
+2026-04-22 23:31:25,346 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:31:25,351 [INFO] Agent.ICD10Coder — [3/19] #10 | codes=['I50.0', 'N18.9', 'E11.9', 'A16.2', 'K30'] | rag=True | ETA 514s
+2026-04-22 23:31:49,614 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:32:13,934 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:32:13,937 [WARNING] Agent.ICD10Coder — JSON parse failed: '{\n  "diagnosis_codes": ["I25.1", "K21.9", "I10"],\n  "diagnosis_descriptions": [\n    "Atherosclerotic heart disease",\n    "Gastro-oesophageal reflux disease without oesophagitis",\n    "Essential (prima'
+2026-04-22 23:32:13,937 [INFO] Agent.ICD10Coder — [4/19] #110 | codes=[] | rag=True | ETA 543s
+2026-04-22 23:33:24,238 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:34:36,109 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:34:36,114 [INFO] Agent.ICD10Coder — [5/19] #46 | codes=['I25.1', 'I11.0', 'I50.1'] | rag=True | ETA 804s
+2026-04-22 23:34:52,089 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:35:34,633 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:35:34,638 [WARNING] Agent.ICD10Coder — JSON parse failed: '```json\n{\n  "diagnosis_codes": ["I25.1", "I11.9", "E11.9", "K21.9"],\n  "diagnosis_descriptions": [\n    "Atherosclerotic heart disease",\n    "Hypertensive heart disease without heart failure",\n    "Typ'
+2026-04-22 23:35:34,638 [INFO] Agent.ICD10Coder — [6/19] #42 | codes=[] | rag=True | ETA 749s
+2026-04-22 23:36:03,451 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:36:13,182 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:36:13,186 [INFO] Agent.ICD10Coder — [7/19] #39 | codes=['I50.0', 'N19', 'E11.9', 'K30', 'R73.9'] | rag=True | ETA 659s
+2026-04-22 23:36:35,010 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:36:50,758 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:36:50,763 [INFO] Agent.ICD10Coder — [8/19] #26 | codes=['I25.1', 'I20.8'] | rag=True | ETA 580s
+2026-04-22 23:37:02,020 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:37:11,851 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:37:11,854 [INFO] Agent.ICD10Coder — [9/19] #22 | codes=['I21.3', 'J81', 'I50.0', 'I25.1', 'K30'] | rag=True | ETA 492s
+2026-04-22 23:37:43,093 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:37:52,809 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:37:52,812 [INFO] Agent.ICD10Coder — [10/19] #101 | codes=['I25.1', 'I11.9'] | rag=True | ETA 435s
+2026-04-22 23:37:59,362 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:38:23,229 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:38:23,232 [WARNING] Agent.ICD10Coder — JSON parse failed: '4-I51.9) = I11. But CAD (I20-I25) is *not* automatically linked to I11 unless specified.\n        *However*, in BPJS Kesehatan practice (Indonesian context), coders often use I11.9 for hypertension in '
+2026-04-22 23:38:23,233 [INFO] Agent.ICD10Coder — [11/19] #82 | codes=[] | rag=True | ETA 374s
+2026-04-22 23:38:50,457 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:40:32,033 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:40:32,038 [WARNING] Agent.ICD10Coder — JSON parse failed: '```json\n{\n  "diagnosis_codes": ["I73.9", "Z95.1", "R07.4", "R42"],\n  "diagnosis_descriptions": [\n    "Peripheral vascular disease, unspecified",\n    "Presence of aortocoronary bypass graft",\n    "Ches'
+2026-04-22 23:40:32,039 [INFO] Agent.ICD10Coder — [12/19] #20 | codes=[] | rag=True | ETA 375s
+2026-04-22 23:40:44,424 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:40:50,361 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:40:50,364 [INFO] Agent.ICD10Coder — [13/19] #90 | codes=['I25.1', 'I20.9', 'N19'] | rag=True | ETA 305s
+2026-04-22 23:40:52,159 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-04-22 23:40:52,161 [INFO] openai._base_client — Retrying request to /chat/completions in 0.409605 seconds
+2026-04-22 23:41:19,911 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:41:45,654 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:41:45,658 [WARNING] Agent.ICD10Coder — JSON parse failed: '{\n  "diagnosis_codes": ["I25.1", "I20.9", "I11.9", "I87.2", "I25.8"],\n  "diagnosis_descriptions": [\n    "Atherosclerotic heart disease",\n    "Angina pectoris, unspecified",\n    "Hypertensive heart dis'
+2026-04-22 23:41:45,658 [INFO] Agent.ICD10Coder — [14/19] #65 | codes=[] | rag=True | ETA 256s
+2026-04-22 23:42:05,090 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:42:22,414 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-04-22 23:42:22,416 [INFO] openai._base_client — Retrying request to /chat/completions in 0.457187 seconds
+2026-04-22 23:42:41,458 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:42:41,463 [INFO] Agent.ICD10Coder — [15/19] #12 | codes=['I50.9', 'I34.0', 'I33.0', 'E87.6', 'R20.1'] | rag=True | ETA 206s
+2026-04-22 23:42:43,610 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-04-22 23:42:43,612 [INFO] openai._base_client — Retrying request to /chat/completions in 0.441493 seconds
+2026-04-22 23:43:07,774 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:43:25,591 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:43:25,596 [INFO] Agent.ICD10Coder — [16/19] #37 | codes=['I11.9', 'E11.9', 'R06.0', 'K30'] | rag=True | ETA 153s
+2026-04-22 23:44:16,176 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:44:39,315 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-04-22 23:44:39,317 [INFO] openai._base_client — Retrying request to /chat/completions in 0.444491 seconds
+2026-04-22 23:44:55,339 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:44:55,342 [WARNING] Agent.ICD10Coder — JSON parse failed: 'Congestive heart failure)\n        3. I10 (Hypertension - Essential primary hypertension)\n\n    *   *Wait, let\'s look at the "REQUIRED JSON OUTPUT" one more time.*\n        The example provided in the pr'
+2026-04-22 23:44:55,343 [INFO] Agent.ICD10Coder — [17/19] #40 | codes=[] | rag=True | ETA 107s
+2026-04-22 23:45:06,906 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:45:14,211 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-04-22 23:45:14,211 [INFO] openai._base_client — Retrying request to /chat/completions in 0.451365 seconds
+2026-04-22 23:45:21,559 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:45:21,563 [INFO] Agent.ICD10Coder — [18/19] #76 | codes=['I20.0', 'I25.1', 'I11.0'] | rag=True | ETA 52s
+2026-04-22 23:45:39,266 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:45:42,989 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-04-22 23:45:42,991 [INFO] openai._base_client — Retrying request to /chat/completions in 0.416989 seconds
+2026-04-22 23:45:57,592 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 23:45:57,596 [INFO] Agent.ICD10Coder — [19/19] #92 | codes=['I11.9', 'R00.1'] | rag=True | ETA 0s
+2026-04-22 23:45:57,596 [INFO] Agent.ICD10Coder — Batch done: 19 records in 968.5s
+2026-04-22 23:45:57,605 [INFO] ICD10_Runner — Results saved → results/icd10_gemini_3.json
+2026-04-22 23:45:57,653 [INFO] Evaluator.ICD10 — Loading embedding model: 'microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext' on mps
+2026-04-22 23:45:58,001 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:45:58,308 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/modules.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:45:58,312 [INFO] sentence_transformers.base.model — No modules.json found for microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext, initializing a new SentenceTransformer model.
+2026-04-22 23:45:58,571 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:45:58,923 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:45:59,231 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:45:59,537 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:45:59,550 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 23:45:59,810 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/model.safetensors "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:00,459 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:00,766 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:46:01,024 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:01,294 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:46:01,585 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:01,859 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:46:02,200 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:02,507 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 23:46:02,773 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:03,045 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:03,056 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 23:46:03,316 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:03,586 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:03,597 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 23:46:03,850 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:04,110 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:04,123 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/config.json "HTTP/1.1 200 OK"
+2026-04-22 23:46:04,380 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:04,656 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:04,668 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/e1354b7a3a09615f6aba48dfad4b7a613eef7062/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 23:46:04,926 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:05,197 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 23:46:05,477 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:05,735 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-22 23:46:06,093 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 23:46:06,398 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext "HTTP/1.1 200 OK"
+2026-04-22 23:46:06,541 [INFO] Evaluator.ICD10 — Evaluator ready | embed_dim=768
+2026-04-22 23:46:06,541 [INFO] Evaluator.ICD10 — Evaluating 19 records | run=gemini-3
+2026-04-22 23:46:08,142 [INFO] Evaluator.ICD10 — Report saved → results/icd10_gemini_3_eval.json
+2026-04-22 23:46:08,142 [INFO] ICD10_Runner — Evaluation report → results/icd10_gemini_3_eval.json

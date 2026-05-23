@@ -1,0 +1,8 @@
+2026-04-25 23:12:20,161 [INFO] ICD10_Runner — Mode: evaluate
+2026-04-25 23:12:24,217 [INFO] ICD10_Runner — Loaded 108 results from results/icd10_deepseek_v3.2.json
+2026-04-25 23:12:24,243 [INFO] Evaluator.ICD10 — Loading embedding model: 'microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext' on mps
+2026-04-25 23:12:24,884 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 23:12:34,157 [INFO] Evaluator.ICD10 — Evaluator ready | embed_dim=768
+2026-04-25 23:12:34,158 [INFO] Evaluator.ICD10 — Evaluating 108 records | run=deepseek-v3.2
+2026-04-25 23:12:39,816 [INFO] Evaluator.ICD10 — Report saved → results/icd10_deepseek_v3.2_eval.json
+2026-04-25 23:12:39,816 [INFO] ICD10_Runner — Evaluation report → results/icd10_deepseek_v3.2_eval.json

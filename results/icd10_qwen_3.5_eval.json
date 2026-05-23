@@ -1,0 +1,5836 @@
+{
+  "run_label": "qwen-3.5",
+  "eval_timestamp": "2026-04-26T04:50:00.726418",
+  "model": "qwen/qwen3.5-27b",
+  "model_alias": "qwen-3.5",
+  "summary": {
+    "run_label": "qwen-3.5",
+    "total_records": 108,
+    "valid_records": 107,
+    "error_records": 1,
+    "metrics": {
+      "CCR_exact": 0.2336,
+      "CCR_partial": 0.6131,
+      "CCR_any": 0.8505,
+      "BLEU4": 0.399,
+      "semantic_sim": 0.9661
+    },
+    "target": {
+      "CCR_target": 0.8,
+      "CCR_met": false
+    },
+    "token_usage": {
+      "total_input": 47820,
+      "total_output": 787085,
+      "avg_latency_ms": 85348.3738
+    },
+    "rag": {
+      "rag_enabled": true,
+      "records_with_rag": 103,
+      "avg_chunks_retrieved": 5.0
+    },
+    "distribution": {
+      "1.00": {
+        "count": 37,
+        "pct": 34.6
+      },
+      "0.50-0.99": {
+        "count": 46,
+        "pct": 43.0
+      },
+      "0.01-0.49": {
+        "count": 8,
+        "pct": 7.5
+      },
+      "0.00": {
+        "count": 16,
+        "pct": 15.0
+      }
+    }
+  },
+  "per_record": [
+    {
+      "no": 6,
+      "gender": "Laki-Laki",
+      "usia": 43,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I21.1",
+        "I44.0",
+        "I50.0"
+      ],
+      "gt_descs": [
+        "Acute transmural myocardial infarction of inferior wall",
+        "Atrioventricular block, first degree",
+        "Congestive heart failure"
+      ],
+      "pred_codes": [
+        "I21.1",
+        "I44.0",
+        "I50.9",
+        "E11.9",
+        "Z95.5"
+      ],
+      "pred_descs": [
+        "Acute transmural myocardial infarction of inferior wall",
+        "Atrioventricular block, first degree",
+        "Heart failure, unspecified",
+        "Type 2 diabetes mellitus without complications",
+        "Presence of coronary angioplasty implant and graft"
+      ],
+      "coding_notes": "Primary diagnosis STEMI inferior (I21.1) per clinical note. AV block (I44.0), CHF (I50.9), DM T2 (E11.9), and status post PCI (Z95.5) coded as comorbidities per source documents.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 5,
+        "matched": [
+          "I21.1",
+          "I44.0"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "E11.9",
+          "I50.9",
+          "Z95.5"
+        ]
+      },
+      "bleu4": 0.2136,
+      "semantic_sim": 0.9687,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 582,
+        "output_tokens": 2789,
+        "latency_ms": 30293
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 7,
+      "gender": "Perempuan",
+      "usia": 65,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I50.0",
+        "I49.3"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Congestive heart failure",
+        "Ventricular premature depolarization"
+      ],
+      "pred_codes": [
+        "I50.1",
+        "I25.1",
+        "R00.1",
+        "I49.3",
+        "Z95.82"
+      ],
+      "pred_descs": [
+        "Left ventricular failure",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Bradycardia, unspecified",
+        "Ventricular extrasystoles",
+        "Presence of coronary artery stent"
+      ],
+      "coding_notes": "Codes selected based on Source Documents: CHF EF 37% mapped to I50.1, CAD to I25.1, HR 39 bpm to R00.1, VES to I49.3, s/p PCI to Z95.82. Ranked by clinical significance (Heart Failure > CAD > Symptomatic Bradycardia > Arrhythmia > Device Status).",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 5,
+        "matched": [
+          "I25.1",
+          "I49.3"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I50.1",
+          "R00.1",
+          "Z95.82"
+        ]
+      },
+      "bleu4": 0.127,
+      "semantic_sim": 0.9386,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 580,
+        "output_tokens": 4487,
+        "latency_ms": 51505
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 8,
+      "gender": "Laki-Laki",
+      "usia": 55,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "R19.0"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hematochezia"
+      ],
+      "coding_notes": "I25.1 assigned for CAD cto LAD per source document mapping. R19.0 assigned for Hematoschezia per source document mapping. Hypertension excluded as diagnosis not explicitly stated by physician despite elevated BP.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "R19.0"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9332,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 402,
+        "output_tokens": 3456,
+        "latency_ms": 38088
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 10,
+      "gender": "Laki-Laki",
+      "usia": 50,
+      "kelompok": "Umum",
+      "gt_codes": [
+        "E11.9",
+        "K30",
+        "I50.0"
+      ],
+      "gt_descs": [
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Dyspepsia",
+        "Congestive heart failure"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "N18.9",
+        "E11.9",
+        "A15.9",
+        "K30"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Chronic kidney disease, unspecified",
+        "Type 2 diabetes mellitus without complications",
+        "Tuberculosis of respiratory system, unspecified",
+        "Functional dyspepsia"
+      ],
+      "coding_notes": "Primary cardiac diagnosis (CHF) prioritized based on dyspnea complaint. Comorbidities (CKD, DM, TB, Dyspepsia) coded as secondary per explicit physician documentation and provided ICD-10 reference snippets.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 5,
+        "matched": [
+          "E11.9",
+          "K30"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "A15.9",
+          "I50.9",
+          "N18.9"
+        ]
+      },
+      "bleu4": 0.127,
+      "semantic_sim": 0.9656,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 482,
+        "output_tokens": 2926,
+        "latency_ms": 36278
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 12,
+      "gender": "Laki-Laki",
+      "usia": 35,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I34.0",
+        "E87.6"
+      ],
+      "gt_descs": [
+        "Mitral (valve) insufficiency",
+        "Hypokalaemia"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "I38.0",
+        "I34.0",
+        "E86.1",
+        "R20.2"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Infective endocarditis, unspecified",
+        "Nonrheumatic mitral (valve) insufficiency [regurgitation]",
+        "Hypokalemia",
+        "Hypoesthesia of skin"
+      ],
+      "coding_notes": "Primary diagnosis I50.9 selected for acute decompensated heart failure presentation. I38.0 coded for suspected IE as confirmed per inpatient billing guidelines. I34.0 for underlying valvular pathology. E86.1 and R20.2 included as secondary comorbidities and symptoms.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 5,
+        "matched": [
+          "I34.0"
+        ],
+        "missed": [
+          "E87.6"
+        ],
+        "extra": [
+          "E86.1",
+          "I38.0",
+          "I50.9",
+          "R20.2"
+        ]
+      },
+      "bleu4": 0.1068,
+      "semantic_sim": 0.9511,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 557,
+        "output_tokens": 3798,
+        "latency_ms": 40370
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 13,
+      "gender": "Laki-Laki",
+      "usia": 58,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E87.6",
+        "I50.0",
+        "I10",
+        "E87.6",
+        "I49.3"
+      ],
+      "gt_descs": [
+        "Hypokalaemia",
+        "Congestive heart failure",
+        "Essential (primary) hypertension",
+        "Hypokalaemia",
+        "Ventricular premature depolarization"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "I10",
+        "I49.3",
+        "E83.4"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Essential (primary) hypertension",
+        "Ventricular extrasystoles",
+        "Hypokalaemia"
+      ],
+      "coding_notes": "Primary diagnosis I50.9 (CHF) prioritized based on chief complaints (sesak, cepat cape). I10 (Hipertensi) and I49.3 (VES) coded as comorbidities. E83.4 (Hipokalemia) included once despite duplicate entry. Codes mapped strictly to provided reference knowledge base.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 4,
+        "matched": [
+          "I10",
+          "I49.3"
+        ],
+        "missed": [
+          "E87.6",
+          "I50.0"
+        ],
+        "extra": [
+          "E83.4",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.1479,
+      "semantic_sim": 0.9798,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 455,
+        "output_tokens": 4069,
+        "latency_ms": 59035
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 14,
+      "gender": "Laki-Laki",
+      "usia": 61,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "J44.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Chronic obstructive pulmonary disease, unspecified"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "J44.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery without angina pectoris",
+        "Chronic obstructive pulmonary disease, unspecified"
+      ],
+      "coding_notes": "I25.1 selected for ASHD pasca cag per KB mapping (truncated to 4-char ICD-10 standard). J44.9 selected for PPOK per KB mapping. Hypertension (I11.9) excluded as BP 117/74 is normotensive and not diagnosed.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1",
+          "J44.9"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9679,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 411,
+        "output_tokens": 7312,
+        "latency_ms": 84168
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 16,
+      "gender": "Laki-Laki",
+      "usia": 70,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "E11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Non-insulin-dependent diabetes mellitus without complications"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "E11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Type 2 diabetes mellitus without complications"
+      ],
+      "coding_notes": "CAD mapped to I25.1 (4-char standard for BPJS) based on KB I25.10; DM mapped to E11.9 per KB for elderly patient (70yo) without specified complications.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "E11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9701,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 391,
+        "output_tokens": 5548,
+        "latency_ms": 62973
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 17,
+      "gender": "Perempuan",
+      "usia": 47,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I20.0"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Unstable angina"
+      ],
+      "pred_codes": [
+        "I20.0",
+        "I50.9",
+        "I25.1"
+      ],
+      "pred_descs": [
+        "Unstable angina",
+        "Heart failure, unspecified",
+        "Atherosclerotic heart disease of native coronary artery"
+      ],
+      "coding_notes": "Principal diagnosis I20.0 assigned for UAP High Risk with persistent pain (ACS presentation) per source clinical note. I50.9 and I25.1 coded as secondary comorbidities for CHF and CAD respectively per BPJS cardiology guidelines.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I20.0",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.3467,
+      "semantic_sim": 0.9653,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 468,
+        "output_tokens": 4648,
+        "latency_ms": 49437
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 18,
+      "gender": "Laki-Laki",
+      "usia": 48,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "Z09.8",
+        "E11.9",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Follow-up examination after other treatment for other conditions",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I35.0",
+        "Z95.5",
+        "E11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Nonrheumatic aortic (valve) stenosis",
+        "Presence of coronary angioplasty implant and graft",
+        "Type 2 diabetes mellitus without complications"
+      ],
+      "coding_notes": "Primary diagnosis 'cad' mapped to I25.1 (Atherosclerotic heart disease) per Source Document I25.10 truncated to 4-char rule. Secondary 'as moderate' mapped to I35.0. 'Pasca pci' mapped to Z95.5. 'dm' in adult mapped to E11.9. Ranked by clinical significance: CAD > Valve Disease > History of PCI > Comorbidity.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "E11.9",
+          "I25.1"
+        ],
+        "missed": [
+          "Z09.8"
+        ],
+        "extra": [
+          "I35.0",
+          "Z95.5"
+        ]
+      },
+      "bleu4": 0.19,
+      "semantic_sim": 0.9552,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 491,
+        "output_tokens": 7782,
+        "latency_ms": 81841
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 19,
+      "gender": "Laki-Laki",
+      "usia": 60,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.0"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease with (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I11.0"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease with heart failure"
+      ],
+      "coding_notes": "Physician documented HHD and CHF. Per ICD-10 guidelines and provided source knowledge, combination code I11.0 is used when hypertensive heart disease is accompanied by heart failure, which is more specific than coding hypertension and heart failure separately.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [
+          "I11.0"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9901,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 403,
+        "output_tokens": 4636,
+        "latency_ms": 51745
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 20,
+      "gender": "Perempuan",
+      "usia": 62,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I73.9"
+      ],
+      "gt_descs": [
+        "Peripheral vascular disease, unspecified"
+      ],
+      "pred_codes": [
+        "I73.9",
+        "Z95.1"
+      ],
+      "pred_descs": [
+        "Peripheral vascular disease, unspecified",
+        "Presence of aortocoronary bypass graft"
+      ],
+      "coding_notes": "PAD mapped to I73.9 per source document. PASCA CABG mapped to Z95.1 indicating history of graft. Ranked by active disease over status.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [
+          "I73.9"
+        ],
+        "missed": [],
+        "extra": [
+          "Z95.1"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9672,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 427,
+        "output_tokens": 3751,
+        "latency_ms": 47228
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 21,
+      "gender": "Perempuan",
+      "usia": 72,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I48",
+        "I50.0",
+        "E11.9",
+        "J91",
+        "I10",
+        "I36.1"
+      ],
+      "gt_descs": [
+        "Atrial fibrillation and flutter",
+        "Congestive heart failure",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Pleural effusion in conditions classified elsewhere",
+        "Essential (primary) hypertension",
+        "Nonrheumatic tricuspid (valve) insufficiency"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "I48.9",
+        "I10",
+        "E11.9",
+        "N18.9",
+        "J90"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Atrial fibrillation, unspecified",
+        "Essential hypertension",
+        "Type 2 diabetes mellitus without complications",
+        "Chronic kidney disease, unspecified",
+        "Pleural effusion, not elsewhere classified"
+      ],
+      "coding_notes": "Mapped using provided BPJS source documents. Ranked by clinical significance for cardiology claim (HF and AF primary). TR (I36.3) excluded to adhere to maximum 6 code limit.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.3333,
+        "any": 1.0,
+        "n_gt": 6,
+        "n_pred": 6,
+        "matched": [
+          "E11.9",
+          "I10"
+        ],
+        "missed": [
+          "I36.1",
+          "I48",
+          "I50.0",
+          "J91"
+        ],
+        "extra": [
+          "I48.9",
+          "I50.9",
+          "J90",
+          "N18.9"
+        ]
+      },
+      "bleu4": 0.0965,
+      "semantic_sim": 0.9638,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 536,
+        "output_tokens": 3845,
+        "latency_ms": 40683
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 22,
+      "gender": "Perempuan",
+      "usia": 78,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "J81",
+        "I25.1",
+        "I50.0",
+        "K30"
+      ],
+      "gt_descs": [
+        "Pulmonary oedema",
+        "Atherosclerotic heart disease",
+        "Congestive heart failure",
+        "Dyspepsia"
+      ],
+      "pred_codes": [
+        "I21.9",
+        "I25.10",
+        "I50.9",
+        "K30"
+      ],
+      "pred_descs": [
+        "Acute myocardial infarction, unspecified",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Heart failure, unspecified",
+        "Dyspepsia"
+      ],
+      "coding_notes": "Codes selected based on provided reference documents. Ranked by clinical significance: Acute MI suspicion (I21.9) prioritized over underlying CAD (I25.10) and Heart Failure (I50.9). Dyspepsia (K30) included as documented comorbidity.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.25,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 4,
+        "matched": [
+          "K30"
+        ],
+        "missed": [
+          "I25.1",
+          "I50.0",
+          "J81"
+        ],
+        "extra": [
+          "I21.9",
+          "I25.10",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.1597,
+      "semantic_sim": 0.9615,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 511,
+        "output_tokens": 4779,
+        "latency_ms": 51643
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 23,
+      "gender": "Perempuan",
+      "usia": 68,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I35.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Aortic (valve) insufficiency",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I11.9",
+        "I35.2"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure",
+        "Nonrheumatic aortic (valve) insufficiency [regurgitation]"
+      ],
+      "coding_notes": "HHD coded as I11.9 based on hypertension (BP 185/79) and heart disease diagnosis without documented heart failure. AR coded as I35.2 representing Aortic Regurgitation consistent with cardiology claim context.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9"
+        ],
+        "missed": [
+          "I35.1"
+        ],
+        "extra": [
+          "I35.2"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9862,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 448,
+        "output_tokens": 4551,
+        "latency_ms": 48901
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 24,
+      "gender": "Laki-Laki",
+      "usia": 60,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I20.9",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Angina pectoris, unspecified",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I20.9",
+        "I70.2"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Angina pectoris, unspecified",
+        "Atherosclerosis of arteries of lower extremities"
+      ],
+      "coding_notes": "CAD mapped to I25.1 per 4-character rule (Source I25.10). APS mapped to I20.9 (Angina) based on chest pain and CAD context per source note. Iliac stenosis mapped to I70.2. Hypertension (I11.9) excluded as BP 130/67 is normal.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I20.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "I70.2"
+        ]
+      },
+      "bleu4": 0.3467,
+      "semantic_sim": 0.9666,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 545,
+        "output_tokens": 5445,
+        "latency_ms": 56758
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 25,
+      "gender": "Perempuan",
+      "usia": 50,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I05.1"
+      ],
+      "gt_descs": [
+        "Rheumatic mitral insufficiency"
+      ],
+      "pred_codes": [
+        "I48.9",
+        "I34.0"
+      ],
+      "pred_descs": [
+        "Atrial fibrillation, unspecified",
+        "Nonrheumatic mitral valve insufficiency"
+      ],
+      "coding_notes": "AFVR mapped to I48.9 based on source document interpretation for unspecified atrial fibrillation. MR mapped to I34.0 for nonrheumatic mitral valve insufficiency. Codes ranked by clinical significance regarding patient symptoms (palpitations).",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [],
+        "missed": [
+          "I05.1"
+        ],
+        "extra": [
+          "I34.0",
+          "I48.9"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9462,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 440,
+        "output_tokens": 2796,
+        "latency_ms": 32960
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 26,
+      "gender": "Perempuan",
+      "usia": 48,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I20.9",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Angina pectoris, unspecified",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I20.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Angina pectoris, unspecified"
+      ],
+      "coding_notes": "Mapped CAD 2VD to I25.1 and APS CCS II to I20.9 based on source documents. CAD ranked as primary diagnosis due to clinical significance over angina manifestation.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I20.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 0.7071,
+      "semantic_sim": 0.9773,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 442,
+        "output_tokens": 5675,
+        "latency_ms": 60882
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 27,
+      "gender": "Laki-Laki",
+      "usia": 62,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "J45.9",
+        "I25.1",
+        "E11.9",
+        "I77.9"
+      ],
+      "gt_descs": [
+        "Asthma, unspecified",
+        "Atherosclerotic heart disease",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Disorder of arteries and arterioles, unspecified"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "E11.9",
+        "I70.2",
+        "J45.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Type 2 diabetes mellitus without complications",
+        "Atherosclerosis of native arteries of the extremities",
+        "Asthma, unspecified"
+      ],
+      "coding_notes": "Codes selected based on explicit physician diagnoses mapped to provided ICD-10 reference snippets. Ranked by clinical significance for cardiology claims (CAD primary, followed by DM2, PAD, Asthma).",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.75,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 4,
+        "matched": [
+          "E11.9",
+          "I25.1",
+          "J45.9"
+        ],
+        "missed": [
+          "I77.9"
+        ],
+        "extra": [
+          "I70.2"
+        ]
+      },
+      "bleu4": 0.3536,
+      "semantic_sim": 0.974,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 469,
+        "output_tokens": 4012,
+        "latency_ms": 42165
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 28,
+      "gender": "Perempuan",
+      "usia": 70,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "I42.9",
+        "I10"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Cardiomyopathy, unspecified",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "I42.9",
+        "I10"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Cardiomyopathy, unspecified",
+        "Essential (primary) hypertension"
+      ],
+      "coding_notes": "CHF EF 30% coded as I50.9 (Heart failure) as primary condition. Cardiomyopathy (I42.9) included as underlying etiology specified by physician. Hypertension (I10) coded as comorbidity; I11.0 not used as cardiomyopathy is the specified cause of heart failure.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "I10",
+          "I42.9"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.5503,
+      "semantic_sim": 0.9948,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 284,
+        "output_tokens": 16219,
+        "latency_ms": 92541
+      },
+      "rag_context_used": false,
+      "rag_chunks_n": 5,
+      "rag_confidence": null
+    },
+    {
+      "no": 29,
+      "gender": "Laki-Laki",
+      "usia": 68,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "Z09.8",
+        "I25.1",
+        "N18.5",
+        "I87.2",
+        "E79.0",
+        "I77.9"
+      ],
+      "gt_descs": [
+        "Follow-up examination after other treatment for other conditions",
+        "Atherosclerotic heart disease",
+        "Chronic kidney disease, stage 5",
+        "Venous insufficiency (chronic) (peripheral)",
+        "Hyperuricaemia without signs of inflammatory arthritis and tophaceous disease",
+        "Disorder of arteries and arterioles, unspecified"
+      ],
+      "pred_codes": [
+        "Z95.8",
+        "I25.1",
+        "N18.9",
+        "I70.2",
+        "I87.2",
+        "E79.0"
+      ],
+      "pred_descs": [
+        "Presence of coronary artery stent",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Chronic kidney disease, unspecified",
+        "Atherosclerosis of native arteries of the extremities",
+        "Venous insufficiency (chronic) (peripheral) unspecified",
+        "Hyperuricemia without signs of inflammatory arthritis and tophaceous disease"
+      ],
+      "coding_notes": "Primary diagnosis coded as s/p PCI (Z95.8) per physician designation. CAD (I25.1) listed as underlying condition. Comorbidities (CKD, PAD, CVI, Hyperuricemia) ranked by vascular and metabolic significance. Susp PPOK excluded to adhere to max 6 codes limit.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 6,
+        "n_pred": 6,
+        "matched": [
+          "E79.0",
+          "I25.1",
+          "I87.2"
+        ],
+        "missed": [
+          "I77.9",
+          "N18.5",
+          "Z09.8"
+        ],
+        "extra": [
+          "I70.2",
+          "N18.9",
+          "Z95.8"
+        ]
+      },
+      "bleu4": 0.1797,
+      "semantic_sim": 0.9653,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 621,
+        "output_tokens": 6388,
+        "latency_ms": 70134
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 30,
+      "gender": "Laki-Laki",
+      "usia": 59,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I48",
+        "I25.1",
+        "E11.9",
+        "K30"
+      ],
+      "gt_descs": [
+        "Atrial fibrillation and flutter",
+        "Atherosclerotic heart disease",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Dyspepsia"
+      ],
+      "pred_codes": [
+        "I48.0",
+        "I25.1",
+        "I10",
+        "E11.9",
+        "K30"
+      ],
+      "pred_descs": [
+        "Paroxysmal atrial fibrillation",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension",
+        "Type 2 diabetes mellitus without complications",
+        "Functional dyspepsia"
+      ],
+      "coding_notes": "Ranked by clinical significance for cardiology claim. I48.0 selected for new onset paroxysmal AF. I25.1 used for CAD (standard WHO ICD-10). I10 for essential hypertension (BP 158/87). E11.9 for DM type 2 (age 59). K30 for dyspepsia. All codes compliant with BPJS ICD-10 WHO standards.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.75,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 5,
+        "matched": [
+          "E11.9",
+          "I25.1",
+          "K30"
+        ],
+        "missed": [
+          "I48"
+        ],
+        "extra": [
+          "I10",
+          "I48.0"
+        ]
+      },
+      "bleu4": 0.2364,
+      "semantic_sim": 0.9688,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 543,
+        "output_tokens": 3745,
+        "latency_ms": 45493
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 32,
+      "gender": "Laki-Laki",
+      "usia": 65,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I20.9",
+        "N18.5",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Angina pectoris, unspecified",
+        "Chronic kidney disease, stage 5",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9",
+        "N18.9",
+        "I20.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure",
+        "Chronic kidney disease, unspecified",
+        "Angina pectoris, unspecified"
+      ],
+      "coding_notes": "Selected I25.1 for CAD as primary cardiac pathology. I11.9 selected for HHD which encompasses hypertension (I10 excluded per ICD-10 guidelines). N18.9 included for significant renal comorbidity. I20.9 included for documented angina symptom.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.75,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 4,
+        "matched": [
+          "I11.9",
+          "I20.9",
+          "I25.1"
+        ],
+        "missed": [
+          "N18.5"
+        ],
+        "extra": [
+          "N18.9"
+        ]
+      },
+      "bleu4": 0.2102,
+      "semantic_sim": 0.9832,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 528,
+        "output_tokens": 6197,
+        "latency_ms": 71420
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 33,
+      "gender": "Perempuan",
+      "usia": 69,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "Z09.8"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Follow-up examination after other treatment for other conditions"
+      ],
+      "pred_codes": [
+        "Z95.5",
+        "I25.10"
+      ],
+      "pred_descs": [
+        "Presence of coronary angioplasty implant and graft",
+        "Atherosclerotic heart disease of native coronary artery without angina pectoris"
+      ],
+      "coding_notes": "Primary diagnosis 'pasca pci lad dan rca' mapped to Z95.5 per source document. Secondary diagnosis 'cad 3 vd' mapped to I25.10 per source document. Codes ranked by physician designation (Primary/Secondary).",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [],
+        "missed": [
+          "I25.1",
+          "Z09.8"
+        ],
+        "extra": [
+          "I25.10",
+          "Z95.5"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.945,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 459,
+        "output_tokens": 4596,
+        "latency_ms": 49659
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 34,
+      "gender": "Perempuan",
+      "usia": 49,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "R07.4",
+        "I20.9",
+        "I10"
+      ],
+      "gt_descs": [
+        "Chest pain, unspecified",
+        "Angina pectoris, unspecified",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I20.9",
+        "I10",
+        "R07.8"
+      ],
+      "pred_descs": [
+        "Angina pectoris, unspecified",
+        "Essential hypertension",
+        "Other chest pain"
+      ],
+      "coding_notes": "I20.9 selected for 'APS' (Angina Pectoris Stabilis) supported by TMT+, despite normal coronary angiogram which precludes I25.1. I10 used for 'Hipertensi' diagnosis despite normal vitals as per physician documentation. R07.8 selected for 'atypical chest pain' symptom. Codes ranked by clinical significance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "I10",
+          "I20.9"
+        ],
+        "missed": [
+          "R07.4"
+        ],
+        "extra": [
+          "R07.8"
+        ]
+      },
+      "bleu4": 0.5503,
+      "semantic_sim": 0.9779,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 283,
+        "output_tokens": 8615,
+        "latency_ms": 96324
+      },
+      "rag_context_used": false,
+      "rag_chunks_n": 5,
+      "rag_confidence": null
+    },
+    {
+      "no": 35,
+      "gender": "Perempuan",
+      "usia": 66,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I20.9",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Angina pectoris, unspecified",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I49.1"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Atrial premature beats"
+      ],
+      "coding_notes": "I25.1 selected for 'cad' diagnosis supported by positive TMT result and shortness of breath complaint. I49.1 selected for 'aps' diagnosis. Hypertensive heart disease (I11.9) excluded as BP 127/78 does not meet hypertensive criteria.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I20.9"
+        ],
+        "extra": [
+          "I49.1"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9292,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 429,
+        "output_tokens": 3435,
+        "latency_ms": 36335
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 36,
+      "gender": "Perempuan",
+      "usia": 56,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "Mapped CAD2VD to I25.1 based on source document for atherosclerotic heart disease. Mapped hhd to I11.9 for hypertensive heart disease without heart failure. Ranked by clinical significance.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9803,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 434,
+        "output_tokens": 3672,
+        "latency_ms": 42253
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 37,
+      "gender": "Perempuan",
+      "usia": 62,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E11.9",
+        "K30",
+        "R06.0",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Dyspepsia",
+        "Dyspnoea",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I11.9",
+        "E11.9",
+        "K30",
+        "R06.0"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure",
+        "Type 2 diabetes mellitus without complications",
+        "Functional dyspepsia",
+        "Dyspnea"
+      ],
+      "coding_notes": "Codes mapped per Source Documents: hhd+BP 156/84 to I11.9, DM adult to E11.9, dyspepsia to K30, dyspneu to R06.0. Ranked by clinical significance for cardiology claim.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 4,
+        "matched": [
+          "E11.9",
+          "I11.9",
+          "K30",
+          "R06.0"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 0.6389,
+      "semantic_sim": 0.9811,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 470,
+        "output_tokens": 4241,
+        "latency_ms": 49799
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 39,
+      "gender": "Laki-Laki",
+      "usia": 52,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "K30",
+        "E11.9",
+        "R73.9",
+        "N19"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Dyspepsia",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Hyperglycaemia, unspecified",
+        "Unspecified renal failure"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "E11.9",
+        "N18.9",
+        "K30",
+        "R73.9"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Type 2 diabetes mellitus without complications",
+        "Chronic kidney disease, unspecified",
+        "Functional dyspepsia",
+        "Hyperglycemia, unspecified"
+      ],
+      "coding_notes": "Codes mapped from physician diagnoses using provided Source Documents. Ranked by clinical significance: CHF (primary cardiac), DM and CKD (major comorbidities), Dyspepsia and Hyperglycemia (secondary/symptomatic). R73.9 included per physician note despite E11.9 presence.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6,
+        "any": 1.0,
+        "n_gt": 5,
+        "n_pred": 5,
+        "matched": [
+          "E11.9",
+          "K30",
+          "R73.9"
+        ],
+        "missed": [
+          "I50.0",
+          "N19"
+        ],
+        "extra": [
+          "I50.9",
+          "N18.9"
+        ]
+      },
+      "bleu4": 0.1406,
+      "semantic_sim": 0.9803,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 576,
+        "output_tokens": 4681,
+        "latency_ms": 53986
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 40,
+      "gender": "Laki-Laki",
+      "usia": 62,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I50.0"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Congestive heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I50.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Heart failure, unspecified"
+      ],
+      "coding_notes": "CAD mapped to I25.1 (derived from source I25.10 per 4-char rule). CHF mapped to I50.9 per source document. Hypertension noted in vitals (166/102) but not explicitly documented in physician diagnosis list, prioritizing documented diagnoses for claims.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9479,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 387,
+        "output_tokens": 6007,
+        "latency_ms": 66225
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 41,
+      "gender": "Laki-Laki",
+      "usia": 54,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I50.0"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Congestive heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I50.2"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Congestive heart failure"
+      ],
+      "coding_notes": "Mapped CAD with history of PPCI to I25.1 and CHF to I50.2 based on provided source document mappings. Ranked by primary etiology (CAD) followed by complication (CHF).",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I50.2"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9573,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 427,
+        "output_tokens": 3673,
+        "latency_ms": 50820
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 42,
+      "gender": "Perempuan",
+      "usia": 53,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "E11.9",
+        "I10"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I25.10",
+        "I10",
+        "E11.9",
+        "K21.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension",
+        "Type 2 diabetes mellitus without complications",
+        "Gastro-esophageal reflux disease without esophagitis"
+      ],
+      "coding_notes": "Codes selected from provided Source Documents matching physician diagnoses (CAD, Hipertensi, DMT2, GERD). Ranked by clinical significance: Cardiac (primary complaint) > Hypertension (vitals 151/78) > Diabetes > GERD.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "E11.9",
+          "I10"
+        ],
+        "missed": [
+          "I25.1"
+        ],
+        "extra": [
+          "I25.10",
+          "K21.9"
+        ]
+      },
+      "bleu4": 0.19,
+      "semantic_sim": 0.975,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 485,
+        "output_tokens": 5099,
+        "latency_ms": 52349
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 43,
+      "gender": "Laki-Laki",
+      "usia": 64,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I48"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Atrial fibrillation and flutter"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I48.0"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Atrial fibrillation"
+      ],
+      "coding_notes": "ASHD mapped to I25.1 (derived from reference I25.10 to meet 4-character standard) and AF mapped to I48.0 per reference documents. BP 130/78 does not meet criteria for hypertensive heart disease coding.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I48"
+        ],
+        "extra": [
+          "I48.0"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9603,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 393,
+        "output_tokens": 6660,
+        "latency_ms": 83574
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 44,
+      "gender": "Perempuan",
+      "usia": 45,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.9",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease without (congestive) heart failure",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "CAD mapped to I25.1 and HHD mapped to I11.9 per source documents. I25.1 selected over I25.10 to comply with 4-character code rule for BPJS Indonesia.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 0.7071,
+      "semantic_sim": 0.9803,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 433,
+        "output_tokens": 4243,
+        "latency_ms": 45426
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 45,
+      "gender": "Perempuan",
+      "usia": 58,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I48",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atrial fibrillation and flutter",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I11.9",
+        "I48.0",
+        "H53.8"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure",
+        "Atrial fibrillation",
+        "Other visual disturbances"
+      ],
+      "coding_notes": "HHD mapped to I11.9 based on BP 119/97 and source document. AF Normo respons mapped to I48.0 per source document. Gannguan visus mapped to H53.8. Ranked by cardiac clinical significance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I11.9"
+        ],
+        "missed": [
+          "I48"
+        ],
+        "extra": [
+          "H53.8",
+          "I48.0"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9628,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 448,
+        "output_tokens": 4072,
+        "latency_ms": 44032
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 46,
+      "gender": "Perempuan",
+      "usia": 57,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I50.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Heart failure, unspecified"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I50.2",
+        "I10"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Systolic heart failure",
+        "Essential (primary) hypertension"
+      ],
+      "coding_notes": "Mapped CAD to I25.1, HFrEF to I50.2, and ht to I10 based on provided Source Documents. Ranked by clinical significance: underlying etiology (CAD), active manifestation (HFrEF), comorbidity (ht).",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I50.9"
+        ],
+        "extra": [
+          "I10",
+          "I50.2"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.955,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 456,
+        "output_tokens": 5263,
+        "latency_ms": 62808
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 47,
+      "gender": "Laki-Laki",
+      "usia": 58,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I42.9",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Cardiomyopathy, unspecified",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I42.0",
+        "I25.1"
+      ],
+      "pred_descs": [
+        "Dilated cardiomyopathy",
+        "Atherosclerotic heart disease of native coronary artery"
+      ],
+      "coding_notes": "Mapped I42.0 for Dilated cardiomyopathy and I25.1 for CAD based on provided source documents and physician diagnosis. Hypertension code excluded as not diagnosed.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I42.9"
+        ],
+        "extra": [
+          "I42.0"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9527,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 411,
+        "output_tokens": 3977,
+        "latency_ms": 48901
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 48,
+      "gender": "Laki-Laki",
+      "usia": 80,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0"
+      ],
+      "gt_descs": [
+        "Congestive heart failure"
+      ],
+      "pred_codes": [
+        "I50.9"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified"
+      ],
+      "coding_notes": "Diagnosis CHF (EF 39%) mapped to I50.9 per provided Knowledge Base reference for BPJS claims. EF 39% indicates systolic dysfunction, but I50.9 selected based on explicit KB mapping rule for CHF diagnosis.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9524,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 369,
+        "output_tokens": 18244,
+        "latency_ms": 103080
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 49,
+      "gender": "Perempuan",
+      "usia": 1,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "R62.8",
+        "Q25.0"
+      ],
+      "gt_descs": [
+        "Other lack of expected normal physiological development",
+        "Patent ductus arteriosus"
+      ],
+      "pred_codes": [
+        "Q21.1",
+        "Q21.0",
+        "R62.5"
+      ],
+      "pred_descs": [
+        "Patent ductus arteriosus",
+        "Atrial septal defect",
+        "Delayed milestones"
+      ],
+      "coding_notes": "Codes mapped from provided source documents. Congenital heart defects (PDA, ASD) ranked first due to clinical significance regarding respiratory symptoms in cardiology claim. Developmental delay coded as secondary comorbidity.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [],
+        "missed": [
+          "Q25.0",
+          "R62.8"
+        ],
+        "extra": [
+          "Q21.0",
+          "Q21.1",
+          "R62.5"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9647,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 405,
+        "output_tokens": 3303,
+        "latency_ms": 40150
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 50,
+      "gender": "Perempuan",
+      "usia": 68,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "R06.0"
+      ],
+      "gt_descs": [
+        "Dyspnoea"
+      ],
+      "pred_codes": [
+        "I50.1",
+        "L03.9"
+      ],
+      "pred_descs": [
+        "Congestive heart failure",
+        "Cellulitis, unspecified"
+      ],
+      "coding_notes": "Codes selected based on physician working diagnoses of suspected CHF and cellulitis per provided knowledge base. I50.1 prioritized due to cardiac presentation (tachycardia, dyspnea) over L03.9.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [],
+        "missed": [
+          "R06.0"
+        ],
+        "extra": [
+          "I50.1",
+          "L03.9"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9202,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 425,
+        "output_tokens": 2209,
+        "latency_ms": 23247
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 51,
+      "gender": "Laki-Laki",
+      "usia": 56,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.9",
+        "I20.9"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease without (congestive) heart failure",
+        "Angina pectoris, unspecified"
+      ],
+      "pred_codes": [
+        "I11.9",
+        "I20.9"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure",
+        "Angina pectoris, unspecified"
+      ],
+      "coding_notes": "I11.9 selected for HHD which inherently includes the hypertension diagnosis, so I10 is omitted to prevent unbundling per ICD-10 guidelines. Angina is coded as unspecified (I20.9) due to lack of subtype detail in the clinical input.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9",
+          "I20.9"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9645,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 435,
+        "output_tokens": 4249,
+        "latency_ms": 44133
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 52,
+      "gender": "Laki-Laki",
+      "usia": 45,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "E11.9",
+        "I21.1"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Acute transmural myocardial infarction of inferior wall"
+      ],
+      "pred_codes": [
+        "I21.1",
+        "I50.9",
+        "I25.10",
+        "E11.9",
+        "A15.9",
+        "Z95.5"
+      ],
+      "pred_descs": [
+        "Acute transmural myocardial infarction of inferior wall",
+        "Heart failure, unspecified",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Type 2 diabetes mellitus without complications",
+        "Tuberculosis of unspecified site, unspecified",
+        "Presence of coronary angioplasty implant and graft"
+      ],
+      "coding_notes": "Principal diagnosis I21.1 selected based on acute STEMI Inferior Wall per KB. Comorbidities (CHF, CAD, DM, TB) and procedural history (PCI) mapped to specific KB codes. Ranked by clinical significance for BPJS reimbursement.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 6,
+        "matched": [
+          "E11.9",
+          "I21.1"
+        ],
+        "missed": [
+          "I25.1"
+        ],
+        "extra": [
+          "A15.9",
+          "I25.10",
+          "I50.9",
+          "Z95.5"
+        ]
+      },
+      "bleu4": 0.0965,
+      "semantic_sim": 0.9652,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 616,
+        "output_tokens": 5258,
+        "latency_ms": 60066
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 53,
+      "gender": "Perempuan",
+      "usia": 51,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "E78.5",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Hyperlipidaemia, unspecified",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9",
+        "E78.5"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure",
+        "Hyperlipidemia, unspecified"
+      ],
+      "coding_notes": "Codes mapped from documented diagnoses (CAD, HHD, Dyslipidemia) to ICD-10 per BPJS standards. Ranked by cardiac clinical significance. I25.10 truncated to I25.1 per 4-character rule.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "E78.5",
+          "I11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 0.3969,
+      "semantic_sim": 0.9794,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 448,
+        "output_tokens": 8014,
+        "latency_ms": 89190
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 54,
+      "gender": "Perempuan",
+      "usia": 57,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I21.0",
+        "I50.0",
+        "E11.9"
+      ],
+      "gt_descs": [
+        "Acute transmural myocardial infarction of anterior wall",
+        "Congestive heart failure",
+        "Non-insulin-dependent diabetes mellitus without complications"
+      ],
+      "pred_codes": [
+        "I21.1",
+        "I50.2",
+        "E11.2"
+      ],
+      "pred_descs": [
+        "Acute transmural myocardial infarction of anterior wall",
+        "Systolic heart failure",
+        "Type 2 diabetes mellitus with cardiovascular complications"
+      ],
+      "coding_notes": "Primary diagnosis I21.1 selected based on physician documentation of 'stemia anterior' mapped to Source Document I21.1. I50.2 assigned for 'CHF EF30%' indicating systolic dysfunction per Source Document. E11.2 assigned for 'dm' with concurrent heart failure (cardiovascular complication) per Source Document. Ranked by clinical significance (Acute MI > Heart Failure > Diabetes).",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [],
+        "missed": [
+          "E11.9",
+          "I21.0",
+          "I50.0"
+        ],
+        "extra": [
+          "E11.2",
+          "I21.1",
+          "I50.2"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9872,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 425,
+        "output_tokens": 6116,
+        "latency_ms": 66033
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 55,
+      "gender": "Perempuan",
+      "usia": 61,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I20.9"
+      ],
+      "gt_descs": [
+        "Angina pectoris, unspecified"
+      ],
+      "pred_codes": [
+        "I20.8"
+      ],
+      "pred_descs": [
+        "Other forms of angina pectoris"
+      ],
+      "coding_notes": "Diagnosis 'Secondary angina pectoris' explicitly maps to I20.8 according to the provided ICD-10 Reference Knowledge Base. Tachycardia (HR 111 bpm) observed in vitals but not listed in physician diagnosis section.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [],
+        "missed": [
+          "I20.9"
+        ],
+        "extra": [
+          "I20.8"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9627,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 366,
+        "output_tokens": 3886,
+        "latency_ms": 43316
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 56,
+      "gender": "Perempuan",
+      "usia": 53,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "M79.19"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Myalgia, site unspecified"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I10",
+        "M54.2"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension",
+        "Cervicalgia"
+      ],
+      "coding_notes": "Primary diagnosis CAD supported by positive TMT (I25.1). Hypertension coded based on BP 147/104 per source reference (I10). Cervical myalgia included as secondary diagnosis (M54.2). Ranked by clinical significance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "M79.19"
+        ],
+        "extra": [
+          "I10",
+          "M54.2"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.936,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 425,
+        "output_tokens": 5149,
+        "latency_ms": 63305
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 57,
+      "gender": "Perempuan",
+      "usia": 49,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.0",
+        "I25.5"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease with (congestive) heart failure",
+        "Ischaemic cardiomyopathy"
+      ],
+      "pred_codes": [
+        "I11.9",
+        "I50.9",
+        "I25.5",
+        "I44.1"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure",
+        "Heart failure, unspecified",
+        "Ischaemic cardiomyopathy",
+        "Left bundle-branch block"
+      ],
+      "coding_notes": "Primary diagnosis HHD coded as I11.9 per reference document. CHF with EF 25% coded as I50.9. Ischemic cardiomyopathy coded as I25.5. LBBB coded as I44.1. Ranking follows primary designation and clinical significance of comorbidities per BPJS guidelines.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 4,
+        "matched": [
+          "I25.5"
+        ],
+        "missed": [
+          "I11.0"
+        ],
+        "extra": [
+          "I11.9",
+          "I44.1",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.1597,
+      "semantic_sim": 0.9744,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 477,
+        "output_tokens": 6425,
+        "latency_ms": 71804
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 58,
+      "gender": "Perempuan",
+      "usia": 56,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "E78.1",
+        "I34.1"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Pure hyperglyceridaemia",
+        "Mitral (valve) prolapse"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I34.1",
+        "E78.2"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Mitral (valve) prolapse",
+        "Pure hyperglyceridemia"
+      ],
+      "coding_notes": "Codes mapped from provided source documents: ASHD non significant (I25.1), MVP (I34.1), hipertrigliseridemia (E78.2). Ranked by clinical significance to chief complaint (chest pain). Hypertension not coded as not explicitly documented in diagnosis list despite elevated BP.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "I25.1",
+          "I34.1"
+        ],
+        "missed": [
+          "E78.1"
+        ],
+        "extra": [
+          "E78.2"
+        ]
+      },
+      "bleu4": 0.3467,
+      "semantic_sim": 0.9792,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 419,
+        "output_tokens": 3911,
+        "latency_ms": 61323
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 59,
+      "gender": "Laki-Laki",
+      "usia": 56,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "Q24.5"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Malformation of coronary vessels"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I25.8"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Myocardial bridging"
+      ],
+      "coding_notes": "Mapped CAD to I25.1 (derived from Source Doc I25.10) and Myocardial Bridging to I25.8 (derived from Source Doc I25.840) to comply with 4-character code rule. Duplicate bridging entries merged. Hypertension excluded as no specific diagnosis provided despite vitals.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "Q24.5"
+        ],
+        "extra": [
+          "I25.8"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9598,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 430,
+        "output_tokens": 5819,
+        "latency_ms": 64386
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 60,
+      "gender": "Laki-Laki",
+      "usia": 70,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "Codes selected based on physician diagnoses of CAD and HHD. I10 (Essential Hypertension) excluded as I11.9 encompasses hypertensive heart disease. Input 'hipertenwsi' corrected to Hipertensi. Codes formatted to 4 characters per instruction (I25.1 vs I25.10).",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9803,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 432,
+        "output_tokens": 82074,
+        "latency_ms": 893022
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 61,
+      "gender": "Laki-Laki",
+      "usia": 60,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "Z95.5"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Presence of coronary angioplasty implant and graft"
+      ],
+      "coding_notes": "I25.1 selected for CAD2VD diagnosis (Atherosclerotic heart disease). Z95.5 selected for Post PCI 1 DES status (Coronary angioplasty implant). Hypertension code excluded as not explicitly diagnosed in physician notes.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "Z95.5"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9355,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 416,
+        "output_tokens": 5343,
+        "latency_ms": 56954
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 62,
+      "gender": "Laki-Laki",
+      "usia": 73,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "K30",
+        "J44.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Dyspepsia",
+        "Chronic obstructive pulmonary disease, unspecified"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "J44.9",
+        "K30"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Chronic obstructive pulmonary disease, unspecified",
+        "Dyspepsia"
+      ],
+      "coding_notes": "Codes selected based on explicit mappings in Source Documents: CAD mapped to I25.1, PPOK mapped to J44.9, Dyspepsia mapped to K30. Ranked by clinical significance for cardiology claims (Cardiac > Respiratory > GI). Hypertension excluded as not explicitly documented in physician diagnosis despite elevated vitals.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "I25.1",
+          "J44.9",
+          "K30"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 0.3969,
+      "semantic_sim": 0.9849,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 427,
+        "output_tokens": 5111,
+        "latency_ms": 54297
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 63,
+      "gender": "Laki-Laki",
+      "usia": 52,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "Diagnosis 'HHD' mapped to I11.9 per reference. Dyspnea noted but no explicit heart failure documented. Input lists diagnosis as secondary, but no primary diagnosis provided.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [
+          "I11.9"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9909,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 387,
+        "output_tokens": 3251,
+        "latency_ms": 34869
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 64,
+      "gender": "Perempuan",
+      "usia": 59,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "K30",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Dyspepsia",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9",
+        "K30",
+        "Z88.3"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure",
+        "Dyspepsia",
+        "Allergy to non-steroidal anti-inflammatory drugs"
+      ],
+      "coding_notes": "Codes assigned based on physician diagnoses and source documents. Ranked by clinical significance (Cardiac conditions prioritized for cardiology claim). 4-character codes used where available per ICD-10 standard.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "I11.9",
+          "I25.1",
+          "K30"
+        ],
+        "missed": [],
+        "extra": [
+          "Z88.3"
+        ]
+      },
+      "bleu4": 0.2102,
+      "semantic_sim": 0.9747,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 477,
+        "output_tokens": 8664,
+        "latency_ms": 98780
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 65,
+      "gender": "Perempuan",
+      "usia": 69,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I20.9",
+        "I25.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Angina pectoris, unspecified",
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I50.9",
+        "I11.9",
+        "I20.9",
+        "Z98.89"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Heart failure, unspecified",
+        "Hypertensive heart disease without heart failure",
+        "Unspecified angina pectoris",
+        "Other specified aftercare"
+      ],
+      "coding_notes": "Mapped physician abbreviations (CAD, CVI, HHD, APS, Post EECp) to ICD-10 per source documents. Ranked by clinical significance: CAD primary pathology, followed by Heart Failure, Hypertension, Angina, and procedure history. Used 4-character codes where standard (I25.1, I50.9, I11.9, I20.9) and specific Z-code (Z98.89) per KB.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 5,
+        "matched": [
+          "I11.9",
+          "I20.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "I50.9",
+          "Z98.89"
+        ]
+      },
+      "bleu4": 0.1406,
+      "semantic_sim": 0.9673,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 553,
+        "output_tokens": 5542,
+        "latency_ms": 58239
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 66,
+      "gender": "Perempuan",
+      "usia": 46,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "R07.4",
+        "E11.9",
+        "I10"
+      ],
+      "gt_descs": [
+        "Chest pain, unspecified",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I21.4",
+        "I10",
+        "E11.9",
+        "R07.9"
+      ],
+      "pred_descs": [
+        "Acute subendocardial myocardial infarction",
+        "Essential (primary) hypertension",
+        "Type 2 diabetes mellitus without complications",
+        "Chest pain, unspecified"
+      ],
+      "coding_notes": "Primary code I21.4 selected for suspected NSTEMI per inpatient claim guidelines despite '?' notation. I10 used for HT grade 1 per reference despite severe BP vitals. E11.9 for DM2 without specified complications. R07.9 included for documented chest pain symptom.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "E11.9",
+          "I10"
+        ],
+        "missed": [
+          "R07.4"
+        ],
+        "extra": [
+          "I21.4",
+          "R07.9"
+        ]
+      },
+      "bleu4": 0.19,
+      "semantic_sim": 0.9828,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 510,
+        "output_tokens": 4885,
+        "latency_ms": 53839
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 67,
+      "gender": "Laki-Laki",
+      "usia": 74,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I21.1",
+        "J45.9",
+        "I50.0"
+      ],
+      "gt_descs": [
+        "Acute transmural myocardial infarction of inferior wall",
+        "Asthma, unspecified",
+        "Congestive heart failure"
+      ],
+      "pred_codes": [
+        "I21.0",
+        "I50.9",
+        "J45.9"
+      ],
+      "pred_descs": [
+        "Acute transmural myocardial infarction of anterior wall",
+        "Heart failure, unspecified",
+        "Asthma, unspecified"
+      ],
+      "coding_notes": "STEMI ANTERIOR coded as I21.0 per reference snippet as primary acute condition. Chf mapped to I50.9 and asma bronchiale mapped to J45.9 based on provided clinical input and reference knowledge.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.3333,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "J45.9"
+        ],
+        "missed": [
+          "I21.1",
+          "I50.0"
+        ],
+        "extra": [
+          "I21.0",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9923,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 422,
+        "output_tokens": 1964,
+        "latency_ms": 22324
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 68,
+      "gender": "Perempuan",
+      "usia": 58,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.9"
+      ],
+      "gt_descs": [
+        "Heart failure, unspecified"
+      ],
+      "pred_codes": [
+        "I50.2"
+      ],
+      "pred_descs": [
+        "Systolic (congestive) heart failure"
+      ],
+      "coding_notes": "HFrEF with EF 38% is classified as systolic heart failure corresponding to I50.2 per provided reference.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [],
+        "missed": [
+          "I50.9"
+        ],
+        "extra": [
+          "I50.2"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9562,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 400,
+        "output_tokens": 2729,
+        "latency_ms": 32796
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 69,
+      "gender": "Laki-Laki",
+      "usia": 36,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.9",
+        "I25.1",
+        "I50.9"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease without (congestive) heart failure",
+        "Atherosclerotic heart disease",
+        "Heart failure, unspecified"
+      ],
+      "pred_codes": [
+        "I11.0",
+        "I25.10",
+        "I51.3",
+        "M25.56"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease with heart failure",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Intracardiac thrombosis",
+        "Pain in knee"
+      ],
+      "coding_notes": "I11.0 selected as primary code for HHD with concurrent HFrEF and hypertensive vitals (169/114) per KB. I25.10 assigned for CAD. I51.3 assigned for LV Thrombus. M25.56 used for suspected knee arthritis as symptomatic coding due to 'susp' status. I50.1 excluded as I11.0 covers HFrEF per KB guidance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [],
+        "missed": [
+          "I11.9",
+          "I25.1",
+          "I50.9"
+        ],
+        "extra": [
+          "I11.0",
+          "I25.10",
+          "I51.3",
+          "M25.56"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.951,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 567,
+        "output_tokens": 5922,
+        "latency_ms": 64062
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 70,
+      "gender": "Laki-Laki",
+      "usia": 36,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.9",
+        "I25.1",
+        "I50.9"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease without (congestive) heart failure",
+        "Atherosclerotic heart disease",
+        "Heart failure, unspecified"
+      ],
+      "pred_codes": [
+        "I11.0",
+        "I25.1",
+        "I51.3",
+        "M71.2"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease with (congestive) heart failure",
+        "Atherosclerotic heart disease",
+        "Cardiac thrombus, specified as complicating acute myocardial infarction",
+        "Synovitis and tenosynovitis, unspecified"
+      ],
+      "coding_notes": "I11.0 selected for HHD combined with HFrEF (EF 24%) and HTN (169/114) per source guidelines. I25.1 for CAD. I51.3 for LV Thrombus. M71.2 for popliteal synovitis. I50.1 excluded as HF is captured within I11.0.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.3333,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I11.9",
+          "I50.9"
+        ],
+        "extra": [
+          "I11.0",
+          "I51.3",
+          "M71.2"
+        ]
+      },
+      "bleu4": 0.1597,
+      "semantic_sim": 0.9775,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 563,
+        "output_tokens": 4073,
+        "latency_ms": 647118
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 71,
+      "gender": "Laki-Laki",
+      "usia": 76,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "M19.99"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Arthrosis, unspecified, unspecified site"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "Z95.82",
+        "I10",
+        "I87.2",
+        "M19.90"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Presence of coronary angioplasty implant and graft",
+        "Essential (primary) hypertension",
+        "Venous insufficiency (chronic) (peripheral)",
+        "Unspecified osteoarthritis, unspecified site"
+      ],
+      "coding_notes": "Codes mapped per provided source documents: CAD to I25.1, PCI history to Z95.82, HTN to I10, CVI to I87.2, OA to M19.90. Ranked by cardiac clinical significance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 5,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "M19.99"
+        ],
+        "extra": [
+          "I10",
+          "I87.2",
+          "M19.90",
+          "Z95.82"
+        ]
+      },
+      "bleu4": 0.1068,
+      "semantic_sim": 0.9499,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 553,
+        "output_tokens": 4444,
+        "latency_ms": 53455
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 72,
+      "gender": "Perempuan",
+      "usia": 70,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "CAD mapped to I25.1 per source document. HHD with BP 152/77 mapped to I11.9 per source document. Post SNH excluded due to ambiguity per source notes.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9803,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 445,
+        "output_tokens": 3111,
+        "latency_ms": 34919
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 73,
+      "gender": "Perempuan",
+      "usia": 55,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "K30",
+        "Q24.5"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Dyspepsia",
+        "Malformation of coronary vessels"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I25.8",
+        "K30.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Other forms of chronic ischemic heart disease",
+        "Dyspepsia, unspecified"
+      ],
+      "coding_notes": "CAD mapped to I25.1 as primary cardiac diagnosis. Myocardial bridging mapped to I25.8 due to symptomatic ischemic presentation in cardiology context. Dyspepsia mapped to K30.9. Hypertension not coded as not explicitly diagnosed by physician despite elevated BP.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.3333,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "K30",
+          "Q24.5"
+        ],
+        "extra": [
+          "I25.8",
+          "K30.9"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9631,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 283,
+        "output_tokens": 6303,
+        "latency_ms": 81343
+      },
+      "rag_context_used": false,
+      "rag_chunks_n": 5,
+      "rag_confidence": null
+    },
+    {
+      "no": 75,
+      "gender": "Perempuan",
+      "usia": 65,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "K30",
+        "I25.1",
+        "R06.0"
+      ],
+      "gt_descs": [
+        "Dyspepsia",
+        "Atherosclerotic heart disease",
+        "Dyspnoea"
+      ],
+      "pred_codes": [],
+      "pred_descs": [],
+      "coding_notes": "LLM_ERROR",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 3,
+        "n_pred": 0,
+        "matched": [],
+        "missed": [
+          "K30",
+          "I25.1",
+          "R06.0"
+        ],
+        "extra": []
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.0,
+      "has_error": true,
+      "error": "'NoneType' object has no attribute 'strip'",
+      "usage": {},
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 76,
+      "gender": "Laki-Laki",
+      "usia": 67,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "Z09.8",
+        "I25.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Follow-up examination after other treatment for other conditions",
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I20.0",
+        "I25.1",
+        "I50.9",
+        "I10"
+      ],
+      "pred_descs": [
+        "Unstable angina pectoris",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Heart failure, unspecified",
+        "Essential hypertension"
+      ],
+      "coding_notes": "Ranked by clinical significance: UAP (I20.0) is primary acute condition. CAD (I25.1) is underlying etiology. HF (I50.9) and HTN (I10) coded per provided KB mappings for 'Dyspnoe e.c HHD' and 'Hipertensi stg 2'.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.3333,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I11.9",
+          "Z09.8"
+        ],
+        "extra": [
+          "I10",
+          "I20.0",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.1597,
+      "semantic_sim": 0.9601,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 493,
+        "output_tokens": 4513,
+        "latency_ms": 47580
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 78,
+      "gender": "Laki-Laki",
+      "usia": 66,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "Mapped ASHD to I25.1 and HHD to I11.9 based on physician diagnosis and source documents. Codes truncated to 4-character format per billing rules. Ranked by clinical significance of chest pain complaint.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9803,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 394,
+        "output_tokens": 5371,
+        "latency_ms": 56819
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 79,
+      "gender": "Perempuan",
+      "usia": 64,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery"
+      ],
+      "coding_notes": "Physician diagnosis of CAD mapped to I25.1 based on source document (I25.10) adjusted for 4-character code rule. BP 113/71 is normotensive; no hypertension code assigned.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9547,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 383,
+        "output_tokens": 5333,
+        "latency_ms": 56016
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 80,
+      "gender": "Laki-Laki",
+      "usia": 65,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I10"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I10"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension"
+      ],
+      "coding_notes": "Mapped CAD to I25.1 and hipertensi to I10 per provided source documents. Ranked CAD first due to higher clinical significance in cardiology claims.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I10",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9793,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 422,
+        "output_tokens": 3986,
+        "latency_ms": 46946
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 81,
+      "gender": "Laki-Laki",
+      "usia": 49,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E11.9",
+        "I11.0",
+        "I25.5"
+      ],
+      "gt_descs": [
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Hypertensive heart disease with (congestive) heart failure",
+        "Ischaemic cardiomyopathy"
+      ],
+      "pred_codes": [
+        "I50.2",
+        "I25.5",
+        "I10",
+        "E11.9",
+        "R06.0"
+      ],
+      "pred_descs": [
+        "Systolic (congestive) heart failure",
+        "Chronic ischemic heart disease",
+        "Essential (primary) hypertension",
+        "Type 2 diabetes mellitus without complications",
+        "Dyspnea"
+      ],
+      "coding_notes": "Primary diagnosis ADHF (I50.2) linked to Ischemic Cardiomyopathy (I25.5) per clinical input. Comorbidities Hypertension (I10) and Diabetes (E11.9) coded per source document mapping. Symptom Dyspnea (R06.0) included as chief complaint.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 5,
+        "matched": [
+          "E11.9",
+          "I25.5"
+        ],
+        "missed": [
+          "I11.0"
+        ],
+        "extra": [
+          "I10",
+          "I50.2",
+          "R06.0"
+        ]
+      },
+      "bleu4": 0.127,
+      "semantic_sim": 0.9662,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 533,
+        "output_tokens": 82129,
+        "latency_ms": 993186
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 82,
+      "gender": "Perempuan",
+      "usia": 64,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I10"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I10"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension"
+      ],
+      "coding_notes": "Mapped 'cad' to I25.1 and 'hipertensi' to I10 based on provided source documents. Ranked by clinical significance with CAD listed first.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I10",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9793,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 412,
+        "output_tokens": 6337,
+        "latency_ms": 67492
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 83,
+      "gender": "Laki-Laki",
+      "usia": 60,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "E11.9",
+        "M54.12"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Radiculopathy, cervical region"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I25.2",
+        "E11.9",
+        "M50.1"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Old myocardial infarction",
+        "Type 2 diabetes mellitus without complications",
+        "Cervical disc disorder with radiculopathy"
+      ],
+      "coding_notes": "Mapped 'cad3vd cto' to I25.1 (Primary Cardiac), 'pasca NSTEMI' to I25.2 (History), 'DM tipe II' to E11.9 (Comorbidity), and 'radikulopathy cervical' to M50.1 (Reason for visit). Hypertension not coded as not explicitly documented in diagnosis list despite elevated vitals, adhering to 'never fabricate' rule.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "E11.9",
+          "I25.1"
+        ],
+        "missed": [
+          "M54.12"
+        ],
+        "extra": [
+          "I25.2",
+          "M50.1"
+        ]
+      },
+      "bleu4": 0.19,
+      "semantic_sim": 0.9669,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 302,
+        "output_tokens": 10350,
+        "latency_ms": 106981
+      },
+      "rag_context_used": false,
+      "rag_chunks_n": 5,
+      "rag_confidence": null
+    },
+    {
+      "no": 84,
+      "gender": "Laki-Laki",
+      "usia": 59,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E79.0",
+        "I21.1"
+      ],
+      "gt_descs": [
+        "Hyperuricaemia without signs of inflammatory arthritis and tophaceous disease",
+        "Acute transmural myocardial infarction of inferior wall"
+      ],
+      "pred_codes": [
+        "I25.2",
+        "E79.0"
+      ],
+      "pred_descs": [
+        "Old myocardial infarction",
+        "Hyperuricemia without mention of inflammatory arthropathy or tophaceous deposits"
+      ],
+      "coding_notes": "Mapped 'pasca pci LAD ec stemi' to I25.2 per source document indicating history of MI. Mapped 'hiperuricemia' to E79.0 per explicit diagnosis. Ranked cardiac condition (I25.2) higher than metabolic (E79.0) by clinical significance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "E79.0"
+        ],
+        "missed": [
+          "I21.1"
+        ],
+        "extra": [
+          "I25.2"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9775,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 406,
+        "output_tokens": 4294,
+        "latency_ms": 46323
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 85,
+      "gender": "Perempuan",
+      "usia": 48,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "R07.4",
+        "I08.1"
+      ],
+      "gt_descs": [
+        "Chest pain, unspecified",
+        "Disorders of both mitral and tricuspid valves"
+      ],
+      "pred_codes": [
+        "I21.4",
+        "I50.9",
+        "I05.0",
+        "I06.0",
+        "I27.9",
+        "Z95.8"
+      ],
+      "pred_descs": [
+        "Non-ST elevation myocardial infarction",
+        "Heart failure, unspecified",
+        "Rheumatic mitral stenosis",
+        "Rheumatic tricuspid regurgitation",
+        "Pulmonary heart disease, unspecified",
+        "Presence of other cardiac and vascular implants and grafts"
+      ],
+      "coding_notes": "Codes selected based on provided Source Documents mapping: NSTEMI (I21.4), ADHF (I50.9), MS (I05.0), TR (I06.0), jP (I27.9), MV repair history (Z95.8). Ranked by acute clinical significance per BPJS cardiology guidelines.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 2,
+        "n_pred": 6,
+        "matched": [],
+        "missed": [
+          "I08.1",
+          "R07.4"
+        ],
+        "extra": [
+          "I05.0",
+          "I06.0",
+          "I21.4",
+          "I27.9",
+          "I50.9",
+          "Z95.8"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9603,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 526,
+        "output_tokens": 3385,
+        "latency_ms": 39344
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 86,
+      "gender": "Laki-Laki",
+      "usia": 65,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "Mapped 'cad' to I25.1 and 'HHD' to I11.9 per reference guidelines. I10 excluded as I11.9 encompasses hypertensive heart disease etiology.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9803,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 454,
+        "output_tokens": 5338,
+        "latency_ms": 56137
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 89,
+      "gender": "Perempuan",
+      "usia": 48,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E05.9"
+      ],
+      "gt_descs": [
+        "Thyrotoxicosis, unspecified"
+      ],
+      "pred_codes": [
+        "E05.9"
+      ],
+      "pred_descs": [
+        "Hyperthyroidism, unspecified"
+      ],
+      "coding_notes": "Explicit diagnosis of HIPERTIROID documented by physician. Mapped to E05.9 per ICD-10 reference. Hypertension indicated by vitals (139/117) but not explicitly diagnosed in the diagnosis field, so not coded to avoid fabrication.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [
+          "E05.9"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9861,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 350,
+        "output_tokens": 7400,
+        "latency_ms": 81636
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 90,
+      "gender": "Laki-Laki",
+      "usia": 63,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I20",
+        "N19"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Angina pectoris",
+        "Unspecified renal failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "N18.9",
+        "I49.1"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Chronic kidney disease, unspecified",
+        "Extrasystoles atrial"
+      ],
+      "coding_notes": "Mapped 'cad' to I25.1 (4-char rule applied to I25.10), 'renal insufisiensi' to N18.9, and 'aps' to I49.1 per source documents. Ranked by clinical significance (CAD > CKD > Arrhythmia). Hypotension excluded as not listed in physician diagnosis.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.3333,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I20",
+          "N19"
+        ],
+        "extra": [
+          "I49.1",
+          "N18.9"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9473,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 472,
+        "output_tokens": 5094,
+        "latency_ms": 56564
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 91,
+      "gender": "Perempuan",
+      "usia": 82,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "CAD CTO RCA coded as I25.1 per 4-character rule (source I25.10). HHD coded as I11.9 as no heart failure present. HT (I10) excluded as subsumed by I11.9.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9803,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 437,
+        "output_tokens": 4889,
+        "latency_ms": 51517
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 92,
+      "gender": "Perempuan",
+      "usia": 59,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "Diagnosis HHD explicitly documented by physician. Mapped to I11.9 per source document guidelines. Documented diagnosis takes precedence over vitals (BP 123/64, HR 53 bpm).",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [
+          "I11.9"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9909,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 390,
+        "output_tokens": 4544,
+        "latency_ms": 48469
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 93,
+      "gender": "Perempuan",
+      "usia": 48,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "E87.6"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Hypokalaemia"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "E11.9",
+        "E86.1"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Type 2 diabetes mellitus without complications",
+        "Hypokalemia"
+      ],
+      "coding_notes": "Codes mapped based on provided Knowledge Base reference for BPJS claims. CHF (EF 34%) coded as I50.9 per reference. DM unspecified coded as E11.9. Hypokalemia coded as E86.1 per reference mapping. Ranked by clinical significance for cardiology claim.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [],
+        "missed": [
+          "E87.6",
+          "I50.0"
+        ],
+        "extra": [
+          "E11.9",
+          "E86.1",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9577,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 443,
+        "output_tokens": 5924,
+        "latency_ms": 64484
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 94,
+      "gender": "Laki-Laki",
+      "usia": 56,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "E11.9",
+        "I21.1"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Acute transmural myocardial infarction of inferior wall"
+      ],
+      "pred_codes": [
+        "I21.1",
+        "I50.9",
+        "I25.1",
+        "I10",
+        "E11.9"
+      ],
+      "pred_descs": [
+        "Acute transmural myocardial infarction of inferior wall",
+        "Heart failure, unspecified",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension",
+        "Type 2 diabetes mellitus without complications"
+      ],
+      "coding_notes": "Primary diagnosis I21.1 selected for Acute STEMI inferior post-fibrinolysis per clinical note. Secondary diagnoses I50.9 (CHF), I25.1 (CTO LAD), I10 (HTN), and E11.9 (DM2) mapped from Source Documents and physician input.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.6667,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 5,
+        "matched": [
+          "E11.9",
+          "I21.1"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I10",
+          "I25.1",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.127,
+      "semantic_sim": 0.9714,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 579,
+        "output_tokens": 4361,
+        "latency_ms": 46257
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 95,
+      "gender": "Laki-Laki",
+      "usia": 51,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I50.2"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Systolic heart failure"
+      ],
+      "coding_notes": "CAD s/p PCI mapped to I25.1 per reference. CHF with EF 33% mapped to I50.2 (Systolic) per reference. Hypertension excluded as not explicitly diagnosed in physician notes despite elevated BP.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I50.2"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9579,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 395,
+        "output_tokens": 4652,
+        "latency_ms": 49604
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 96,
+      "gender": "Laki-Laki",
+      "usia": 61,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.0"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease with (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "Codes mapped based on provided source documents: CHF mapped to I50.9, HHD mapped to I11.9. Ranked by clinical significance with Heart Failure listed first.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [],
+        "missed": [
+          "I11.0"
+        ],
+        "extra": [
+          "I11.9",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9743,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 398,
+        "output_tokens": 5028,
+        "latency_ms": 54096
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 97,
+      "gender": "Perempuan",
+      "usia": 63,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I21.0",
+        "I50.0",
+        "E11.9",
+        "I63.9"
+      ],
+      "gt_descs": [
+        "Acute transmural myocardial infarction of anterior wall",
+        "Congestive heart failure",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Cerebral infarction, unspecified"
+      ],
+      "pred_codes": [
+        "I21.3",
+        "I25.1",
+        "I50.9",
+        "I63.9",
+        "E11.9"
+      ],
+      "pred_descs": [
+        "Acute transmural myocardial infarction of anterolateral wall",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Heart failure, unspecified",
+        "Cerebral infarction, unspecified",
+        "Type 2 diabetes mellitus without complications"
+      ],
+      "coding_notes": "I21.3 selected for STEMI anterolateral per reference KB. I25.1 covers CAD and Post PCI history. I50.9 mapped for CHF. I63.9 for stroke infark. E11.9 for DM in 63-year-old. Codes ranked by clinical significance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 5,
+        "matched": [
+          "E11.9",
+          "I63.9"
+        ],
+        "missed": [
+          "I21.0",
+          "I50.0"
+        ],
+        "extra": [
+          "I21.3",
+          "I25.1",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.127,
+      "semantic_sim": 0.9862,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 519,
+        "output_tokens": 4790,
+        "latency_ms": 49618
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 98,
+      "gender": "Perempuan",
+      "usia": 60,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I21.1",
+        "K30"
+      ],
+      "gt_descs": [
+        "Acute transmural myocardial infarction of inferior wall",
+        "Dyspepsia"
+      ],
+      "pred_codes": [
+        "I21.4",
+        "I16.0",
+        "I20.0",
+        "N18.9",
+        "K30"
+      ],
+      "pred_descs": [
+        "Acute non-ST elevation (NSTEMI) myocardial infarction",
+        "Hypertensive emergency",
+        "Unstable angina",
+        "Chronic kidney disease, unspecified",
+        "Dyspepsia"
+      ],
+      "coding_notes": "Codes selected based on provided knowledge base mapping for explicit physician diagnoses. Ranked by clinical significance (Acute MI > HT Emergency > Angina > Chronic conditions). Note: HT Emergency diagnosis conflicts with recorded vitals (103/50), but coded per documented diagnosis per BPJS claim requirements.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 5,
+        "matched": [
+          "K30"
+        ],
+        "missed": [
+          "I21.1"
+        ],
+        "extra": [
+          "I16.0",
+          "I20.0",
+          "I21.4",
+          "N18.9"
+        ]
+      },
+      "bleu4": 0.1068,
+      "semantic_sim": 0.9495,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 499,
+        "output_tokens": 3240,
+        "latency_ms": 33698
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 99,
+      "gender": "Laki-Laki",
+      "usia": 59,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "I25.1"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Atherosclerotic heart disease of native coronary artery"
+      ],
+      "coding_notes": "CHF mapped to I50.9 per source document. CAD mapped to I25.1 (truncated from I25.10 to comply with 4-character code rule). Ranked by clinical significance with CHF as primary due to acute dyspnea complaint.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9479,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 387,
+        "output_tokens": 5177,
+        "latency_ms": 54638
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 100,
+      "gender": "Laki-Laki",
+      "usia": 53,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "E11.9"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Non-insulin-dependent diabetes mellitus without complications"
+      ],
+      "pred_codes": [
+        "I21.0",
+        "I50.9",
+        "E11.9"
+      ],
+      "pred_descs": [
+        "Acute ST elevation (STEMI) myocardial infarction involving anterior wall",
+        "Heart failure, unspecified",
+        "Type 2 diabetes mellitus without complications"
+      ],
+      "coding_notes": "Codes mapped from provided reference documents based on physician diagnoses. Ranked by clinical significance: Acute STEMI (I21.0) is the most critical acute condition, followed by Heart Failure (I50.9) and Type 2 Diabetes (E11.9) as comorbidities.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "E11.9"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I21.0",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9627,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 456,
+        "output_tokens": 3286,
+        "latency_ms": 34191
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 101,
+      "gender": "Perempuan",
+      "usia": 56,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I11.9"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "Diagnosis HHD (Hypertensive Heart Disease) confirmed by physician. Mapped to I11.9 per source documents as no heart failure is documented. Chest pain symptoms attributed to HHD etiology.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [
+          "I11.9"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9909,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 404,
+        "output_tokens": 7062,
+        "latency_ms": 76472
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 103,
+      "gender": "Laki-Laki",
+      "usia": 52,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E11.9",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.9",
+        "I50.9",
+        "E11.9"
+      ],
+      "pred_descs": [
+        "Chronic ischaemic heart disease, unspecified",
+        "Heart failure, unspecified",
+        "Type 2 diabetes mellitus without complications"
+      ],
+      "coding_notes": "Codes mapped per provided ICD-10 Reference: CAD to I25.9, hhd kompenstata to I50.9, DM to E11.9 (Type 2 per age/gender). Ranked by cardiac etiology (CAD), complication (HF), and comorbidity (DM).",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "E11.9"
+        ],
+        "missed": [
+          "I25.1"
+        ],
+        "extra": [
+          "I25.9",
+          "I50.9"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9585,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 465,
+        "output_tokens": 5216,
+        "latency_ms": 54297
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 104,
+      "gender": "Perempuan",
+      "usia": 30,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I05.2"
+      ],
+      "gt_descs": [
+        "Mitral stenosis with insufficiency"
+      ],
+      "pred_codes": [
+        "I34.1",
+        "I35.1"
+      ],
+      "pred_descs": [
+        "Mitral stenosis",
+        "Aortic insufficiency"
+      ],
+      "coding_notes": "Codes I34.1 and I35.1 selected based on physician diagnosis of severe Mitral Stenosis (MS) and severe Aortic Regurgitation (AR) per ICD-10 classification for valvular heart disease.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [],
+        "missed": [
+          "I05.2"
+        ],
+        "extra": [
+          "I34.1",
+          "I35.1"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9541,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 404,
+        "output_tokens": 2899,
+        "latency_ms": 30225
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 105,
+      "gender": "Laki-Laki",
+      "usia": 49,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I10"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I10",
+        "Q23.8"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension",
+        "Other specified congenital malformations of valves of heart"
+      ],
+      "coding_notes": "CAD mapped to I25.1 (truncated from I25.10 to meet 4-character alphanumeric rule). Hipertensi mapped to I10 per Knowledge Base. Post anular mitral ring mapped to Q23.8 per Knowledge Base. Codes ranked by clinical significance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I10",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "Q23.8"
+        ]
+      },
+      "bleu4": 0.5503,
+      "semantic_sim": 0.9671,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 414,
+        "output_tokens": 5892,
+        "latency_ms": 62221
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 106,
+      "gender": "Laki-Laki",
+      "usia": 46,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "N17.9",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Acute renal failure, unspecified",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "N18.9",
+        "Z99.2"
+      ],
+      "pred_descs": [
+        "Chronic kidney disease, unspecified",
+        "Dependence on renal dialysis"
+      ],
+      "coding_notes": "Mapped 'AKI dd. CKD' to N18.9 prioritizing chronic condition due to dialysis history. Mapped 'hhd' to Z99.2 based on source document guidelines for renal dialysis dependence.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [],
+        "missed": [
+          "I11.9",
+          "N17.9"
+        ],
+        "extra": [
+          "N18.9",
+          "Z99.2"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9718,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 393,
+        "output_tokens": 7940,
+        "latency_ms": 92858
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 107,
+      "gender": "Laki-Laki",
+      "usia": 47,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery"
+      ],
+      "coding_notes": "CAD explicitly documented. BP 127/81 mmHg is within normal limits; no evidence of hypertension to code I11.9. Symptoms (fatigue, cough) explained by primary diagnosis.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9547,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 377,
+        "output_tokens": 5378,
+        "latency_ms": 57590
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 108,
+      "gender": "Perempuan",
+      "usia": 55,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I10"
+      ],
+      "pred_descs": [
+        "Essential (primary) hypertension"
+      ],
+      "coding_notes": "Diagnosis 'Hiperetnsi terkontrol' maps to I10 per reference guidelines. 'hhd' treated as redundant abbreviation for hypertension in this context, not coded separately as I11. Patient asymptomatic with controlled vitals.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 1,
+        "n_pred": 1,
+        "matched": [],
+        "missed": [
+          "I11.9"
+        ],
+        "extra": [
+          "I10"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9681,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 409,
+        "output_tokens": 19128,
+        "latency_ms": 97869
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 109,
+      "gender": "Laki-Laki",
+      "usia": 49,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "I34.0"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Mitral (valve) insufficiency"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "I34.0",
+        "N17.9"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Nonrheumatic mitral (valve) incompetence",
+        "Acute kidney failure, unspecified"
+      ],
+      "coding_notes": "Primary diagnosis CHF (EF 23%) mapped to I50.9 per reference. Mitral Regurgitation Moderate-Severe mapped to I34.0. AKI mapped to N17.9. Ranked by clinical significance for cardiology claim.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I34.0"
+        ],
+        "missed": [
+          "I50.0"
+        ],
+        "extra": [
+          "I50.9",
+          "N17.9"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9537,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 426,
+        "output_tokens": 3345,
+        "latency_ms": 43516
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 110,
+      "gender": "Perempuan",
+      "usia": 58,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "K21.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Gastro-esophageal reflux disease without esophagitis"
+      ],
+      "coding_notes": "Physician diagnoses CAD and GERD mapped to ICD-10 codes I25.1 and K21.9 based on source knowledge base. Codes selected to meet 4-character specificity rule (3 chars + 1 extension). Hypertension noted in vitals (141/96) not coded as not explicitly documented in physician diagnosis list.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "K21.9"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.946,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 412,
+        "output_tokens": 5922,
+        "latency_ms": 75099
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 111,
+      "gender": "Perempuan",
+      "usia": 59,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E78.9",
+        "I10"
+      ],
+      "gt_descs": [
+        "Disorder of lipoprotein metabolism, unspecified",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I10",
+        "E78.5"
+      ],
+      "pred_descs": [
+        "Essential (primary) hypertension",
+        "Hyperlipidemia, unspecified"
+      ],
+      "coding_notes": "Physician diagnoses 'hipertensi' and 'dyslipidemia' mapped to I10 and E78.5 respectively per provided source documents. Codes ranked by clinical significance for cardiology claim.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I10"
+        ],
+        "missed": [
+          "E78.9"
+        ],
+        "extra": [
+          "E78.5"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9834,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 370,
+        "output_tokens": 4289,
+        "latency_ms": 45741
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 112,
+      "gender": "Perempuan",
+      "usia": 54,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "K30",
+        "G62.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Dyspepsia",
+        "Polyneuropathy, unspecified"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "K30",
+        "G62.9"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Functional dyspepsia",
+        "Polyneuropathy, unspecified"
+      ],
+      "coding_notes": "Codes mapped directly from provided Source Documents for documented diagnoses (CAD, dyspepsia, neuropati). Ranked by clinical significance for cardiology claims.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 3,
+        "matched": [
+          "G62.9",
+          "I25.1",
+          "K30"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9805,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 431,
+        "output_tokens": 2098,
+        "latency_ms": 30067
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 113,
+      "gender": "Perempuan",
+      "usia": 33,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I20.9",
+        "I10"
+      ],
+      "gt_descs": [
+        "Angina pectoris, unspecified",
+        "Essential (primary) hypertension"
+      ],
+      "pred_codes": [
+        "I20.9",
+        "I10"
+      ],
+      "pred_descs": [
+        "Angina pectoris, unspecified",
+        "Essential hypertension"
+      ],
+      "coding_notes": "Codes selected based on explicit physician diagnosis of 'angina pectoris' and 'Hipertensi' mapped to provided ICD-10 reference snippets (I20.9, I10). BP 189/136 supports hypertension classification.",
+      "ccr": {
+        "exact": 1.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I10",
+          "I20.9"
+        ],
+        "missed": [],
+        "extra": []
+      },
+      "bleu4": 1.0,
+      "semantic_sim": 0.9862,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 392,
+        "output_tokens": 6622,
+        "latency_ms": 76822
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 114,
+      "gender": "Perempuan",
+      "usia": 78,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "J81",
+        "I25.1",
+        "I50.0",
+        "K30"
+      ],
+      "gt_descs": [
+        "Pulmonary oedema",
+        "Atherosclerotic heart disease",
+        "Congestive heart failure",
+        "Dyspepsia"
+      ],
+      "pred_codes": [
+        "I50.1",
+        "I25.1",
+        "I10",
+        "K30"
+      ],
+      "pred_descs": [
+        "Left heart failure",
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension",
+        "Dyspepsia"
+      ],
+      "coding_notes": "Primary diagnosis I50.1 selected for ALO/CHF with dyspnea per source. I25.1 mapped for CAD 3 vessel/LM disease. I10 assigned for BP 192/101 per source snippet. K30 for explicit dyspepsia diagnosis. Suspected STEMI excluded due to lack of confirmation and source code.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 4,
+        "matched": [
+          "I25.1",
+          "K30"
+        ],
+        "missed": [
+          "I50.0",
+          "J81"
+        ],
+        "extra": [
+          "I10",
+          "I50.1"
+        ]
+      },
+      "bleu4": 0.19,
+      "semantic_sim": 0.9703,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 496,
+        "output_tokens": 4613,
+        "latency_ms": 49482
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 115,
+      "gender": "Perempuan",
+      "usia": 37,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "Z09.8",
+        "I50.0"
+      ],
+      "gt_descs": [
+        "Follow-up examination after other treatment for other conditions",
+        "Congestive heart failure"
+      ],
+      "pred_codes": [
+        "O90.3",
+        "I50.9"
+      ],
+      "pred_descs": [
+        "Cardiomyopathy in pregnancy, childbirth and the puerperium",
+        "Heart failure, unspecified"
+      ],
+      "coding_notes": "PPCM classified as O90.3 per ICD-10 obstetric section. CHF classified as I50.9 per provided clinical reference. Ranked by physician designation and clinical etiology.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.0,
+        "any": 0.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [],
+        "missed": [
+          "I50.0",
+          "Z09.8"
+        ],
+        "extra": [
+          "I50.9",
+          "O90.3"
+        ]
+      },
+      "bleu4": 0.0,
+      "semantic_sim": 0.9487,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 434,
+        "output_tokens": 3916,
+        "latency_ms": 44654
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 116,
+      "gender": "Laki-Laki",
+      "usia": 72,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "N52.1"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Erectile dysfunction"
+      ],
+      "coding_notes": "CAD mapped to I25.1 per reference as primary cardiology diagnosis. Disfungsi Ereksi mapped to N52.1. Hypertension not coded as BP 126/77 is normotensive and no HTN diagnosis documented.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "N52.1"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9458,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 418,
+        "output_tokens": 2738,
+        "latency_ms": 32369
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 117,
+      "gender": "Perempuan",
+      "usia": 65,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E79.0",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Hyperuricaemia without signs of inflammatory arthritis and tophaceous disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I11.9",
+        "E79.1"
+      ],
+      "pred_descs": [
+        "Hypertensive heart disease without heart failure",
+        "Secondary hyperuricemia"
+      ],
+      "coding_notes": "Mapped 'HHD' to I11.9 and 'Secondary hyperuricemia' to E79.1 based on provided source documents. Ranked HHD first due to cardiology claim context and clinical significance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 2,
+        "matched": [
+          "I11.9"
+        ],
+        "missed": [
+          "E79.0"
+        ],
+        "extra": [
+          "E79.1"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9778,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 395,
+        "output_tokens": 82043,
+        "latency_ms": 892197
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 118,
+      "gender": "Laki-Laki",
+      "usia": 52,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I50.0",
+        "K30",
+        "E11.9",
+        "R73.9"
+      ],
+      "gt_descs": [
+        "Congestive heart failure",
+        "Dyspepsia",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Hyperglycaemia, unspecified"
+      ],
+      "pred_codes": [
+        "I50.9",
+        "E11.9",
+        "N18.9",
+        "K30"
+      ],
+      "pred_descs": [
+        "Heart failure, unspecified",
+        "Type 2 diabetes mellitus without complications",
+        "Chronic kidney disease, unspecified",
+        "Functional dyspepsia"
+      ],
+      "coding_notes": "CHF mapped to I50.9 as primary diagnosis per source docs and complaint (sesak). DM mapped to E11.9 based on source profile (52yo male). Renal insufficiency mapped to N18.9. Dyspepsia mapped to K30. Hyperglycemia subsumed under DM diagnosis.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 4,
+        "n_pred": 4,
+        "matched": [
+          "E11.9",
+          "K30"
+        ],
+        "missed": [
+          "I50.0",
+          "R73.9"
+        ],
+        "extra": [
+          "I50.9",
+          "N18.9"
+        ]
+      },
+      "bleu4": 0.19,
+      "semantic_sim": 0.9778,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 473,
+        "output_tokens": 4495,
+        "latency_ms": 47211
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 119,
+      "gender": "Laki-Laki",
+      "usia": 58,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I21.1",
+        "N18.5",
+        "E11.9"
+      ],
+      "gt_descs": [
+        "Acute transmural myocardial infarction of inferior wall",
+        "Chronic kidney disease, stage 5",
+        "Non-insulin-dependent diabetes mellitus without complications"
+      ],
+      "pred_codes": [
+        "I21.4",
+        "I10",
+        "E11.9",
+        "N18.9"
+      ],
+      "pred_descs": [
+        "Acute non-ST elevation (NSTEMI) myocardial infarction",
+        "Essential (primary) hypertension",
+        "Type 2 diabetes mellitus without complications",
+        "Chronic kidney disease, unspecified"
+      ],
+      "coding_notes": "NSTEMI ranked primary due to chest pain presentation. HTN supported by vitals (171/97). DM and CKD included as comorbidities. Codes mapped directly from provided Source Documents.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.3333,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "E11.9"
+        ],
+        "missed": [
+          "I21.1",
+          "N18.5"
+        ],
+        "extra": [
+          "I10",
+          "I21.4",
+          "N18.9"
+        ]
+      },
+      "bleu4": 0.1597,
+      "semantic_sim": 0.9654,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 465,
+        "output_tokens": 4641,
+        "latency_ms": 49201
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "high"
+    },
+    {
+      "no": 120,
+      "gender": "Laki-Laki",
+      "usia": 48,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "Z09.8",
+        "I25.1"
+      ],
+      "gt_descs": [
+        "Follow-up examination after other treatment for other conditions",
+        "Atherosclerotic heart disease"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I10",
+        "D68.6"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Essential (primary) hypertension",
+        "Other specified coagulation defects"
+      ],
+      "coding_notes": "Primary diagnosis CAD mapped to I25.1 per source document. Hypertension ('hipetensi') mapped to I10 per source document. APS mapped to D68.6 per source document. Ranked by clinical significance: CAD > HTN > APS.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I25.1"
+        ],
+        "missed": [
+          "Z09.8"
+        ],
+        "extra": [
+          "D68.6",
+          "I10"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9446,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 501,
+        "output_tokens": 4513,
+        "latency_ms": 48607
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 121,
+      "gender": "Perempuan",
+      "usia": 39,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I27.2"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Other secondary pulmonary hypertension"
+      ],
+      "pred_codes": [
+        "Q21.1",
+        "I27.2",
+        "Z95.8"
+      ],
+      "pred_descs": [
+        "Atrial septal defect",
+        "Pulmonary hypertension in diseases classified elsewhere",
+        "Presence of other cardiac and vascular implants and grafts"
+      ],
+      "coding_notes": "Codes selected based on provided source documents: ASD mapped to Q21.1, secondary Pulmonary Hypertension to I27.2, and status post atrial septal occlusion device to Z95.8.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 0.5,
+        "any": 1.0,
+        "n_gt": 2,
+        "n_pred": 3,
+        "matched": [
+          "I27.2"
+        ],
+        "missed": [
+          "I25.1"
+        ],
+        "extra": [
+          "Q21.1",
+          "Z95.8"
+        ]
+      },
+      "bleu4": 0.2752,
+      "semantic_sim": 0.9533,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 476,
+        "output_tokens": 2931,
+        "latency_ms": 39599
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 122,
+      "gender": "Laki-Laki",
+      "usia": 55,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "I25.1",
+        "I20.9",
+        "I11.9"
+      ],
+      "gt_descs": [
+        "Atherosclerotic heart disease",
+        "Angina pectoris, unspecified",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "pred_codes": [
+        "I25.1",
+        "I11.9",
+        "I20.9",
+        "Z95.5"
+      ],
+      "pred_descs": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Hypertensive heart disease without heart failure",
+        "Angina pectoris, unspecified",
+        "Presence of coronary angioplasty implant and graft"
+      ],
+      "coding_notes": "Mapped 'cad' to I25.1 (4-char rule) per source. 'hhd' mapped to I11.9, which supersedes I10 for hypertension with heart disease per coding guidelines. 'aps' mapped to I20.9 (Angina). 's/p pci' mapped to Z95.5 for status. I10 excluded to avoid redundancy with I11.9.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 3,
+        "n_pred": 4,
+        "matched": [
+          "I11.9",
+          "I20.9",
+          "I25.1"
+        ],
+        "missed": [],
+        "extra": [
+          "Z95.5"
+        ]
+      },
+      "bleu4": 0.2102,
+      "semantic_sim": 0.9764,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 555,
+        "output_tokens": 5322,
+        "latency_ms": 60462
+      },
+      "rag_context_used": true,
+      "rag_chunks_n": 5,
+      "rag_confidence": "medium"
+    },
+    {
+      "no": 123,
+      "gender": "Perempuan",
+      "usia": 50,
+      "kelompok": "BPJS",
+      "gt_codes": [
+        "E05.9"
+      ],
+      "gt_descs": [
+        "Thyrotoxicosis, unspecified"
+      ],
+      "pred_codes": [
+        "I36.0",
+        "E05.9"
+      ],
+      "pred_descs": [
+        "Nonrheumatic tricuspid regurgitation",
+        "Thyrotoxicosis, unspecified"
+      ],
+      "coding_notes": "TR mild-moderate coded as I36.0 (Nonrheumatic tricuspid regurgitation). Hiperteiroid coded as E05.9 (Thyrotoxicosis, unspecified) due to lack of goiter specification. Ranked by cardiology specialty relevance.",
+      "ccr": {
+        "exact": 0.0,
+        "partial": 1.0,
+        "any": 1.0,
+        "n_gt": 1,
+        "n_pred": 2,
+        "matched": [
+          "E05.9"
+        ],
+        "missed": [],
+        "extra": [
+          "I36.0"
+        ]
+      },
+      "bleu4": 0.5,
+      "semantic_sim": 0.9255,
+      "has_error": false,
+      "error": null,
+      "usage": {
+        "input_tokens": 278,
+        "output_tokens": 3574,
+        "latency_ms": 39039
+      },
+      "rag_context_used": false,
+      "rag_chunks_n": 5,
+      "rag_confidence": null
+    }
+  ]
+}

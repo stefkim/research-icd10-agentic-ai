@@ -1,0 +1,45 @@
+2026-04-22 19:43:08,059 [INFO] ICD10_Runner — Mode: infer
+2026-04-22 19:43:08,368 [INFO] ICD10_Runner — Loaded 19 records from data/cppt_test_set.json
+2026-04-22 19:43:08,400 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=gemini-3 | model=gemini-3-flash-preview
+2026-04-22 19:43:29,909 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:43:29,926 [INFO] Agent.ICD10Coder — [1/19] #96 | codes=['I11.0', 'I50.9'] | tokens=350/136 | ETA 387s
+2026-04-22 19:44:01,036 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:44:01,038 [INFO] Agent.ICD10Coder — [2/19] #23 | codes=['I11.9', 'I35.1'] | tokens=359/124 | ETA 447s
+2026-04-22 19:44:15,885 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:44:15,889 [INFO] Agent.ICD10Coder — [3/19] #10 | codes=['I50.0', 'N18.9', 'E11.9', 'A16.2', 'K30'] | tokens=356/213 | ETA 360s
+2026-04-22 19:44:26,439 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:44:26,444 [INFO] Agent.ICD10Coder — [4/19] #110 | codes=['I25.1', 'K21.9'] | tokens=348/119 | ETA 293s
+2026-04-22 19:44:40,765 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:44:40,770 [INFO] Agent.ICD10Coder — [5/19] #46 | codes=[] | tokens=363/78 | ETA 259s
+2026-04-22 19:44:59,097 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:44:59,101 [INFO] Agent.ICD10Coder — [6/19] #42 | codes=['I25.1', 'I10', 'E11.9', 'K21.9'] | tokens=365/191 | ETA 240s
+2026-04-22 19:45:10,977 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:45:10,982 [INFO] Agent.ICD10Coder — [7/19] #39 | codes=[] | tokens=379/82 | ETA 210s
+2026-04-22 19:45:25,416 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:45:25,420 [INFO] Agent.ICD10Coder — [8/19] #26 | codes=['I20.9', 'I25.1'] | tokens=354/115 | ETA 188s
+2026-04-22 19:45:37,804 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:45:37,811 [INFO] Agent.ICD10Coder — [9/19] #22 | codes=[] | tokens=395/79 | ETA 166s
+2026-04-22 19:46:25,013 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:46:25,019 [INFO] Agent.ICD10Coder — [10/19] #101 | codes=['I20.9', 'I11.9'] | tokens=332/123 | ETA 177s
+2026-04-22 19:46:40,780 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:46:40,782 [INFO] Agent.ICD10Coder — [11/19] #82 | codes=['I25.1', 'I10'] | tokens=346/132 | ETA 154s
+2026-04-22 19:47:02,232 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:47:02,234 [INFO] Agent.ICD10Coder — [12/19] #20 | codes=[] | tokens=346/84 | ETA 136s
+2026-04-22 19:47:16,623 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 503 Service Unavailable"
+2026-04-22 19:47:16,626 [INFO] openai._base_client — Retrying request to /chat/completions in 0.391658 seconds
+2026-04-22 19:47:44,986 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:47:44,992 [INFO] Agent.ICD10Coder — [13/19] #90 | codes=['I25.1', 'I20.9', 'N19'] | tokens=359/158 | ETA 128s
+2026-04-22 19:48:40,589 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:48:40,594 [INFO] Agent.ICD10Coder — [14/19] #65 | codes=[] | tokens=373/82 | ETA 119s
+2026-04-22 19:48:51,854 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:48:51,859 [INFO] Agent.ICD10Coder — [15/19] #12 | codes=[] | tokens=383/82 | ETA 92s
+2026-04-22 19:49:10,257 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:49:10,261 [INFO] Agent.ICD10Coder — [16/19] #37 | codes=['I11.9', 'E11.9', 'K30', 'R06.0'] | tokens=329/166 | ETA 68s
+2026-04-22 19:49:42,953 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:49:42,959 [INFO] Agent.ICD10Coder — [17/19] #40 | codes=['I25.1', 'I50.0', 'I10'] | tokens=354/145 | ETA 46s
+2026-04-22 19:49:50,352 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:49:50,356 [INFO] Agent.ICD10Coder — [18/19] #76 | codes=['I20.0', 'I25.1', 'I11.0'] | tokens=381/168 | ETA 22s
+2026-04-22 19:50:00,462 [INFO] httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2026-04-22 19:50:00,467 [INFO] Agent.ICD10Coder — [19/19] #92 | codes=['I11.9', 'R00.1', 'R06.0'] | tokens=341/149 | ETA 0s
+2026-04-22 19:50:00,467 [INFO] Agent.ICD10Coder — Batch done: 19 records in 412.1s
+2026-04-22 19:50:00,471 [INFO] ICD10_Runner — Results saved → results/icd10_gemini_3.json

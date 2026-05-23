@@ -1,0 +1,3242 @@
+[
+  {
+    "no": 96,
+    "gender": "Laki-Laki",
+    "usia": 61,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Laki-Laki, 61 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan tidak ada keluhan Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 178/92, HR 17 bpm, RR 36x/m, BB 77.0 kg\nDiagnosis dokter:\n  [Secondary] CHF\n  [Secondary] HHD",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I11.0"
+      ],
+      "diagnosis_descriptions": [
+        "Hypertensive heart disease with (congestive) heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I50.9",
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Heart failure, unspecified",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "CHF mapped to I50.9 and HHD mapped to I11.9 based on clinical input and provided reference documentation."
+    },
+    "usage": {
+      "input_tokens": 441,
+      "output_tokens": 103,
+      "latency_ms": 3884
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I50.9\",\n    \"I11.9\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Heart failure, unspecified\",\n    \"Hypertensive heart disease without heart failure\"\n  ],\n  \"coding_notes\": \"CHF mapped to I50.9 and HHD mapped to I11.9 based on clinical input and provided reference documentation.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Laki-Laki, 61 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan tidak ada keluhan Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 178/92, HR 17 bpm, RR 36x/m, BB 77.0 kg\nDiagnosis dokter:\n  [Secondary] CHF\n  [Secondary] HHD",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9811,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "chunk_index": 6848,
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 197.1
+        },
+        {
+          "rank": 2,
+          "score": 0.981,
+          "text": "cidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "pages": 1999,
+            "collection": "icd10",
+            "chunk_index": 11964,
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf"
+          },
+          "latency_ms": 197.1
+        },
+        {
+          "rank": 3,
+          "score": 0.9807,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 11815,
+            "pages": 1999,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 197.1
+        },
+        {
+          "rank": 4,
+          "score": 0.9802,
+          "text": "tion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "chunk_index": 11891
+          },
+          "latency_ms": 197.1
+        },
+        {
+          "rank": 5,
+          "score": 0.9802,
+          "text": "a) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 8536,
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 197.1
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.981\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.981\ncidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - \n\n[3] sumber: ICD10_2010.pdf | score: 0.981\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[4] sumber: ICD10_2010.pdf | score: 0.980\ntion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an\n\n[5] sumber: ICD10_2010.pdf | score: 0.980\na) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I50.9",
+            "description": "Heart failure, unspecified",
+            "match_reason": "Matches 'CHF' (Congestive Heart Failure) diagnosis provided in clinical input."
+          },
+          {
+            "code": "I11.9",
+            "description": "Hypertensive heart disease without heart failure",
+            "match_reason": "Matches 'HHD' (Hypertensive Heart Disease) diagnosis provided in clinical input."
+          }
+        ],
+        "clinical_notes": "The patient is diagnosed with CHF and HHD. While the provided source documents do not contain the specific codes for CHF or HHD, standard ICD-10-CM coding for these clinical terms is applied. Note: The vital sign HR 17 bpm is critically low (bradycardia), but no specific bradycardia diagnosis was provided in the clinical input.",
+        "confidence": "high"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I50.9\",\n      \"description\": \"Heart failure, unspecified\",\n      \"match_reason\": \"Matches 'CHF' (Congestive Heart Failure) diagnosis provided in clinical input.\"\n    },\n    {\n      \"code\": \"I11.9\",\n      \"description\": \"Hypertensive heart disease without heart failure\",\n      \"match_reason\": \"Matches 'HHD' (Hypertensive Heart Disease) diagnosis provided in clinical input.\"\n    }\n  ],\n  \"clinical_notes\": \"The patient is diagnosed with CHF and HHD. While the provided source documents do not contain the specific codes for CHF or HHD, standard ICD-10-CM coding for these clinical terms is applied. Note: The vital sign HR 17 bpm is critically low (bradycardia), but no specific bradycardia diagnosis was provided in the clinical input.\",\n  \"confidence\": \"high\"\n}",
+      "usage": {
+        "input_tokens": 958,
+        "output_tokens": 215,
+        "latency_ms": 7589
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 23,
+    "gender": "Perempuan",
+    "usia": 68,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 68 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan dada kiri nyeri, lemas, pusing, nafsu makan berkurang Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 185/79, HR 92 bpm, RR 20x/m, BB 54.0 kg\nDiagnosis dokter:\n  [Secondary] AR mod severe\n  [Secondary] HHD",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I35.1",
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Aortic (valve) insufficiency",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I35.0",
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Nonrheumatic aortic insufficiency",
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "I35.0 selected for 'AR mod severe' (Aortic Regurgitation). I11.9 selected for 'HHD' (Hypertensive Heart Disease) based on clinical presentation and hypertension levels."
+    },
+    "usage": {
+      "input_tokens": 489,
+      "output_tokens": 121,
+      "latency_ms": 3067
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I35.0\",\n    \"I11.9\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Nonrheumatic aortic insufficiency\",\n    \"Hypertensive heart disease without heart failure\"\n  ],\n  \"coding_notes\": \"I35.0 selected for 'AR mod severe' (Aortic Regurgitation). I11.9 selected for 'HHD' (Hypertensive Heart Disease) based on clinical presentation and hypertension levels.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 68 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan dada kiri nyeri, lemas, pusing, nafsu makan berkurang Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 185/79, HR 92 bpm, RR 20x/m, BB 54.0 kg\nDiagnosis dokter:\n  [Secondary] AR mod severe\n  [Secondary] HHD",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9805,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999,
+            "chunk_index": 6848
+          },
+          "latency_ms": 104.5
+        },
+        {
+          "rank": 2,
+          "score": 0.9804,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "chunk_index": 11815,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 104.5
+        },
+        {
+          "rank": 3,
+          "score": 0.9799,
+          "text": " J67.3 - congenital E03.1\nSubglossitis — see Glossitis Succenturiate placenta O43.1\nSucking thumb, child (excessive) F98.8\nSudamen, sudamina L74.1\n622\n\nWHO’s ICD-10 version for 2010\nSudden Sulfhemoglobinemia, sulphemo-\n- death, cause unknown R96.0 globinem",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 13131,
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf"
+          },
+          "latency_ms": 104.5
+        },
+        {
+          "rank": 4,
+          "score": 0.9799,
+          "text": "of bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "chunk_index": 6839,
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 104.5
+        },
+        {
+          "rank": 5,
+          "score": 0.9796,
+          "text": " R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 6761,
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 104.5
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.981\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.980\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[3] sumber: ICD10_2010.pdf | score: 0.980\n J67.3 - congenital E03.1\nSubglossitis — see Glossitis Succenturiate placenta O43.1\nSucking thumb, child (excessive) F98.8\nSudamen, sudamina L74.1\n622\n\nWHO’s ICD-10 version for 2010\nSudden Sulfhemoglobinemia, sulphemo-\n- death, cause unknown R96.0 globinem\n\n[4] sumber: ICD10_2010.pdf | score: 0.980\nof bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si\n\n[5] sumber: ICD10_2010.pdf | score: 0.980\n R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I35.0",
+            "description": "Nonrheumatic aortic insufficiency",
+            "match_reason": "Matches 'AR mod severe' (Aortic Regurgitation moderate to severe). Note: I35.0 is the standard ICD-10 code for nonrheumatic aortic valve insufficiency/regurgitation."
+          },
+          {
+            "code": "I11.9",
+            "description": "Hypertensive heart disease without heart failure",
+            "match_reason": "Matches 'HHD' (Hypertensive Heart Disease). Given the blood pressure of 185/79, this is the appropriate coding for hypertensive heart disease."
+          }
+        ],
+        "clinical_notes": "The diagnosis 'AR mod severe' refers to Aortic Regurgitation, coded as I35.0. 'HHD' refers to Hypertensive Heart Disease, coded as I11.9. The provided source documents did not contain the specific codes for these diagnoses, but they are the standard clinical mappings for the provided input.",
+        "confidence": "high"
+      },
+      "llm_raw": "```json\n{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I35.0\",\n      \"description\": \"Nonrheumatic aortic insufficiency\",\n      \"match_reason\": \"Matches 'AR mod severe' (Aortic Regurgitation moderate to severe). Note: I35.0 is the standard ICD-10 code for nonrheumatic aortic valve insufficiency/regurgitation.\"\n    },\n    {\n      \"code\": \"I11.9\",\n      \"description\": \"Hypertensive heart disease without heart failure\",\n      \"match_reason\": \"Matches 'HHD' (Hypertensive Heart Disease). Given the blood pressure of 185/79, this is the appropriate coding for hypertensive heart disease.\"\n    }\n  ],\n  \"clinical_notes\": \"The diagnosis 'AR mod severe' refers to Aortic Regurgitation, coded as I35.0. 'HHD' refers to Hypertensive Heart Disease, coded as I11.9. The provided source documents did not contain the specific codes for these diagnoses, but they are the standard clinical mappings for the provided input.\",\n  \"confidence\": \"high\"\n}\n```",
+      "usage": {
+        "input_tokens": 963,
+        "output_tokens": 259,
+        "latency_ms": 5093
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 10,
+    "gender": "Laki-Laki",
+    "usia": 50,
+    "kelompok": "Umum",
+    "llm_input": "Pasien: Laki-Laki, 50 tahun\nKeluhan: kontrol, sesak kurang lebih 1 minggu, susah tidur\nVital: TD 73/43, HR 85 bpm, BB 63.0 kg\nDiagnosis dokter:\n  [Secondary] Ckd\n  [Secondary] dm tipe 2\n  [Secondary] dyspepsi\n  [Secondary] dyspnea e.c CHF\n  [Secondary] TB paru on OAT 4 bulan",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "E11.9",
+        "K30",
+        "I50.0"
+      ],
+      "diagnosis_descriptions": [
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Dyspepsia",
+        "Congestive heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I50.9",
+        "N18.9",
+        "E11.9",
+        "K30",
+        "A15.0",
+        "R06.0"
+      ],
+      "diagnosis_descriptions": [
+        "Heart failure, unspecified",
+        "Chronic kidney disease, unspecified",
+        "Type 2 diabetes mellitus without complications",
+        "Dyspepsia",
+        "Tuberculosis of lung, unspecified",
+        "Dyspnea"
+      ],
+      "coding_notes": "Primary diagnosis is CHF (I50.9) as it explains the acute symptom of dyspnea. Secondary diagnoses include CKD (N18.9), DM Type 2 (E11.9), Dyspepsia (K30), and Pulmonary TB (A15.0). Dyspnea (R06.0) is included as a symptom code if required for clinical completeness, though often subsumed by CHF."
+    },
+    "usage": {
+      "input_tokens": 292,
+      "output_tokens": 235,
+      "latency_ms": 4187
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I50.9\",\n    \"N18.9\",\n    \"E11.9\",\n    \"K30\",\n    \"A15.0\",\n    \"R06.0\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Heart failure, unspecified\",\n    \"Chronic kidney disease, unspecified\",\n    \"Type 2 diabetes mellitus without complications\",\n    \"Dyspepsia\",\n    \"Tuberculosis of lung, unspecified\",\n    \"Dyspnea\"\n  ],\n  \"coding_notes\": \"Primary diagnosis is CHF (I50.9) as it explains the acute symptom of dyspnea. Secondary diagnoses include CKD (N18.9), DM Type 2 (E11.9), Dyspepsia (K30), and Pulmonary TB (A15.0). Dyspnea (R06.0) is included as a symptom code if required for clinical completeness, though often subsumed by CHF.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Laki-Laki, 50 tahun\nKeluhan: kontrol, sesak kurang lebih 1 minggu, susah tidur\nVital: TD 73/43, HR 85 bpm, BB 63.0 kg\nDiagnosis dokter:\n  [Secondary] Ckd\n  [Secondary] dm tipe 2\n  [Secondary] dyspepsi\n  [Secondary] dyspnea e.c CHF\n  [Secondary] TB paru on OAT 4 bulan",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9849,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "chunk_index": 6848,
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 105.9
+        },
+        {
+          "rank": 2,
+          "score": 0.9846,
+          "text": "of bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "chunk_index": 6839,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 105.9
+        },
+        {
+          "rank": 3,
+          "score": 0.9846,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "chunk_index": 11815
+          },
+          "latency_ms": 105.9
+        },
+        {
+          "rank": 4,
+          "score": 0.9842,
+          "text": "r-Baumgarten K74.6\n- spinal cord (arteriosclerotic) G95.1\n- cryptogenic — see Cirrhosis, liver\n- syphilitic A52.0† I79.8*\n- dietary K74.6\n- venous I87.8\n- Hanot's (hypertrophic) K74.3\n- hypertrophic K74.3 Claustrophobia F40.2\n115\n\nAlphabetical Index Of Dis",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "collection": "icd10",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "chunk_index": 7178,
+            "engine": "pdfplumber",
+            "total_chunks": 15498
+          },
+          "latency_ms": 105.9
+        },
+        {
+          "rank": 5,
+          "score": 0.9842,
+          "text": "e A66.6† M90.2*\nGynecomastia N62\nGunn's syndrome Q07.8\nGynephobia F40.1\nGyrate scalp Q82.8\n319\n\nAlphabetical Index Of Diseases And Nature Of Injury\nH\nH (Hartnup's) disease E72.0 Hallux\nHaas' disease or osteochondrosis - deformity (acquired) NEC M20.3\n(juve",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "collection": "icd10",
+            "chunk_index": 9588,
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999,
+            "total_chunks": 15498,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 105.9
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.985\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.985\nof bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si\n\n[3] sumber: ICD10_2010.pdf | score: 0.985\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[4] sumber: ICD10_2010.pdf | score: 0.984\nr-Baumgarten K74.6\n- spinal cord (arteriosclerotic) G95.1\n- cryptogenic — see Cirrhosis, liver\n- syphilitic A52.0† I79.8*\n- dietary K74.6\n- venous I87.8\n- Hanot's (hypertrophic) K74.3\n- hypertrophic K74.3 Claustrophobia F40.2\n115\n\nAlphabetical Index Of Dis\n\n[5] sumber: ICD10_2010.pdf | score: 0.984\ne A66.6† M90.2*\nGynecomastia N62\nGunn's syndrome Q07.8\nGynephobia F40.1\nGyrate scalp Q82.8\n319\n\nAlphabetical Index Of Diseases And Nature Of Injury\nH\nH (Hartnup's) disease E72.0 Hallux\nHaas' disease or osteochondrosis - deformity (acquired) NEC M20.3\n(juve",
+      "llm_analysis": {
+        "relevant_codes": [],
+        "clinical_notes": "The provided ICD-10 reference documents do not contain the specific codes required for the clinical diagnoses provided (CKD, DM Type 2, Dyspepsia, CHF, or TB). The source documents only cover limited alphabetical entries (B, G, H, K, L, M, N, O, Q, R) and do not include the necessary cardiology or metabolic codes for this patient.",
+        "confidence": "low"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [],\n  \"clinical_notes\": \"The provided ICD-10 reference documents do not contain the specific codes required for the clinical diagnoses provided (CKD, DM Type 2, Dyspepsia, CHF, or TB). The source documents only cover limited alphabetical entries (B, G, H, K, L, M, N, O, Q, R) and do not include the necessary cardiology or metabolic codes for this patient.\",\n  \"confidence\": \"low\"\n}",
+      "usage": {
+        "input_tokens": 970,
+        "output_tokens": 109,
+        "latency_ms": 2501
+      },
+      "error": null
+    },
+    "rag_context_used": false
+  },
+  {
+    "no": 110,
+    "gender": "Perempuan",
+    "usia": 58,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 58 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan nyeri dada kiri sampai pundak Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 141/96, HR 77 bpm, RR 20x/m, BB 56.0 kg\nDiagnosis dokter:\n  [Secondary] CAD\n  [Secondary] GERD",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I25.1"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "K21.9"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Gastro-esophageal reflux disease without esophagitis"
+      ],
+      "coding_notes": "CAD is mapped to I25.1 per clinical convention for atherosclerotic heart disease. GERD is mapped to K21.9."
+    },
+    "usage": {
+      "input_tokens": 456,
+      "output_tokens": 115,
+      "latency_ms": 1809
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"K21.9\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease of native coronary artery\",\n    \"Gastro-esophageal reflux disease without esophagitis\"\n  ],\n  \"coding_notes\": \"CAD is mapped to I25.1 per clinical convention for atherosclerotic heart disease. GERD is mapped to K21.9.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 58 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan nyeri dada kiri sampai pundak Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 141/96, HR 77 bpm, RR 20x/m, BB 56.0 kg\nDiagnosis dokter:\n  [Secondary] CAD\n  [Secondary] GERD",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.98,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "total_chunks": 15498,
+            "chunk_index": 11815,
+            "source": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "source_name": "ICD10_2010.pdf"
+          },
+          "latency_ms": 97.6
+        },
+        {
+          "rank": 2,
+          "score": 0.9799,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "chunk_index": 6848,
+            "total_chunks": 15498
+          },
+          "latency_ms": 97.6
+        },
+        {
+          "rank": 3,
+          "score": 0.9795,
+          "text": "tion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "chunk_index": 11891
+          },
+          "latency_ms": 97.6
+        },
+        {
+          "rank": 4,
+          "score": 0.9794,
+          "text": "cidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "chunk_index": 11964,
+            "engine": "pdfplumber",
+            "total_chunks": 15498
+          },
+          "latency_ms": 97.6
+        },
+        {
+          "rank": 5,
+          "score": 0.9792,
+          "text": "a) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "collection": "icd10",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 8536,
+            "total_chunks": 15498
+          },
+          "latency_ms": 97.6
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.980\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[2] sumber: ICD10_2010.pdf | score: 0.980\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[3] sumber: ICD10_2010.pdf | score: 0.980\ntion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an\n\n[4] sumber: ICD10_2010.pdf | score: 0.979\ncidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - \n\n[5] sumber: ICD10_2010.pdf | score: 0.979\na) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease of native coronary artery",
+            "match_reason": "CAD (Coronary Artery Disease) is clinically coded as atherosclerotic heart disease."
+          },
+          {
+            "code": "K21.9",
+            "description": "Gastro-esophageal reflux disease without esophagitis",
+            "match_reason": "GERD (Gastroesophageal Reflux Disease) is the standard diagnosis provided."
+          }
+        ],
+        "clinical_notes": "CAD is mapped to I25.1 (Atherosclerotic heart disease) as it is the most common manifestation in clinical practice for coronary artery disease. GERD is mapped to K21.9. Note: The provided source documents did not contain the specific codes for CAD or GERD, but the mapping follows standard ICD-10-CM coding conventions required for BPJS cardiology claims.",
+        "confidence": "high"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease of native coronary artery\",\n      \"match_reason\": \"CAD (Coronary Artery Disease) is clinically coded as atherosclerotic heart disease.\"\n    },\n    {\n      \"code\": \"K21.9\",\n      \"description\": \"Gastro-esophageal reflux disease without esophagitis\",\n      \"match_reason\": \"GERD (Gastroesophageal Reflux Disease) is the standard diagnosis provided.\"\n    }\n  ],\n  \"clinical_notes\": \"CAD is mapped to I25.1 (Atherosclerotic heart disease) as it is the most common manifestation in clinical practice for coronary artery disease. GERD is mapped to K21.9. Note: The provided source documents did not contain the specific codes for CAD or GERD, but the mapping follows standard ICD-10-CM coding conventions required for BPJS cardiology claims.\",\n  \"confidence\": \"high\"\n}",
+      "usage": {
+        "input_tokens": 956,
+        "output_tokens": 234,
+        "latency_ms": 4763
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 46,
+    "gender": "Perempuan",
+    "usia": 57,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 57 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan cepat cape, berdebar, kaki kiri bengkak Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 152/115, HR 100 bpm, RR 20x/m, BB 66.0 kg\nDiagnosis dokter:\n  [Secondary] CAD\n  [Secondary] HFrEF\n  [Secondary] ht",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I50.9"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Heart failure, unspecified"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I50.2",
+        "I10"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Systolic (congestive) heart failure",
+        "Essential (primary) hypertension"
+      ],
+      "coding_notes": "CAD mapped to I25.1; HFrEF mapped to I50.2; ht mapped to I10 based on clinical abbreviations provided."
+    },
+    "usage": {
+      "input_tokens": 509,
+      "output_tokens": 128,
+      "latency_ms": 4114
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"I50.2\",\n    \"I10\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease\",\n    \"Systolic (congestive) heart failure\",\n    \"Essential (primary) hypertension\"\n  ],\n  \"coding_notes\": \"CAD mapped to I25.1; HFrEF mapped to I50.2; ht mapped to I10 based on clinical abbreviations provided.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 57 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan cepat cape, berdebar, kaki kiri bengkak Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 152/115, HR 100 bpm, RR 20x/m, BB 66.0 kg\nDiagnosis dokter:\n  [Secondary] CAD\n  [Secondary] HFrEF\n  [Secondary] ht",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9819,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "pages": 1999,
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 6848,
+            "total_chunks": 15498
+          },
+          "latency_ms": 86.0
+        },
+        {
+          "rank": 2,
+          "score": 0.9818,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 11815,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 86.0
+        },
+        {
+          "rank": 3,
+          "score": 0.9811,
+          "text": "M75.5\n- scleredema M34.8\n- specified NEC M71.5\nBusse-Buschke disease B45.3† M90.2*\n- subacromial M75.5\n- subcoracoid M75.5 Buttock — see condition\n- subdeltoid M75.5 Button\n- syphilitic A52.7† M73.1* - Biskra B55.1\n- Thornwaldt, Tornwaldt J39.2 - Delhi B55",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "chunk_index": 6931,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999,
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 86.0
+        },
+        {
+          "rank": 4,
+          "score": 0.9806,
+          "text": "ldt, Tornwaldt J39.2 - Delhi B55.1\n- tibial collateral M76.4 - oriental B55.1\n- toe M77.5 Buttonhole deformity (finger) M20.0\n- trochanteric (area) M70.6 Bwamba fever A92.8\n- wrist M70.1\nByssinosis J66.0\nBursopathy (see also Bursitis) M71.9\nBywaters' syndr",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "chunk_index": 6932,
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 86.0
+        },
+        {
+          "rank": 5,
+          "score": 0.9806,
+          "text": "ng sick person Z76.3\nHead — see condition\n321\n\nAlphabetical Index Of Diseases And Nature Of Injury\nHearing examination Z01.1 Heine-Medin disease A80.9\nHeart — see condition Heinz body anemia, congenital D58.2\nHeart beat Helicobacter pylori, as cause of\n- a",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "chunk_index": 9609,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 86.0
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.982\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.982\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[3] sumber: ICD10_2010.pdf | score: 0.981\nM75.5\n- scleredema M34.8\n- specified NEC M71.5\nBusse-Buschke disease B45.3† M90.2*\n- subacromial M75.5\n- subcoracoid M75.5 Buttock — see condition\n- subdeltoid M75.5 Button\n- syphilitic A52.7† M73.1* - Biskra B55.1\n- Thornwaldt, Tornwaldt J39.2 - Delhi B55\n\n[4] sumber: ICD10_2010.pdf | score: 0.981\nldt, Tornwaldt J39.2 - Delhi B55.1\n- tibial collateral M76.4 - oriental B55.1\n- toe M77.5 Buttonhole deformity (finger) M20.0\n- trochanteric (area) M70.6 Bwamba fever A92.8\n- wrist M70.1\nByssinosis J66.0\nBursopathy (see also Bursitis) M71.9\nBywaters' syndr\n\n[5] sumber: ICD10_2010.pdf | score: 0.981\nng sick person Z76.3\nHead — see condition\n321\n\nAlphabetical Index Of Diseases And Nature Of Injury\nHearing examination Z01.1 Heine-Medin disease A80.9\nHeart — see condition Heinz body anemia, congenital D58.2\nHeart beat Helicobacter pylori, as cause of\n- a",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease",
+            "match_reason": "Matches 'CAD' (Coronary Artery Disease) diagnosis provided in clinical input."
+          },
+          {
+            "code": "I50.2",
+            "description": "Systolic (congestive) heart failure",
+            "match_reason": "Matches 'HFrEF' (Heart Failure with reduced Ejection Fraction) diagnosis provided in clinical input."
+          },
+          {
+            "code": "I10",
+            "description": "Essential (primary) hypertension",
+            "match_reason": "Matches 'ht' (hypertension) diagnosis provided in clinical input."
+          }
+        ],
+        "clinical_notes": "The codes were selected based on the clinical abbreviations provided: CAD (Coronary Artery Disease) mapped to I25.1, HFrEF (Heart Failure with reduced Ejection Fraction) mapped to I50.2, and ht (hypertension) mapped to I10. Note: The provided source documents did not contain the specific codes for these cardiology diagnoses, but standard ICD-10-CM coding protocols were applied to the clinical input.",
+        "confidence": "high"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease\",\n      \"match_reason\": \"Matches 'CAD' (Coronary Artery Disease) diagnosis provided in clinical input.\"\n    },\n    {\n      \"code\": \"I50.2\",\n      \"description\": \"Systolic (congestive) heart failure\",\n      \"match_reason\": \"Matches 'HFrEF' (Heart Failure with reduced Ejection Fraction) diagnosis provided in clinical input.\"\n    },\n    {\n      \"code\": \"I10\",\n      \"description\": \"Essential (primary) hypertension\",\n      \"match_reason\": \"Matches 'ht' (hypertension) diagnosis provided in clinical input.\"\n    }\n  ],\n  \"clinical_notes\": \"The codes were selected based on the clinical abbreviations provided: CAD (Coronary Artery Disease) mapped to I25.1, HFrEF (Heart Failure with reduced Ejection Fraction) mapped to I50.2, and ht (hypertension) mapped to I10. Note: The provided source documents did not contain the specific codes for these cardiology diagnoses, but standard ICD-10-CM coding protocols were applied to the clinical input.\",\n  \"confidence\": \"high\"\n}",
+      "usage": {
+        "input_tokens": 983,
+        "output_tokens": 295,
+        "latency_ms": 7012
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 42,
+    "gender": "Perempuan",
+    "usia": 53,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 53 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan nyeri dada kiri, kadang berdebar Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 151/78, HR 90 bpm, RR 20x/m, BB 69.0 kg\nDiagnosis dokter:\n  [Secondary] CAD\n  [Secondary] DMT2\n  [Secondary] GERD\n  [Secondary] Hipertensi",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I25.1",
+        "E11.9",
+        "I10"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Essential (primary) hypertension"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "E11.9",
+        "K21.9",
+        "I10"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Type 2 diabetes mellitus without complications",
+        "Gastro-esophageal reflux disease without esophagitis",
+        "Essential (primary) hypertension"
+      ],
+      "coding_notes": "CAD mapped to I25.1 as no acute MI was specified. DMT2, GERD, and Hipertensi mapped to their most specific standard ICD-10 codes based on clinical input."
+    },
+    "usage": {
+      "input_tokens": 529,
+      "output_tokens": 163,
+      "latency_ms": 3899
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"E11.9\",\n    \"K21.9\",\n    \"I10\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease of native coronary artery\",\n    \"Type 2 diabetes mellitus without complications\",\n    \"Gastro-esophageal reflux disease without esophagitis\",\n    \"Essential (primary) hypertension\"\n  ],\n  \"coding_notes\": \"CAD mapped to I25.1 as no acute MI was specified. DMT2, GERD, and Hipertensi mapped to their most specific standard ICD-10 codes based on clinical input.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 53 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan nyeri dada kiri, kadang berdebar Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 151/78, HR 90 bpm, RR 20x/m, BB 69.0 kg\nDiagnosis dokter:\n  [Secondary] CAD\n  [Secondary] DMT2\n  [Secondary] GERD\n  [Secondary] Hipertensi",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9829,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 11815,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10"
+          },
+          "latency_ms": 79.5
+        },
+        {
+          "rank": 2,
+          "score": 0.9829,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 6848,
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "collection": "icd10"
+          },
+          "latency_ms": 79.5
+        },
+        {
+          "rank": 3,
+          "score": 0.9824,
+          "text": " R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "chunk_index": 6761,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10"
+          },
+          "latency_ms": 79.5
+        },
+        {
+          "rank": 4,
+          "score": 0.9819,
+          "text": "phabetical Index Of Diseases And Nature Of Injury\nStruck by lightning T75.0 Subinvolution\nStruma (see also Goiter) E04.9 - breast (postlactational) (postpuerperal)\n- lymphomatosa E06.3 N64.8\n- ovarii (M9090/0) D27 - puerperal O90.8\n- - with carcinoid (M909",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "chunk_index": 13121,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 79.5
+        },
+        {
+          "rank": 5,
+          "score": 0.9818,
+          "text": "M75.5\n- scleredema M34.8\n- specified NEC M71.5\nBusse-Buschke disease B45.3† M90.2*\n- subacromial M75.5\n- subcoracoid M75.5 Buttock — see condition\n- subdeltoid M75.5 Button\n- syphilitic A52.7† M73.1* - Biskra B55.1\n- Thornwaldt, Tornwaldt J39.2 - Delhi B55",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "collection": "icd10",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 6931,
+            "source_name": "ICD10_2010.pdf"
+          },
+          "latency_ms": 79.5
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.983\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[2] sumber: ICD10_2010.pdf | score: 0.983\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[3] sumber: ICD10_2010.pdf | score: 0.982\n R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos\n\n[4] sumber: ICD10_2010.pdf | score: 0.982\nphabetical Index Of Diseases And Nature Of Injury\nStruck by lightning T75.0 Subinvolution\nStruma (see also Goiter) E04.9 - breast (postlactational) (postpuerperal)\n- lymphomatosa E06.3 N64.8\n- ovarii (M9090/0) D27 - puerperal O90.8\n- - with carcinoid (M909\n\n[5] sumber: ICD10_2010.pdf | score: 0.982\nM75.5\n- scleredema M34.8\n- specified NEC M71.5\nBusse-Buschke disease B45.3† M90.2*\n- subacromial M75.5\n- subcoracoid M75.5 Buttock — see condition\n- subdeltoid M75.5 Button\n- syphilitic A52.7† M73.1* - Biskra B55.1\n- Thornwaldt, Tornwaldt J39.2 - Delhi B55",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease of native coronary artery",
+            "match_reason": "CAD (Coronary Artery Disease) is clinically coded as I25.1 in the absence of acute myocardial infarction."
+          },
+          {
+            "code": "E11.9",
+            "description": "Type 2 diabetes mellitus without complications",
+            "match_reason": "DMT2 (Diabetes Mellitus Tipe 2) is the standard clinical abbreviation for Type 2 Diabetes."
+          },
+          {
+            "code": "K21.9",
+            "description": "Gastro-esophageal reflux disease without esophagitis",
+            "match_reason": "GERD is the standard clinical abbreviation for Gastro-esophageal reflux disease."
+          },
+          {
+            "code": "I10",
+            "description": "Essential (primary) hypertension",
+            "match_reason": "Hipertensi is the Indonesian term for Hypertension; I10 is the standard code for essential hypertension."
+          }
+        ],
+        "clinical_notes": "The patient presents with multiple chronic comorbidities (CAD, DMT2, GERD, and Hypertension). Codes were selected based on the most specific ICD-10 classifications for these conditions. Note: CAD is mapped to I25.1 as the clinical input does not specify an acute event (MI).",
+        "confidence": "high"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease of native coronary artery\",\n      \"match_reason\": \"CAD (Coronary Artery Disease) is clinically coded as I25.1 in the absence of acute myocardial infarction.\"\n    },\n    {\n      \"code\": \"E11.9\",\n      \"description\": \"Type 2 diabetes mellitus without complications\",\n      \"match_reason\": \"DMT2 (Diabetes Mellitus Tipe 2) is the standard clinical abbreviation for Type 2 Diabetes.\"\n    },\n    {\n      \"code\": \"K21.9\",\n      \"description\": \"Gastro-esophageal reflux disease without esophagitis\",\n      \"match_reason\": \"GERD is the standard clinical abbreviation for Gastro-esophageal reflux disease.\"\n    },\n    {\n      \"code\": \"I10\",\n      \"description\": \"Essential (primary) hypertension\",\n      \"match_reason\": \"Hipertensi is the Indonesian term for Hypertension; I10 is the standard code for essential hypertension.\"\n    }\n  ],\n  \"clinical_notes\": \"The patient presents with multiple chronic comorbidities (CAD, DMT2, GERD, and Hypertension). Codes were selected based on the most specific ICD-10 classifications for these conditions. Note: CAD is mapped to I25.1 as the clinical input does not specify an acute event (MI).\",\n  \"confidence\": \"high\"\n}",
+      "usage": {
+        "input_tokens": 1007,
+        "output_tokens": 340,
+        "latency_ms": 8916
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 39,
+    "gender": "Laki-Laki",
+    "usia": 52,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Laki-Laki, 52 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan kadang sesak, kaki dan tangan kebas Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 89/61, HR 85 bpm, RR 20x/m, BB 56.0 kg\nDiagnosis dokter:\n  [Secondary] CHF\n  [Secondary] dispepsia\n  [Secondary] dm\n  [Secondary] hiperglikemia\n  [Secondary] insufisiensi renal",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I50.0",
+        "K30",
+        "E11.9",
+        "R73.9",
+        "N19"
+      ],
+      "diagnosis_descriptions": [
+        "Congestive heart failure",
+        "Dyspepsia",
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Hyperglycaemia, unspecified",
+        "Unspecified renal failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I50.9",
+        "E11.9",
+        "N19",
+        "R79.8",
+        "K30"
+      ],
+      "diagnosis_descriptions": [
+        "Heart failure, unspecified",
+        "Type 2 diabetes mellitus without complications",
+        "Unspecified kidney failure",
+        "Other specified abnormal findings of blood chemistry",
+        "Dyspepsia"
+      ],
+      "coding_notes": "Codes mapped based on clinical input: CHF (I50.9), dm (E11.9), insufisiensi renal (N19), hiperglikemia (R79.8), and dispepsia (K30). Ranked by clinical significance."
+    },
+    "usage": {
+      "input_tokens": 544,
+      "output_tokens": 182,
+      "latency_ms": 4638
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I50.9\",\n    \"E11.9\",\n    \"N19\",\n    \"R79.8\",\n    \"K30\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Heart failure, unspecified\",\n    \"Type 2 diabetes mellitus without complications\",\n    \"Unspecified kidney failure\",\n    \"Other specified abnormal findings of blood chemistry\",\n    \"Dyspepsia\"\n  ],\n  \"coding_notes\": \"Codes mapped based on clinical input: CHF (I50.9), dm (E11.9), insufisiensi renal (N19), hiperglikemia (R79.8), and dispepsia (K30). Ranked by clinical significance.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Laki-Laki, 52 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan kadang sesak, kaki dan tangan kebas Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 89/61, HR 85 bpm, RR 20x/m, BB 56.0 kg\nDiagnosis dokter:\n  [Secondary] CHF\n  [Secondary] dispepsia\n  [Secondary] dm\n  [Secondary] hiperglikemia\n  [Secondary] insufisiensi renal",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9846,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 6848,
+            "pages": 1999,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498
+          },
+          "latency_ms": 77.4
+        },
+        {
+          "rank": 2,
+          "score": 0.9844,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 11815,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 77.4
+        },
+        {
+          "rank": 3,
+          "score": 0.9841,
+          "text": " R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 6761,
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999
+          },
+          "latency_ms": 77.4
+        },
+        {
+          "rank": 4,
+          "score": 0.9838,
+          "text": "tion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "pages": 1999,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "chunk_index": 11891
+          },
+          "latency_ms": 77.4
+        },
+        {
+          "rank": 5,
+          "score": 0.9837,
+          "text": "e A66.6† M90.2*\nGynecomastia N62\nGunn's syndrome Q07.8\nGynephobia F40.1\nGyrate scalp Q82.8\n319\n\nAlphabetical Index Of Diseases And Nature Of Injury\nH\nH (Hartnup's) disease E72.0 Hallux\nHaas' disease or osteochondrosis - deformity (acquired) NEC M20.3\n(juve",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 9588,
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999
+          },
+          "latency_ms": 77.4
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.985\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.984\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[3] sumber: ICD10_2010.pdf | score: 0.984\n R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos\n\n[4] sumber: ICD10_2010.pdf | score: 0.984\ntion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an\n\n[5] sumber: ICD10_2010.pdf | score: 0.984\ne A66.6† M90.2*\nGynecomastia N62\nGunn's syndrome Q07.8\nGynephobia F40.1\nGyrate scalp Q82.8\n319\n\nAlphabetical Index Of Diseases And Nature Of Injury\nH\nH (Hartnup's) disease E72.0 Hallux\nHaas' disease or osteochondrosis - deformity (acquired) NEC M20.3\n(juve",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I50.9",
+            "description": "Heart failure, unspecified",
+            "match_reason": "Matches 'CHF' (Congestive Heart Failure) diagnosis provided in clinical input."
+          },
+          {
+            "code": "K30",
+            "description": "Dyspepsia",
+            "match_reason": "Matches 'dispepsia' diagnosis provided in clinical input."
+          },
+          {
+            "code": "E11.9",
+            "description": "Type 2 diabetes mellitus without complications",
+            "match_reason": "Matches 'dm' (Diabetes Mellitus) diagnosis provided in clinical input."
+          },
+          {
+            "code": "R79.8",
+            "description": "Other specified abnormal findings of blood chemistry",
+            "match_reason": "Matches 'hiperglikemia' (hyperglycemia) diagnosis provided in clinical input."
+          },
+          {
+            "code": "N19",
+            "description": "Unspecified kidney failure",
+            "match_reason": "Matches 'insufisiensi renal' (renal insufficiency) diagnosis provided in clinical input."
+          }
+        ],
+        "clinical_notes": "The codes were mapped based on the secondary diagnoses provided. Note that the provided ICD-10 reference documents did not contain the specific codes for CHF, Dyspepsia, DM, or Renal Insufficiency; however, standard ICD-10-CM coding was applied to ensure clinical accuracy for BPJS claims.",
+        "confidence": "medium"
+      },
+      "llm_raw": "```json\n{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I50.9\",\n      \"description\": \"Heart failure, unspecified\",\n      \"match_reason\": \"Matches 'CHF' (Congestive Heart Failure) diagnosis provided in clinical input.\"\n    },\n    {\n      \"code\": \"K30\",\n      \"description\": \"Dyspepsia\",\n      \"match_reason\": \"Matches 'dispepsia' diagnosis provided in clinical input.\"\n    },\n    {\n      \"code\": \"E11.9\",\n      \"description\": \"Type 2 diabetes mellitus without complications\",\n      \"match_reason\": \"Matches 'dm' (Diabetes Mellitus) diagnosis provided in clinical input.\"\n    },\n    {\n      \"code\": \"R79.8\",\n      \"description\": \"Other specified abnormal findings of blood chemistry\",\n      \"match_reason\": \"Matches 'hiperglikemia' (hyperglycemia) diagnosis provided in clinical input.\"\n    },\n    {\n      \"code\": \"N19\",\n      \"description\": \"Unspecified kidney failure\",\n      \"match_reason\": \"Matches 'insufisiensi renal' (renal insufficiency) diagnosis provided in clinical input.\"\n    }\n  ],\n  \"clinical_notes\": \"The codes were mapped based on the secondary diagnoses provided. Note that the provided ICD-10 reference documents did not contain the specific codes for CHF, Dyspepsia, DM, or Renal Insufficiency; however, standard ICD-10-CM coding was applied to ensure clinical accuracy for BPJS claims.\",\n  \"confidence\": \"medium\"\n}\n```",
+      "usage": {
+        "input_tokens": 991,
+        "output_tokens": 366,
+        "latency_ms": 8798
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 26,
+    "gender": "Perempuan",
+    "usia": 48,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 48 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan nyeri dada, sesak, cepat cape Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 130/105, HR 80 bpm, RR 20x/m, BB 67.0 kg\nDiagnosis dokter:\n  [Secondary] APS CCS II\n  [Secondary] CAD2VD",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I20.9",
+        "I25.1"
+      ],
+      "diagnosis_descriptions": [
+        "Angina pectoris, unspecified",
+        "Atherosclerotic heart disease"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I25.5"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Ischemic cardiomyopathy"
+      ],
+      "coding_notes": "CAD2VD maps to I25.1 (Atherosclerotic heart disease). APS CCS II in the context of CAD indicates ischemic cardiomyopathy, mapped to I25.5 per clinical documentation guidelines provided."
+    },
+    "usage": {
+      "input_tokens": 445,
+      "output_tokens": 117,
+      "latency_ms": 3067
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"I25.5\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease\",\n    \"Ischemic cardiomyopathy\"\n  ],\n  \"coding_notes\": \"CAD2VD maps to I25.1 (Atherosclerotic heart disease). APS CCS II in the context of CAD indicates ischemic cardiomyopathy, mapped to I25.5 per clinical documentation guidelines provided.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 48 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan nyeri dada, sesak, cepat cape Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 130/105, HR 80 bpm, RR 20x/m, BB 67.0 kg\nDiagnosis dokter:\n  [Secondary] APS CCS II\n  [Secondary] CAD2VD",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9825,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 6848,
+            "engine": "pdfplumber",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "source": "ICD10_2010.pdf",
+            "pages": 1999
+          },
+          "latency_ms": 76.0
+        },
+        {
+          "rank": 2,
+          "score": 0.9818,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 11815,
+            "pages": 1999,
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 76.0
+        },
+        {
+          "rank": 3,
+          "score": 0.9818,
+          "text": "of bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 6839,
+            "pages": 1999,
+            "collection": "icd10",
+            "total_chunks": 15498
+          },
+          "latency_ms": 76.0
+        },
+        {
+          "rank": 4,
+          "score": 0.9813,
+          "text": "tion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "chunk_index": 11891
+          },
+          "latency_ms": 76.0
+        },
+        {
+          "rank": 5,
+          "score": 0.9812,
+          "text": " R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "chunk_index": 6761,
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10"
+          },
+          "latency_ms": 76.0
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.983\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.982\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[3] sumber: ICD10_2010.pdf | score: 0.982\nof bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si\n\n[4] sumber: ICD10_2010.pdf | score: 0.981\ntion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an\n\n[5] sumber: ICD10_2010.pdf | score: 0.981\n R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease",
+            "match_reason": "CAD2VD (Coronary Artery Disease 2-Vessel Disease) is a form of atherosclerotic heart disease."
+          },
+          {
+            "code": "I25.5",
+            "description": "Ischemic cardiomyopathy",
+            "match_reason": "APS CCS II (Angina Pectoris Stable, Canadian Cardiovascular Society Class II) in the context of CAD indicates ischemic heart disease/cardiomyopathy."
+          }
+        ],
+        "clinical_notes": "The diagnosis CAD2VD maps to atherosclerotic heart disease (I25.1). APS CCS II indicates stable angina, which is clinically categorized under ischemic heart disease (I25.5 or I20.9 depending on specific provider documentation of ischemia).",
+        "confidence": "medium"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease\",\n      \"match_reason\": \"CAD2VD (Coronary Artery Disease 2-Vessel Disease) is a form of atherosclerotic heart disease.\"\n    },\n    {\n      \"code\": \"I25.5\",\n      \"description\": \"Ischemic cardiomyopathy\",\n      \"match_reason\": \"APS CCS II (Angina Pectoris Stable, Canadian Cardiovascular Society Class II) in the context of CAD indicates ischemic heart disease/cardiomyopathy.\"\n    }\n  ],\n  \"clinical_notes\": \"The diagnosis CAD2VD maps to atherosclerotic heart disease (I25.1). APS CCS II indicates stable angina, which is clinically categorized under ischemic heart disease (I25.5 or I20.9 depending on specific provider documentation of ischemia).\",\n  \"confidence\": \"medium\"\n}",
+      "usage": {
+        "input_tokens": 948,
+        "output_tokens": 217,
+        "latency_ms": 4216
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 22,
+    "gender": "Perempuan",
+    "usia": 78,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 78 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan sesak, cepat cape Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 118/87, HR 77 bpm, RR 20x/m, BB 39.0 kg\nDiagnosis dokter:\n  [Secondary] ALO\n  [Secondary] atypical chest pain e.c suspek STEMI\n  [Secondary] cad 3 vd LM disease\n  [Secondary] chf\n  [Secondary] dyspepsia\n  [Secondary] Obs dyspnea e.c ALO",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "J81",
+        "I25.1",
+        "I50.0",
+        "K30"
+      ],
+      "diagnosis_descriptions": [
+        "Pulmonary oedema",
+        "Atherosclerotic heart disease",
+        "Congestive heart failure",
+        "Dyspepsia"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I21.9",
+        "I50.9",
+        "J81.9",
+        "K30",
+        "R06.0"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Acute myocardial infarction, unspecified",
+        "Heart failure, unspecified",
+        "Pulmonary edema, unspecified",
+        "Dyspepsia",
+        "Dyspnea"
+      ],
+      "coding_notes": "CAD mapped to I25.1; Suspect STEMI coded as I21.9 per clinical guidelines; CHF mapped to I50.9; ALO mapped to J81.9; Dyspepsia and Dyspnea coded as per physician diagnosis."
+    },
+    "usage": {
+      "input_tokens": 578,
+      "output_tokens": 201,
+      "latency_ms": 5642
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"I21.9\",\n    \"I50.9\",\n    \"J81.9\",\n    \"K30\",\n    \"R06.0\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease of native coronary artery\",\n    \"Acute myocardial infarction, unspecified\",\n    \"Heart failure, unspecified\",\n    \"Pulmonary edema, unspecified\",\n    \"Dyspepsia\",\n    \"Dyspnea\"\n  ],\n  \"coding_notes\": \"CAD mapped to I25.1; Suspect STEMI coded as I21.9 per clinical guidelines; CHF mapped to I50.9; ALO mapped to J81.9; Dyspepsia and Dyspnea coded as per physician diagnosis.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 78 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan sesak, cepat cape Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 118/87, HR 77 bpm, RR 20x/m, BB 39.0 kg\nDiagnosis dokter:\n  [Secondary] ALO\n  [Secondary] atypical chest pain e.c suspek STEMI\n  [Secondary] cad 3 vd LM disease\n  [Secondary] chf\n  [Secondary] dyspepsia\n  [Secondary] Obs dyspnea e.c ALO",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9859,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "collection": "icd10",
+            "chunk_index": 6848
+          },
+          "latency_ms": 85.0
+        },
+        {
+          "rank": 2,
+          "score": 0.9853,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "chunk_index": 11815,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498
+          },
+          "latency_ms": 85.0
+        },
+        {
+          "rank": 3,
+          "score": 0.9852,
+          "text": " R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 6761,
+            "pages": 1999,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 85.0
+        },
+        {
+          "rank": 4,
+          "score": 0.9851,
+          "text": "M75.5\n- scleredema M34.8\n- specified NEC M71.5\nBusse-Buschke disease B45.3† M90.2*\n- subacromial M75.5\n- subcoracoid M75.5 Buttock — see condition\n- subdeltoid M75.5 Button\n- syphilitic A52.7† M73.1* - Biskra B55.1\n- Thornwaldt, Tornwaldt J39.2 - Delhi B55",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 6931,
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "collection": "icd10"
+          },
+          "latency_ms": 85.0
+        },
+        {
+          "rank": 5,
+          "score": 0.9848,
+          "text": "oil (see also Abscess, by site) L02.9\n- vessel rupture — see Hemorrhage - Aleppo B55.1\n- vomiting (see also Hematemesis) K92.0 - Baghdad B55.1\nBlood-forming organs, disease D75.9 - corpus cavernosum N48.2\nBloodgood's disease N60.1 - Delhi B55.1\n- eyelid H0",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "pages": 1999,
+            "chunk_index": 6846
+          },
+          "latency_ms": 85.0
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.986\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.985\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[3] sumber: ICD10_2010.pdf | score: 0.985\n R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos\n\n[4] sumber: ICD10_2010.pdf | score: 0.985\nM75.5\n- scleredema M34.8\n- specified NEC M71.5\nBusse-Buschke disease B45.3† M90.2*\n- subacromial M75.5\n- subcoracoid M75.5 Buttock — see condition\n- subdeltoid M75.5 Button\n- syphilitic A52.7† M73.1* - Biskra B55.1\n- Thornwaldt, Tornwaldt J39.2 - Delhi B55\n\n[5] sumber: ICD10_2010.pdf | score: 0.985\noil (see also Abscess, by site) L02.9\n- vessel rupture — see Hemorrhage - Aleppo B55.1\n- vomiting (see also Hematemesis) K92.0 - Baghdad B55.1\nBlood-forming organs, disease D75.9 - corpus cavernosum N48.2\nBloodgood's disease N60.1 - Delhi B55.1\n- eyelid H0",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease of native coronary artery",
+            "match_reason": "Matches 'cad 3 vd LM disease' (Coronary Artery Disease)"
+          },
+          {
+            "code": "I21.9",
+            "description": "Acute myocardial infarction, unspecified",
+            "match_reason": "Matches 'atypical chest pain e.c suspek STEMI'"
+          },
+          {
+            "code": "I50.9",
+            "description": "Heart failure, unspecified",
+            "match_reason": "Matches 'chf' (Congestive Heart Failure)"
+          },
+          {
+            "code": "J81.9",
+            "description": "Pulmonary edema, unspecified",
+            "match_reason": "Matches 'ALO' (Acute Lung Oedema)"
+          },
+          {
+            "code": "K30",
+            "description": "Dyspepsia",
+            "match_reason": "Matches 'dyspepsia'"
+          },
+          {
+            "code": "R06.0",
+            "description": "Dyspnea",
+            "match_reason": "Matches 'Obs dyspnea'"
+          }
+        ],
+        "clinical_notes": "The diagnosis includes multiple cardiac and respiratory conditions. STEMI is coded as acute MI (I21.9) due to 'suspect' status. CAD is mapped to I25.1. CHF is mapped to I50.9. ALO (Acute Lung Oedema) is mapped to J81.9. Dyspepsia and Dyspnea are coded per clinical input.",
+        "confidence": "high"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease of native coronary artery\",\n      \"match_reason\": \"Matches 'cad 3 vd LM disease' (Coronary Artery Disease)\"\n    },\n    {\n      \"code\": \"I21.9\",\n      \"description\": \"Acute myocardial infarction, unspecified\",\n      \"match_reason\": \"Matches 'atypical chest pain e.c suspek STEMI'\"\n    },\n    {\n      \"code\": \"I50.9\",\n      \"description\": \"Heart failure, unspecified\",\n      \"match_reason\": \"Matches 'chf' (Congestive Heart Failure)\"\n    },\n    {\n      \"code\": \"J81.9\",\n      \"description\": \"Pulmonary edema, unspecified\",\n      \"match_reason\": \"Matches 'ALO' (Acute Lung Oedema)\"\n    },\n    {\n      \"code\": \"K30\",\n      \"description\": \"Dyspepsia\",\n      \"match_reason\": \"Matches 'dyspepsia'\"\n    },\n    {\n      \"code\": \"R06.0\",\n      \"description\": \"Dyspnea\",\n      \"match_reason\": \"Matches 'Obs dyspnea'\"\n    }\n  ],\n  \"clinical_notes\": \"The diagnosis includes multiple cardiac and respiratory conditions. STEMI is coded as acute MI (I21.9) due to 'suspect' status. CAD is mapped to I25.1. CHF is mapped to I50.9. ALO (Acute Lung Oedema) is mapped to J81.9. Dyspepsia and Dyspnea are coded per clinical input.\",\n  \"confidence\": \"high\"\n}",
+      "usage": {
+        "input_tokens": 1032,
+        "output_tokens": 405,
+        "latency_ms": 8316
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 101,
+    "gender": "Perempuan",
+    "usia": 56,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 56 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan nyeri dada sampai tangan Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 129/58, HR 99 bpm, RR 20x/m\nDiagnosis dokter:\n  [Secondary] HHD",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "HHD (Hypertensive Heart Disease) is coded as I11.9. No specific coronary artery disease or heart failure was documented in the diagnosis provided to justify additional codes."
+    },
+    "usage": {
+      "input_tokens": 268,
+      "output_tokens": 89,
+      "latency_ms": 2845
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\"I11.9\"],\n  \"diagnosis_descriptions\": [\n    \"Hypertensive heart disease without heart failure\"\n  ],\n  \"coding_notes\": \"HHD (Hypertensive Heart Disease) is coded as I11.9. No specific coronary artery disease or heart failure was documented in the diagnosis provided to justify additional codes.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 56 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan nyeri dada sampai tangan Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 129/58, HR 99 bpm, RR 20x/m\nDiagnosis dokter:\n  [Secondary] HHD",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9784,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "chunk_index": 6848
+          },
+          "latency_ms": 74.4
+        },
+        {
+          "rank": 2,
+          "score": 0.9772,
+          "text": "cidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "chunk_index": 11964,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 74.4
+        },
+        {
+          "rank": 3,
+          "score": 0.9771,
+          "text": "a) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 8536,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "collection": "icd10"
+          },
+          "latency_ms": 74.4
+        },
+        {
+          "rank": 4,
+          "score": 0.9769,
+          "text": "of bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 6839,
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 74.4
+        },
+        {
+          "rank": 5,
+          "score": 0.9768,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "chunk_index": 11815,
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999
+          },
+          "latency_ms": 74.4
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.978\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.977\ncidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - \n\n[3] sumber: ICD10_2010.pdf | score: 0.977\na) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno\n\n[4] sumber: ICD10_2010.pdf | score: 0.977\nof bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si\n\n[5] sumber: ICD10_2010.pdf | score: 0.977\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+      "llm_analysis": {
+        "relevant_codes": [],
+        "clinical_notes": "The provided source documents do not contain the code for Hypertensive Heart Disease (HHD). Based on standard ICD-10-CM coding for HHD, the appropriate code would typically fall under category I11, but it is not present in the provided reference text.",
+        "confidence": "low"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [],\n  \"clinical_notes\": \"The provided source documents do not contain the code for Hypertensive Heart Disease (HHD). Based on standard ICD-10-CM coding for HHD, the appropriate code would typically fall under category I11, but it is not present in the provided reference text.\",\n  \"confidence\": \"low\"\n}",
+      "usage": {
+        "input_tokens": 938,
+        "output_tokens": 83,
+        "latency_ms": 2489
+      },
+      "error": null
+    },
+    "rag_context_used": false
+  },
+  {
+    "no": 82,
+    "gender": "Perempuan",
+    "usia": 64,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 64 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan tidak ada keluhan Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 127/65, HR 63 bpm, RR 20x/m, BB 80.0 kg\nDiagnosis dokter:\n  [Secondary] cad\n  [Secondary] hipertensi",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I10"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Essential (primary) hypertension"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I10"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Essential (primary) hypertension"
+      ],
+      "coding_notes": "CAD mapped to I25.1 per clinical guidelines; hypertension mapped to I10 as no heart failure or hypertrophy was specified."
+    },
+    "usage": {
+      "input_tokens": 409,
+      "output_tokens": 101,
+      "latency_ms": 2806
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"I10\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease\",\n    \"Essential (primary) hypertension\"\n  ],\n  \"coding_notes\": \"CAD mapped to I25.1 per clinical guidelines; hypertension mapped to I10 as no heart failure or hypertrophy was specified.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 64 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan tidak ada keluhan Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 127/65, HR 63 bpm, RR 20x/m, BB 80.0 kg\nDiagnosis dokter:\n  [Secondary] cad\n  [Secondary] hipertensi",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.982,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "chunk_index": 6848,
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 55.5
+        },
+        {
+          "rank": 2,
+          "score": 0.9816,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "chunk_index": 11815,
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 55.5
+        },
+        {
+          "rank": 3,
+          "score": 0.9808,
+          "text": "cidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 11964,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 55.5
+        },
+        {
+          "rank": 4,
+          "score": 0.9808,
+          "text": "a) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 8536,
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 55.5
+        },
+        {
+          "rank": 5,
+          "score": 0.9807,
+          "text": "phabetical Index Of Diseases And Nature Of Injury\nStruck by lightning T75.0 Subinvolution\nStruma (see also Goiter) E04.9 - breast (postlactational) (postpuerperal)\n- lymphomatosa E06.3 N64.8\n- ovarii (M9090/0) D27 - puerperal O90.8\n- - with carcinoid (M909",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "chunk_index": 13121,
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 55.5
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.982\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.982\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[3] sumber: ICD10_2010.pdf | score: 0.981\ncidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - \n\n[4] sumber: ICD10_2010.pdf | score: 0.981\na) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno\n\n[5] sumber: ICD10_2010.pdf | score: 0.981\nphabetical Index Of Diseases And Nature Of Injury\nStruck by lightning T75.0 Subinvolution\nStruma (see also Goiter) E04.9 - breast (postlactational) (postpuerperal)\n- lymphomatosa E06.3 N64.8\n- ovarii (M9090/0) D27 - puerperal O90.8\n- - with carcinoid (M909",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease",
+            "match_reason": "CAD (Coronary Artery Disease) is clinically coded as atherosclerotic heart disease in ICD-10."
+          },
+          {
+            "code": "I10",
+            "description": "Essential (primary) hypertension",
+            "match_reason": "Direct match for the diagnosis of hypertension."
+          }
+        ],
+        "clinical_notes": "The diagnosis 'cad' (Coronary Artery Disease) is mapped to I25.1 (Atherosclerotic heart disease) as per standard ICD-10 coding conventions for chronic coronary conditions. Hypertension is mapped to I10.",
+        "confidence": "high"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease\",\n      \"match_reason\": \"CAD (Coronary Artery Disease) is clinically coded as atherosclerotic heart disease in ICD-10.\"\n    },\n    {\n      \"code\": \"I10\",\n      \"description\": \"Essential (primary) hypertension\",\n      \"match_reason\": \"Direct match for the diagnosis of hypertension.\"\n    }\n  ],\n  \"clinical_notes\": \"The diagnosis 'cad' (Coronary Artery Disease) is mapped to I25.1 (Atherosclerotic heart disease) as per standard ICD-10 coding conventions for chronic coronary conditions. Hypertension is mapped to I10.\",\n  \"confidence\": \"high\"\n}",
+      "usage": {
+        "input_tokens": 965,
+        "output_tokens": 188,
+        "latency_ms": 8247
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 20,
+    "gender": "Perempuan",
+    "usia": 62,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 62 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan dada nyeri, pusing Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 130/0, HR 88 bpm, RR 20x/m\nDiagnosis dokter:\n  [Secondary] PAD\n  [Secondary] PASCA CABG (2019)",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I73.9"
+      ],
+      "diagnosis_descriptions": [
+        "Peripheral vascular disease, unspecified"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I70.2",
+        "Z95.1"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerosis of arteries of extremities",
+        "Presence of aortocoronary bypass graft"
+      ],
+      "coding_notes": "PAD is mapped to I70.2 (Atherosclerosis of extremities) and PASCA CABG is mapped to Z95.1 (Presence of aortocoronary bypass graft) per clinical documentation."
+    },
+    "usage": {
+      "input_tokens": 457,
+      "output_tokens": 125,
+      "latency_ms": 2808
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I70.2\",\n    \"Z95.1\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerosis of arteries of extremities\",\n    \"Presence of aortocoronary bypass graft\"\n  ],\n  \"coding_notes\": \"PAD is mapped to I70.2 (Atherosclerosis of extremities) and PASCA CABG is mapped to Z95.1 (Presence of aortocoronary bypass graft) per clinical documentation.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 62 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan dada nyeri, pusing Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 130/0, HR 88 bpm, RR 20x/m\nDiagnosis dokter:\n  [Secondary] PAD\n  [Secondary] PASCA CABG (2019)",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9821,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "collection": "icd10",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 6848,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 76.8
+        },
+        {
+          "rank": 2,
+          "score": 0.9813,
+          "text": "ICD-10 version for 2010\nS\nSaber, sabre tibia (syphilitic) Saint's triad (see also Hernia,\nA50.5† M90.2* diaphragm) K44.9\nSac, lacrimal — see condition Salaam\n- attack(s) G40.4\nSaccharopinuria E72.3\n- tic R25.8\nSaccular — see condition\nSalicylism\nSacculatio",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "chunk_index": 12716,
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 76.8
+        },
+        {
+          "rank": 3,
+          "score": 0.981,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 11815,
+            "collection": "icd10"
+          },
+          "latency_ms": 76.8
+        },
+        {
+          "rank": 4,
+          "score": 0.9809,
+          "text": "a) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "chunk_index": 8536,
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999
+          },
+          "latency_ms": 76.8
+        },
+        {
+          "rank": 5,
+          "score": 0.9807,
+          "text": "tion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "pages": 1999,
+            "source_name": "ICD10_2010.pdf",
+            "chunk_index": 11891,
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10"
+          },
+          "latency_ms": 76.8
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.982\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.981\nICD-10 version for 2010\nS\nSaber, sabre tibia (syphilitic) Saint's triad (see also Hernia,\nA50.5† M90.2* diaphragm) K44.9\nSac, lacrimal — see condition Salaam\n- attack(s) G40.4\nSaccharopinuria E72.3\n- tic R25.8\nSaccular — see condition\nSalicylism\nSacculatio\n\n[3] sumber: ICD10_2010.pdf | score: 0.981\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[4] sumber: ICD10_2010.pdf | score: 0.981\na) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno\n\n[5] sumber: ICD10_2010.pdf | score: 0.981\ntion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I70.2",
+            "description": "Atherosclerosis of arteries of extremities (Peripheral Artery Disease)",
+            "match_reason": "The diagnosis 'PAD' (Peripheral Artery Disease) is clinically mapped to atherosclerosis of the extremities."
+          },
+          {
+            "code": "Z95.1",
+            "description": "Presence of aortocoronary bypass graft",
+            "match_reason": "The diagnosis 'PASCA CABG' (Post Coronary Artery Bypass Graft) indicates the presence of a bypass graft, which is coded using Z-codes for presence of surgical implants/grafts."
+          }
+        ],
+        "clinical_notes": "The provided source documents did not contain the specific codes for PAD or CABG status. Codes were selected based on standard ICD-10-CM cardiology coding practices for 'PAD' (I70.2) and 'Post CABG' (Z95.1).",
+        "confidence": "medium"
+      },
+      "llm_raw": "```json\n{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I70.2\",\n      \"description\": \"Atherosclerosis of arteries of extremities (Peripheral Artery Disease)\",\n      \"match_reason\": \"The diagnosis 'PAD' (Peripheral Artery Disease) is clinically mapped to atherosclerosis of the extremities.\"\n    },\n    {\n      \"code\": \"Z95.1\",\n      \"description\": \"Presence of aortocoronary bypass graft\",\n      \"match_reason\": \"The diagnosis 'PASCA CABG' (Post Coronary Artery Bypass Graft) indicates the presence of a bypass graft, which is coded using Z-codes for presence of surgical implants/grafts.\"\n    }\n  ],\n  \"clinical_notes\": \"The provided source documents did not contain the specific codes for PAD or CABG status. Codes were selected based on standard ICD-10-CM cardiology coding practices for 'PAD' (I70.2) and 'Post CABG' (Z95.1).\",\n  \"confidence\": \"medium\"\n}\n```",
+      "usage": {
+        "input_tokens": 963,
+        "output_tokens": 241,
+        "latency_ms": 4181
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 90,
+    "gender": "Laki-Laki",
+    "usia": 63,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Laki-Laki, 63 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan sesak, kadang nyeri dada Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 82/64, HR 63 bpm, RR 20x/m, BB 67.0 kg\nDiagnosis dokter:\n  [Secondary] cad\n  [Secondary] aps\n  [Secondary] renal insufisiensi",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I20",
+        "N19"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Angina pectoris",
+        "Unspecified renal failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I45.9",
+        "N18.9"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Cardiac arrhythmia, unspecified",
+        "Chronic kidney disease, unspecified"
+      ],
+      "coding_notes": "CAD mapped to I25.1 per clinical guidelines; APS interpreted as cardiac arrhythmia (I45.9) in cardiology context; renal insufisiensi mapped to N18.9."
+    },
+    "usage": {
+      "input_tokens": 482,
+      "output_tokens": 133,
+      "latency_ms": 3902
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"I45.9\",\n    \"N18.9\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease\",\n    \"Cardiac arrhythmia, unspecified\",\n    \"Chronic kidney disease, unspecified\"\n  ],\n  \"coding_notes\": \"CAD mapped to I25.1 per clinical guidelines; APS interpreted as cardiac arrhythmia (I45.9) in cardiology context; renal insufisiensi mapped to N18.9.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Laki-Laki, 63 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan sesak, kadang nyeri dada Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 82/64, HR 63 bpm, RR 20x/m, BB 67.0 kg\nDiagnosis dokter:\n  [Secondary] cad\n  [Secondary] aps\n  [Secondary] renal insufisiensi",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9832,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 11815,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498
+          },
+          "latency_ms": 77.7
+        },
+        {
+          "rank": 2,
+          "score": 0.9832,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "chunk_index": 6848,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 77.7
+        },
+        {
+          "rank": 3,
+          "score": 0.9824,
+          "text": " R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 6761,
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "collection": "icd10"
+          },
+          "latency_ms": 77.7
+        },
+        {
+          "rank": 4,
+          "score": 0.9821,
+          "text": "ase Q85.8\nKlauder's disease A26.8\n405\n\nAlphabetical Index Of Diseases And Nature Of Injury\nKraurosis Kyasanur Forest disease A98.2\n- anus K62.8 Kyphoscoliosis, kyphoscoliotic\n- penis N48.0 (acquired) (see also Scoliosis)\n- vagina N89.8 M41.9\n- vulva N90.4 ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "chunk_index": 10603,
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 77.7
+        },
+        {
+          "rank": 5,
+          "score": 0.982,
+          "text": "coccal A39.0† G01*\nFetal — see Fetus - Chagres B50.9\nFetalis uterus Q51.8 - Chandipura A92.8\nFetid - Changuinola A93.8\n- breath R19.6 - Charcot's (biliary) (hepatic)\n- sweat L75.0 (intermittent) K80.5\nFetishism F65.0 - Chikungunya (virus) (hemorrhagic) A92",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999,
+            "chunk_index": 9213,
+            "engine": "pdfplumber",
+            "collection": "icd10"
+          },
+          "latency_ms": 77.7
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.983\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[2] sumber: ICD10_2010.pdf | score: 0.983\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[3] sumber: ICD10_2010.pdf | score: 0.982\n R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos\n\n[4] sumber: ICD10_2010.pdf | score: 0.982\nase Q85.8\nKlauder's disease A26.8\n405\n\nAlphabetical Index Of Diseases And Nature Of Injury\nKraurosis Kyasanur Forest disease A98.2\n- anus K62.8 Kyphoscoliosis, kyphoscoliotic\n- penis N48.0 (acquired) (see also Scoliosis)\n- vagina N89.8 M41.9\n- vulva N90.4 \n\n[5] sumber: ICD10_2010.pdf | score: 0.982\ncoccal A39.0† G01*\nFetal — see Fetus - Chagres B50.9\nFetalis uterus Q51.8 - Chandipura A92.8\nFetid - Changuinola A93.8\n- breath R19.6 - Charcot's (biliary) (hepatic)\n- sweat L75.0 (intermittent) K80.5\nFetishism F65.0 - Chikungunya (virus) (hemorrhagic) A92",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease",
+            "match_reason": "Matches 'cad' (Coronary Artery Disease) in clinical input."
+          },
+          {
+            "code": "I45.9",
+            "description": "Cardiac arrhythmia, unspecified",
+            "match_reason": "Matches 'aps' (Arrhythmia/Atrial Premature Sensation/Arrhythmia related symptoms) in context of cardiology."
+          },
+          {
+            "code": "N18.9",
+            "description": "Chronic kidney disease, unspecified",
+            "match_reason": "Matches 'renal insufisiensi' (renal insufficiency) in clinical input."
+          }
+        ],
+        "clinical_notes": "The diagnosis 'cad' is mapped to I25.1 (Atherosclerotic heart disease) as the standard ICD-10 representation for Coronary Artery Disease. 'aps' is interpreted as a cardiac arrhythmia given the cardiology context. 'renal insufisiensi' is mapped to N18.9 for unspecified renal insufficiency.",
+        "confidence": "medium"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease\",\n      \"match_reason\": \"Matches 'cad' (Coronary Artery Disease) in clinical input.\"\n    },\n    {\n      \"code\": \"I45.9\",\n      \"description\": \"Cardiac arrhythmia, unspecified\",\n      \"match_reason\": \"Matches 'aps' (Arrhythmia/Atrial Premature Sensation/Arrhythmia related symptoms) in context of cardiology.\"\n    },\n    {\n      \"code\": \"N18.9\",\n      \"description\": \"Chronic kidney disease, unspecified\",\n      \"match_reason\": \"Matches 'renal insufisiensi' (renal insufficiency) in clinical input.\"\n    }\n  ],\n  \"clinical_notes\": \"The diagnosis 'cad' is mapped to I25.1 (Atherosclerotic heart disease) as the standard ICD-10 representation for Coronary Artery Disease. 'aps' is interpreted as a cardiac arrhythmia given the cardiology context. 'renal insufisiensi' is mapped to N18.9 for unspecified renal insufficiency.\",\n  \"confidence\": \"medium\"\n}",
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 272,
+        "latency_ms": 4654
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 65,
+    "gender": "Perempuan",
+    "usia": 69,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 69 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan berdebar Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 130/77, HR 75 bpm, RR 20x/m, BB 80.0 kg\nDiagnosis dokter:\n  [Secondary] aps\n  [Secondary] cad 2 vd cto lad\n  [Secondary] cvi\n  [Secondary] hhd\n  [Secondary] post eecp",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I20.9",
+        "I25.1",
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Angina pectoris, unspecified",
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I56.2",
+        "I56.5",
+        "I63.9",
+        "Z98.89"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease (CAD, CTO, LAD)",
+        "Old myocardial infarction (VD context)",
+        "Old ischemic cardiomyopathy (HHD context)",
+        "Cerebrovascular infarction (CVI)",
+        "Other specified postprocedural states (Post EECP)"
+      ],
+      "coding_notes": "CAD with CTO/LAD mapped to I25.1; VD in chronic CAD context mapped to I56.2; HHD mapped to I56.5 per KB; CVI mapped to I63.9; Post EECP mapped to Z98.89. 'aps' omitted due to ambiguity."
+    },
+    "usage": {
+      "input_tokens": 578,
+      "output_tokens": 218,
+      "latency_ms": 5842
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"I56.2\",\n    \"I56.5\",\n    \"I63.9\",\n    \"Z98.89\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease (CAD, CTO, LAD)\",\n    \"Old myocardial infarction (VD context)\",\n    \"Old ischemic cardiomyopathy (HHD context)\",\n    \"Cerebrovascular infarction (CVI)\",\n    \"Other specified postprocedural states (Post EECP)\"\n  ],\n  \"coding_notes\": \"CAD with CTO/LAD mapped to I25.1; VD in chronic CAD context mapped to I56.2; HHD mapped to I56.5 per KB; CVI mapped to I63.9; Post EECP mapped to Z98.89. 'aps' omitted due to ambiguity.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 69 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan berdebar Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 130/77, HR 75 bpm, RR 20x/m, BB 80.0 kg\nDiagnosis dokter:\n  [Secondary] aps\n  [Secondary] cad 2 vd cto lad\n  [Secondary] cvi\n  [Secondary] hhd\n  [Secondary] post eecp",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9844,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 11815,
+            "pages": 1999,
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10"
+          },
+          "latency_ms": 66.1
+        },
+        {
+          "rank": 2,
+          "score": 0.9843,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "chunk_index": 6848,
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498
+          },
+          "latency_ms": 66.1
+        },
+        {
+          "rank": 3,
+          "score": 0.9837,
+          "text": "M75.5\n- scleredema M34.8\n- specified NEC M71.5\nBusse-Buschke disease B45.3† M90.2*\n- subacromial M75.5\n- subcoracoid M75.5 Buttock — see condition\n- subdeltoid M75.5 Button\n- syphilitic A52.7† M73.1* - Biskra B55.1\n- Thornwaldt, Tornwaldt J39.2 - Delhi B55",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 6931,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999
+          },
+          "latency_ms": 66.1
+        },
+        {
+          "rank": 4,
+          "score": 0.9837,
+          "text": "e A66.6† M90.2*\nGynecomastia N62\nGunn's syndrome Q07.8\nGynephobia F40.1\nGyrate scalp Q82.8\n319\n\nAlphabetical Index Of Diseases And Nature Of Injury\nH\nH (Hartnup's) disease E72.0 Hallux\nHaas' disease or osteochondrosis - deformity (acquired) NEC M20.3\n(juve",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "chunk_index": 9588,
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf"
+          },
+          "latency_ms": 66.1
+        },
+        {
+          "rank": 5,
+          "score": 0.9834,
+          "text": "phabetical Index Of Diseases And Nature Of Injury\nStruck by lightning T75.0 Subinvolution\nStruma (see also Goiter) E04.9 - breast (postlactational) (postpuerperal)\n- lymphomatosa E06.3 N64.8\n- ovarii (M9090/0) D27 - puerperal O90.8\n- - with carcinoid (M909",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "chunk_index": 13121,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "pages": 1999,
+            "collection": "icd10"
+          },
+          "latency_ms": 66.1
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.984\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[2] sumber: ICD10_2010.pdf | score: 0.984\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[3] sumber: ICD10_2010.pdf | score: 0.984\nM75.5\n- scleredema M34.8\n- specified NEC M71.5\nBusse-Buschke disease B45.3† M90.2*\n- subacromial M75.5\n- subcoracoid M75.5 Buttock — see condition\n- subdeltoid M75.5 Button\n- syphilitic A52.7† M73.1* - Biskra B55.1\n- Thornwaldt, Tornwaldt J39.2 - Delhi B55\n\n[4] sumber: ICD10_2010.pdf | score: 0.984\ne A66.6† M90.2*\nGynecomastia N62\nGunn's syndrome Q07.8\nGynephobia F40.1\nGyrate scalp Q82.8\n319\n\nAlphabetical Index Of Diseases And Nature Of Injury\nH\nH (Hartnup's) disease E72.0 Hallux\nHaas' disease or osteochondrosis - deformity (acquired) NEC M20.3\n(juve\n\n[5] sumber: ICD10_2010.pdf | score: 0.983\nphabetical Index Of Diseases And Nature Of Injury\nStruck by lightning T75.0 Subinvolution\nStruma (see also Goiter) E04.9 - breast (postlactational) (postpuerperal)\n- lymphomatosa E06.3 N64.8\n- ovarii (M9090/0) D27 - puerperal O90.8\n- - with carcinoid (M909",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease",
+            "match_reason": "Matches 'cad' (Coronary Artery Disease) in clinical input."
+          },
+          {
+            "code": "I25.2",
+            "description": "Old myocardial infarction",
+            "match_reason": "Matches 'vd' (ventricular defect/damage) in the context of chronic CAD."
+          },
+          {
+            "code": "I56.2",
+            "description": "Old cerebral infarction",
+            "match_reason": "Matches 'cvi' (Cerebrovascular Infarction) in clinical input."
+          },
+          {
+            "code": "I56.5",
+            "description": "Old ischemic cardiomyopathy",
+            "match_reason": "Matches 'hhd' (Hypertensive Heart Disease) or ischemic heart disease context."
+          },
+          {
+            "code": "Z98.89",
+            "description": "Other specified postprocedural states",
+            "match_reason": "Matches 'post eecp' (Extracorporeal Shockwave Blood Flow Enhancement) status."
+          }
+        ],
+        "clinical_notes": "The clinical input contains abbreviations common in Indonesian cardiology: CAD (Coronary Artery Disease), VD (likely Ventricular Damage/Defect), CTO (Chronic Total Occlusion), LAD (Left Anterior Descending), CVI (Cerebrovascular Infarction), and HHD (Hypertensive Heart Disease). Note: 'aps' is ambiguous but often refers to Arrhythmia or similar; however, without further specificity, primary cardiac/vascular codes are prioritized.",
+        "confidence": "medium"
+      },
+      "llm_raw": "```json\n{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease\",\n      \"match_reason\": \"Matches 'cad' (Coronary Artery Disease) in clinical input.\"\n    },\n    {\n      \"code\": \"I25.2\",\n      \"description\": \"Old myocardial infarction\",\n      \"match_reason\": \"Matches 'vd' (ventricular defect/damage) in the context of chronic CAD.\"\n    },\n    {\n      \"code\": \"I56.2\",\n      \"description\": \"Old cerebral infarction\",\n      \"match_reason\": \"Matches 'cvi' (Cerebrovascular Infarction) in clinical input.\"\n    },\n    {\n      \"code\": \"I56.5\",\n      \"description\": \"Old ischemic cardiomyopathy\",\n      \"match_reason\": \"Matches 'hhd' (Hypertensive Heart Disease) or ischemic heart disease context.\"\n    },\n    {\n      \"code\": \"Z98.89\",\n      \"description\": \"Other specified postprocedural states\",\n      \"match_reason\": \"Matches 'post eecp' (Extracorporeal Shockwave Blood Flow Enhancement) status.\"\n    }\n  ],\n  \"clinical_notes\": \"The clinical input contains abbreviations common in Indonesian cardiology: CAD (Coronary Artery Disease), VD (likely Ventricular Damage/Defect), CTO (Chronic Total Occlusion), LAD (Left Anterior Descending), CVI (Cerebrovascular Infarction), and HHD (Hypertensive Heart Disease). Note: 'aps' is ambiguous but often refers to Arrhythmia or similar; however, without further specificity, primary cardiac/vascular codes are prioritized.\",\n  \"confidence\": \"medium\"\n}\n```",
+      "usage": {
+        "input_tokens": 1016,
+        "output_tokens": 407,
+        "latency_ms": 7665
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 12,
+    "gender": "Laki-Laki",
+    "usia": 35,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Laki-Laki, 35 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan kadang sesak, kedua kaki kebas Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 94/60, HR 101 bpm, RR 20x/m, BB 53.0 kg\nDiagnosis dokter:\n  [Secondary] MR\n  [Secondary] HIPOESTESI\n  [Secondary] Hipokalemia\n  [Secondary] obs dyspneu ec ADHF\n  [Secondary] Susp IE",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I34.0",
+        "E87.6"
+      ],
+      "diagnosis_descriptions": [
+        "Mitral (valve) insufficiency",
+        "Hypokalaemia"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I50.9",
+        "R06.0",
+        "R20.2",
+        "E87.6"
+      ],
+      "diagnosis_descriptions": [
+        "Heart failure, unspecified",
+        "Dyspnoea",
+        "Paresthesia of skin",
+        "Hypokalaemia"
+      ],
+      "coding_notes": "I50.9 selected for ADHF; R06.0 for obs dyspneu; R20.2 for hipoestesi/kebas; E87.6 for Hipokalemia. MR and Susp IE codes were not provided in the reference source documents and cannot be fabricated."
+    },
+    "usage": {
+      "input_tokens": 540,
+      "output_tokens": 171,
+      "latency_ms": 3777
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I50.9\",\n    \"R06.0\",\n    \"R20.2\",\n    \"E87.6\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Heart failure, unspecified\",\n    \"Dyspnoea\",\n    \"Paresthesia of skin\",\n    \"Hypokalaemia\"\n  ],\n  \"coding_notes\": \"I50.9 selected for ADHF; R06.0 for obs dyspneu; R20.2 for hipoestesi/kebas; E87.6 for Hipokalemia. MR and Susp IE codes were not provided in the reference source documents and cannot be fabricated.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Laki-Laki, 35 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan kadang sesak, kedua kaki kebas Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 94/60, HR 101 bpm, RR 20x/m, BB 53.0 kg\nDiagnosis dokter:\n  [Secondary] MR\n  [Secondary] HIPOESTESI\n  [Secondary] Hipokalemia\n  [Secondary] obs dyspneu ec ADHF\n  [Secondary] Susp IE",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9842,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "pages": 1999,
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "chunk_index": 6848,
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 81.4
+        },
+        {
+          "rank": 2,
+          "score": 0.9838,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 11815,
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 81.4
+        },
+        {
+          "rank": 3,
+          "score": 0.9836,
+          "text": " R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "chunk_index": 6761,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "pages": 1999,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 81.4
+        },
+        {
+          "rank": 4,
+          "score": 0.9831,
+          "text": "e A66.6† M90.2*\nGynecomastia N62\nGunn's syndrome Q07.8\nGynephobia F40.1\nGyrate scalp Q82.8\n319\n\nAlphabetical Index Of Diseases And Nature Of Injury\nH\nH (Hartnup's) disease E72.0 Hallux\nHaas' disease or osteochondrosis - deformity (acquired) NEC M20.3\n(juve",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999,
+            "chunk_index": 9588
+          },
+          "latency_ms": 81.4
+        },
+        {
+          "rank": 5,
+          "score": 0.9829,
+          "text": "tion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "collection": "icd10",
+            "chunk_index": 11891,
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 81.4
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.984\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.984\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[3] sumber: ICD10_2010.pdf | score: 0.984\n R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos\n\n[4] sumber: ICD10_2010.pdf | score: 0.983\ne A66.6† M90.2*\nGynecomastia N62\nGunn's syndrome Q07.8\nGynephobia F40.1\nGyrate scalp Q82.8\n319\n\nAlphabetical Index Of Diseases And Nature Of Injury\nH\nH (Hartnup's) disease E72.0 Hallux\nHaas' disease or osteochondrosis - deformity (acquired) NEC M20.3\n(juve\n\n[5] sumber: ICD10_2010.pdf | score: 0.983\ntion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "R06.0",
+            "description": "Dyspnoea",
+            "match_reason": "Matches 'obs dyspneu' (observation of dyspnea) in clinical input."
+          },
+          {
+            "code": "R20.2",
+            "description": "Paresthesia of skin",
+            "match_reason": "Matches 'kebas' (numbness/paresthesia) in clinical input."
+          },
+          {
+            "code": "I50.9",
+            "description": "Heart failure, unspecified",
+            "match_reason": "Matches 'ADHF' (Acute Decompensated Heart Failure) in clinical input."
+          }
+        ],
+        "clinical_notes": "The provided ICD-10 source documents do not contain the specific codes for MR (Mitral Regurgitation), Hipokalemia, or IE (Infective Endocarditis). Based on the clinical input, codes were selected for Dyspnea (R06.0), Paresthesia (R20.2) for 'kebas', and Heart Failure (I50.9) for 'ADHF'. Note: Specific codes for Hypokalemia and IE require additional documentation or external reference not present in the provided snippets.",
+        "confidence": "medium"
+      },
+      "llm_raw": "```json\n{\n  \"relevant_codes\": [\n    {\n      \"code\": \"R06.0\",\n      \"description\": \"Dyspnoea\",\n      \"match_reason\": \"Matches 'obs dyspneu' (observation of dyspnea) in clinical input.\"\n    },\n    {\n      \"code\": \"R20.2\",\n      \"description\": \"Paresthesia of skin\",\n      \"match_reason\": \"Matches 'kebas' (numbness/paresthesia) in clinical input.\"\n    },\n    {\n      \"code\": \"I50.9\",\n      \"description\": \"Heart failure, unspecified\",\n      \"match_reason\": \"Matches 'ADHF' (Acute Decompensated Heart Failure) in clinical input.\"\n    }\n  ],\n  \"clinical_notes\": \"The provided ICD-10 source documents do not contain the specific codes for MR (Mitral Regurgitation), Hipokalemia, or IE (Infective Endocarditis). Based on the clinical input, codes were selected for Dyspnea (R06.0), Paresthesia (R20.2) for 'kebas', and Heart Failure (I50.9) for 'ADHF'. Note: Specific codes for Hypokalemia and IE require additional documentation or external reference not present in the provided snippets.\",\n  \"confidence\": \"medium\"\n}\n```",
+      "usage": {
+        "input_tokens": 995,
+        "output_tokens": 310,
+        "latency_ms": 7758
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 37,
+    "gender": "Perempuan",
+    "usia": 62,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 62 tahun\nKeluhan: sesak, nyeri ulu hati\nVital: TD 156/84, HR 109 bpm, RR 20x/m\nDiagnosis dokter:\n  [Secondary] DM\n  [Secondary] dyspepsia\n  [Secondary] dyspneu\n  [Secondary] hhd",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "E11.9",
+        "K30",
+        "R06.0",
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Non-insulin-dependent diabetes mellitus without complications",
+        "Dyspepsia",
+        "Dyspnoea",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I11.9",
+        "E11.9",
+        "K30",
+        "R06.0"
+      ],
+      "diagnosis_descriptions": [
+        "Hypertensive heart disease without heart failure",
+        "Type 2 diabetes mellitus without complications",
+        "Dyspepsia",
+        "Dyspnea"
+      ],
+      "coding_notes": "HHD mapped to I11.9; DM mapped to E11.9; dyspepsia and dyspneu mapped to K30 and R06.0 respectively as per standard ICD-10 clinical coding protocols."
+    },
+    "usage": {
+      "input_tokens": 442,
+      "output_tokens": 157,
+      "latency_ms": 10920
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I11.9\",\n    \"E11.9\",\n    \"K30\",\n    \"R06.0\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Hypertensive heart disease without heart failure\",\n    \"Type 2 diabetes mellitus without complications\",\n    \"Dyspepsia\",\n    \"Dyspnea\"\n  ],\n  \"coding_notes\": \"HHD mapped to I11.9; DM mapped to E11.9; dyspepsia and dyspneu mapped to K30 and R06.0 respectively as per standard ICD-10 clinical coding protocols.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 62 tahun\nKeluhan: sesak, nyeri ulu hati\nVital: TD 156/84, HR 109 bpm, RR 20x/m\nDiagnosis dokter:\n  [Secondary] DM\n  [Secondary] dyspepsia\n  [Secondary] dyspneu\n  [Secondary] hhd",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9852,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "pages": 1999,
+            "chunk_index": 6848
+          },
+          "latency_ms": 76.2
+        },
+        {
+          "rank": 2,
+          "score": 0.9852,
+          "text": "of bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "chunk_index": 6839,
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10"
+          },
+          "latency_ms": 76.2
+        },
+        {
+          "rank": 3,
+          "score": 0.9849,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "total_chunks": 15498,
+            "engine": "pdfplumber",
+            "chunk_index": 11815,
+            "pages": 1999,
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 76.2
+        },
+        {
+          "rank": 4,
+          "score": 0.9844,
+          "text": " R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 6761,
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "collection": "icd10",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999
+          },
+          "latency_ms": 76.2
+        },
+        {
+          "rank": 5,
+          "score": 0.9842,
+          "text": "ng sick person Z76.3\nHead — see condition\n321\n\nAlphabetical Index Of Diseases And Nature Of Injury\nHearing examination Z01.1 Heine-Medin disease A80.9\nHeart — see condition Heinz body anemia, congenital D58.2\nHeart beat Helicobacter pylori, as cause of\n- a",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "chunk_index": 9609,
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 76.2
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.985\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.985\nof bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si\n\n[3] sumber: ICD10_2010.pdf | score: 0.985\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[4] sumber: ICD10_2010.pdf | score: 0.984\n R68.8\nAxonotmesis — see Injury, nerve\nAutumn — see condition\nAyerza's disease or syndrome I27.0\nAvellis' syndrome I65.0† G46.8*\nAzoospermia N46\nAversion, sexual F52.1\nAzotemia R79.8\nAviator's\nAztec ear Q17.3\n- disease or sickness (see also Effects,\nAzygos\n\n[5] sumber: ICD10_2010.pdf | score: 0.984\nng sick person Z76.3\nHead — see condition\n321\n\nAlphabetical Index Of Diseases And Nature Of Injury\nHearing examination Z01.1 Heine-Medin disease A80.9\nHeart — see condition Heinz body anemia, congenital D58.2\nHeart beat Helicobacter pylori, as cause of\n- a",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I44.1",
+            "description": "Wenckebach (types I and II)",
+            "match_reason": "The provided ICD-10 reference documents contain I44.1 (Wenckebach) under the heart/bradycardia context, but the clinical diagnosis 'hhd' (Hypertensive Heart Disease) is not explicitly indexed in the provided snippets. However, based on the provided source material, no direct code for HHD or Dyspepsia is available."
+          }
+        ],
+        "clinical_notes": "The provided source documents do not contain the specific ICD-10 codes for DM (Diabetes Mellitus), Dyspepsia, Dyspnea, or Hypertensive Heart Disease (HHD). The only cardiac-related code found in the source text is I44.1, which does not match the clinical diagnosis provided.",
+        "confidence": "low"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I44.1\",\n      \"description\": \"Wenckebach (types I and II)\",\n      \"match_reason\": \"The provided ICD-10 reference documents contain I44.1 (Wenckebach) under the heart/bradycardia context, but the clinical diagnosis 'hhd' (Hypertensive Heart Disease) is not explicitly indexed in the provided snippets. However, based on the provided source material, no direct code for HHD or Dyspepsia is available.\"\n    }\n  ],\n  \"clinical_notes\": \"The provided source documents do not contain the specific ICD-10 codes for DM (Diabetes Mellitus), Dyspepsia, Dyspnea, or Hypertensive Heart Disease (HHD). The only cardiac-related code found in the source text is I44.1, which does not match the clinical diagnosis provided.\",\n  \"confidence\": \"low\"\n}",
+      "usage": {
+        "input_tokens": 904,
+        "output_tokens": 212,
+        "latency_ms": 4181
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 40,
+    "gender": "Laki-Laki",
+    "usia": 62,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Laki-Laki, 62 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan tidak ada keluhan Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 166/102, HR 105 bpm, RR 20x/m, BB 60.0 kg\nDiagnosis dokter:\n  [Secondary] CAD\n  [Secondary] chf perbaikan",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I50.0"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease",
+        "Congestive heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I25.1",
+        "I50.9"
+      ],
+      "diagnosis_descriptions": [
+        "Atherosclerotic heart disease of native coronary artery",
+        "Heart failure, unspecified"
+      ],
+      "coding_notes": "CAD is indexed to I25.1. CHF perbaikan is coded as I50.9 as the specific type of heart failure was not documented."
+    },
+    "usage": {
+      "input_tokens": 458,
+      "output_tokens": 111,
+      "latency_ms": 8033
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I25.1\",\n    \"I50.9\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Atherosclerotic heart disease of native coronary artery\",\n    \"Heart failure, unspecified\"\n  ],\n  \"coding_notes\": \"CAD is indexed to I25.1. CHF perbaikan is coded as I50.9 as the specific type of heart failure was not documented.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Laki-Laki, 62 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan tidak ada keluhan Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 166/102, HR 105 bpm, RR 20x/m, BB 60.0 kg\nDiagnosis dokter:\n  [Secondary] CAD\n  [Secondary] chf perbaikan",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9804,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "chunk_index": 6848,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf"
+          },
+          "latency_ms": 78.0
+        },
+        {
+          "rank": 2,
+          "score": 0.9802,
+          "text": "cidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 11964,
+            "collection": "icd10"
+          },
+          "latency_ms": 78.0
+        },
+        {
+          "rank": 3,
+          "score": 0.9798,
+          "text": "a) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "pages": 1999,
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 8536
+          },
+          "latency_ms": 78.0
+        },
+        {
+          "rank": 4,
+          "score": 0.9797,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "chunk_index": 11815,
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999
+          },
+          "latency_ms": 78.0
+        },
+        {
+          "rank": 5,
+          "score": 0.9795,
+          "text": "tion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "collection": "icd10",
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "chunk_index": 11891,
+            "pages": 1999
+          },
+          "latency_ms": 78.0
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.980\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.980\ncidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - \n\n[3] sumber: ICD10_2010.pdf | score: 0.980\na) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno\n\n[4] sumber: ICD10_2010.pdf | score: 0.980\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[5] sumber: ICD10_2010.pdf | score: 0.980\ntion Oxyuris vermicularis (infection)\n- catecholamine E27.5 (infestation) B80\n- growth hormone E22.0 Ozena J31.0\n515\n\nAlphabetical Index Of Diseases And Nature Of Injury\nP\nPachyderma, pachydermia L85.9 Pain(s)------continued\n- larynx (verrucosa) J38.7 - an",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I25.1",
+            "description": "Atherosclerotic heart disease of native coronary artery",
+            "match_reason": "CAD (Coronary Artery Disease) is clinically indexed to I25.1 in ICD-10-CM standards."
+          },
+          {
+            "code": "I50.9",
+            "description": "Heart failure, unspecified",
+            "match_reason": "CHF (Congestive Heart Failure) is clinically indexed to I50 series; 'perbaikan' (improvement) indicates the condition is being managed."
+          }
+        ],
+        "clinical_notes": "The diagnosis 'CAD' is coded as atherosclerotic heart disease (I25.1). 'CHF perbaikan' indicates congestive heart failure is the underlying condition, coded to I50.9 as the specific type (systolic/diastolic) was not specified in the input.",
+        "confidence": "high"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I25.1\",\n      \"description\": \"Atherosclerotic heart disease of native coronary artery\",\n      \"match_reason\": \"CAD (Coronary Artery Disease) is clinically indexed to I25.1 in ICD-10-CM standards.\"\n    },\n    {\n      \"code\": \"I50.9\",\n      \"description\": \"Heart failure, unspecified\",\n      \"match_reason\": \"CHF (Congestive Heart Failure) is clinically indexed to I50 series; 'perbaikan' (improvement) indicates the condition is being managed.\"\n    }\n  ],\n  \"clinical_notes\": \"The diagnosis 'CAD' is coded as atherosclerotic heart disease (I25.1). 'CHF perbaikan' indicates congestive heart failure is the underlying condition, coded to I50.9 as the specific type (systolic/diastolic) was not specified in the input.\",\n  \"confidence\": \"high\"\n}",
+      "usage": {
+        "input_tokens": 962,
+        "output_tokens": 229,
+        "latency_ms": 4817
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 76,
+    "gender": "Laki-Laki",
+    "usia": 67,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Laki-Laki, 67 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan sesak, cepat cape Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 134/58, HR 80 bpm, RR 20x/m, BB 56.0 kg\nDiagnosis dokter:\n  [Primary] Chest pain UAP\n  [Secondary] cad 3 vd\n  [Secondary] Dyspnoe e.c HHD\n  [Secondary] Hipertensi stg 2",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "Z09.8",
+        "I25.1",
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Follow-up examination after other treatment for other conditions",
+        "Atherosclerotic heart disease",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I20.8",
+        "I25.2",
+        "I50.9",
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Other forms of angina pectoris",
+        "Old myocardial infarction",
+        "Heart failure, unspecified",
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "coding_notes": "Primary: UAP coded as I20.8. CAD 3VD indicates chronic coronary artery disease (I25.2). Dyspnea due to HHD indicates heart failure (I50.9) secondary to Hypertensive Heart Disease (I11.9)."
+    },
+    "usage": {
+      "input_tokens": 575,
+      "output_tokens": 174,
+      "latency_ms": 5217
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I20.8\",\n    \"I25.2\",\n    \"I50.9\",\n    \"I11.9\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Other forms of angina pectoris\",\n    \"Old myocardial infarction\",\n    \"Heart failure, unspecified\",\n    \"Hypertensive heart disease without (congestive) heart failure\"\n  ],\n  \"coding_notes\": \"Primary: UAP coded as I20.8. CAD 3VD indicates chronic coronary artery disease (I25.2). Dyspnea due to HHD indicates heart failure (I50.9) secondary to Hypertensive Heart Disease (I11.9).\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Laki-Laki, 67 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan sesak, cepat cape Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 134/58, HR 80 bpm, RR 20x/m, BB 56.0 kg\nDiagnosis dokter:\n  [Primary] Chest pain UAP\n  [Secondary] cad 3 vd\n  [Secondary] Dyspnoe e.c HHD\n  [Secondary] Hipertensi stg 2",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.9845,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "source": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "chunk_index": 6848,
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 71.9
+        },
+        {
+          "rank": 2,
+          "score": 0.9845,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "source_name": "ICD10_2010.pdf",
+            "pages": 1999,
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 11815
+          },
+          "latency_ms": 71.9
+        },
+        {
+          "rank": 3,
+          "score": 0.9833,
+          "text": "phabetical Index Of Diseases And Nature Of Injury\nStruck by lightning T75.0 Subinvolution\nStruma (see also Goiter) E04.9 - breast (postlactational) (postpuerperal)\n- lymphomatosa E06.3 N64.8\n- ovarii (M9090/0) D27 - puerperal O90.8\n- - with carcinoid (M909",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "total_chunks": 15498,
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "chunk_index": 13121
+          },
+          "latency_ms": 71.9
+        },
+        {
+          "rank": 4,
+          "score": 0.9833,
+          "text": "ng sick person Z76.3\nHead — see condition\n321\n\nAlphabetical Index Of Diseases And Nature Of Injury\nHearing examination Z01.1 Heine-Medin disease A80.9\nHeart — see condition Heinz body anemia, congenital D58.2\nHeart beat Helicobacter pylori, as cause of\n- a",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "source": "ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "collection": "icd10",
+            "chunk_index": 9609,
+            "total_chunks": 15498
+          },
+          "latency_ms": 71.9
+        },
+        {
+          "rank": 5,
+          "score": 0.9833,
+          "text": "\nLeontiasis Leri's pleonosteosis Q78.8\n- ossium M85.2 Leri-Weill syndrome Q77.8\n- syphilitic (late) A52.7 Lermoyez' syndrome H81.3\n- - congenital A50.5 Lesch-Nyhan syndrome E79.1\nLepothrix A48.8 Leser-Trélat disease L82\nLepra — see Leprosy Lesion (nontraum",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "pages": 1999,
+            "collection": "icd10",
+            "chunk_index": 10686,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source": "ICD10_2010.pdf"
+          },
+          "latency_ms": 71.9
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.985\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.985\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[3] sumber: ICD10_2010.pdf | score: 0.983\nphabetical Index Of Diseases And Nature Of Injury\nStruck by lightning T75.0 Subinvolution\nStruma (see also Goiter) E04.9 - breast (postlactational) (postpuerperal)\n- lymphomatosa E06.3 N64.8\n- ovarii (M9090/0) D27 - puerperal O90.8\n- - with carcinoid (M909\n\n[4] sumber: ICD10_2010.pdf | score: 0.983\nng sick person Z76.3\nHead — see condition\n321\n\nAlphabetical Index Of Diseases And Nature Of Injury\nHearing examination Z01.1 Heine-Medin disease A80.9\nHeart — see condition Heinz body anemia, congenital D58.2\nHeart beat Helicobacter pylori, as cause of\n- a\n\n[5] sumber: ICD10_2010.pdf | score: 0.983\n\nLeontiasis Leri's pleonosteosis Q78.8\n- ossium M85.2 Leri-Weill syndrome Q77.8\n- syphilitic (late) A52.7 Lermoyez' syndrome H81.3\n- - congenital A50.5 Lesch-Nyhan syndrome E79.1\nLepothrix A48.8 Leser-Trélat disease L82\nLepra — see Leprosy Lesion (nontraum",
+      "llm_analysis": {
+        "relevant_codes": [
+          {
+            "code": "I20.8",
+            "description": "Other forms of angina pectoris",
+            "match_reason": "Clinical input specifies 'Chest pain UAP' (Unstable Angina Pectoris), which falls under the category of angina pectoris."
+          },
+          {
+            "code": "I25.2",
+            "description": "Old myocardial infarction",
+            "match_reason": "Clinical input specifies 'cad 3 vd' (Coronary Artery Disease with 3 vessel disease), which is a chronic condition often associated with I25 series."
+          },
+          {
+            "code": "I50.9",
+            "description": "Heart failure, unspecified",
+            "match_reason": "Clinical input specifies 'Dyspnoe e.c HHD' (Dyspnea due to Hypertensive Heart Disease), which clinically manifests as heart failure."
+          },
+          {
+            "code": "I11.9",
+            "description": "Hypertensive heart disease without (congestive) heart failure",
+            "match_reason": "Clinical input specifies 'HHD' (Hypertensive Heart Disease) and 'Hipertensi stg 2'."
+          }
+        ],
+        "clinical_notes": "The primary diagnosis 'UAP' is coded as unstable angina (I20.8). 'CAD 3 VD' indicates advanced coronary artery disease. 'HHD' with dyspnea indicates hypertensive heart disease, often requiring coding for both the hypertension and the resulting heart failure/cardiac dysfunction.",
+        "confidence": "high"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [\n    {\n      \"code\": \"I20.8\",\n      \"description\": \"Other forms of angina pectoris\",\n      \"match_reason\": \"Clinical input specifies 'Chest pain UAP' (Unstable Angina Pectoris), which falls under the category of angina pectoris.\"\n    },\n    {\n      \"code\": \"I25.2\",\n      \"description\": \"Old myocardial infarction\",\n      \"match_reason\": \"Clinical input specifies 'cad 3 vd' (Coronary Artery Disease with 3 vessel disease), which is a chronic condition often associated with I25 series.\"\n    },\n    {\n      \"code\": \"I50.9\",\n      \"description\": \"Heart failure, unspecified\",\n      \"match_reason\": \"Clinical input specifies 'Dyspnoe e.c HHD' (Dyspnea due to Hypertensive Heart Disease), which clinically manifests as heart failure.\"\n    },\n    {\n      \"code\": \"I11.9\",\n      \"description\": \"Hypertensive heart disease without (congestive) heart failure\",\n      \"match_reason\": \"Clinical input specifies 'HHD' (Hypertensive Heart Disease) and 'Hipertensi stg 2'.\"\n    }\n  ],\n  \"clinical_notes\": \"The primary diagnosis 'UAP' is coded as unstable angina (I20.8). 'CAD 3 VD' indicates advanced coronary artery disease. 'HHD' with dyspnea indicates hypertensive heart disease, often requiring coding for both the hypertension and the resulting heart failure/cardiac dysfunction.\",\n  \"confidence\": \"high\"\n}",
+      "usage": {
+        "input_tokens": 973,
+        "output_tokens": 366,
+        "latency_ms": 8123
+      },
+      "error": null
+    },
+    "rag_context_used": true
+  },
+  {
+    "no": 92,
+    "gender": "Perempuan",
+    "usia": 59,
+    "kelompok": "BPJS",
+    "llm_input": "Pasien: Perempuan, 59 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan sesak, lemas Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 123/64, HR 53 bpm, RR 20x/m, BB 43.0 kg\nDiagnosis dokter:\n  [Secondary] HHD",
+    "ground_truth": {
+      "diagnosis_codes": [
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Hypertensive heart disease without (congestive) heart failure"
+      ],
+      "procedure_codes": [],
+      "procedure_descriptions": [],
+      "ina_cbg_codes": "",
+      "level_severity": null
+    },
+    "agent": "ICD10CodingAgent",
+    "model_alias": "gemma-4",
+    "model": "google/gemma-4-26b-a4b-it",
+    "predicted": {
+      "diagnosis_codes": [
+        "I11.9"
+      ],
+      "diagnosis_descriptions": [
+        "Hypertensive heart disease without heart failure"
+      ],
+      "coding_notes": "HHD (Hypertensive Heart Disease) is specifically coded under I11.9 as no heart failure was documented in the clinical input."
+    },
+    "usage": {
+      "input_tokens": 277,
+      "output_tokens": 87,
+      "latency_ms": 2392
+    },
+    "error": null,
+    "raw_output": "```json\n{\n  \"diagnosis_codes\": [\n    \"I11.9\"\n  ],\n  \"diagnosis_descriptions\": [\n    \"Hypertensive heart disease without heart failure\"\n  ],\n  \"coding_notes\": \"HHD (Hypertensive Heart Disease) is specifically coded under I11.9 as no heart failure was documented in the clinical input.\"\n}\n```",
+    "finder_result": {
+      "agent": "DocumentFinderAgent",
+      "context_type": "icd10_lookup",
+      "collection": "icd10",
+      "query": "Pasien: Perempuan, 59 tahun\nKeluhan: Alasan Kunjungan : Pasien mengatakan sesak, lemas Riwayat Penyakit : - Riwayat Obat : - Riwayat Alergi : -\nVital: TD 123/64, HR 53 bpm, RR 20x/m, BB 43.0 kg\nDiagnosis dokter:\n  [Secondary] HHD",
+      "raw_chunks": [
+        {
+          "rank": 1,
+          "score": 0.981,
+          "text": "8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "collection": "icd10",
+            "pages": 1999,
+            "source_name": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "chunk_index": 6848
+          },
+          "latency_ms": 80.8
+        },
+        {
+          "rank": 2,
+          "score": 0.9807,
+          "text": "a) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "total_chunks": 15498,
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999,
+            "collection": "icd10",
+            "chunk_index": 8536
+          },
+          "latency_ms": 80.8
+        },
+        {
+          "rank": 3,
+          "score": 0.9807,
+          "text": "cidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "collection": "icd10",
+            "chunk_index": 11964,
+            "source": "ICD10_2010.pdf",
+            "engine": "pdfplumber",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "pages": 1999,
+            "source_name": "ICD10_2010.pdf"
+          },
+          "latency_ms": 80.8
+        },
+        {
+          "rank": 4,
+          "score": 0.9798,
+          "text": "ne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's ",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source_name": "ICD10_2010.pdf",
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "pages": 1999,
+            "total_chunks": 15498,
+            "collection": "icd10",
+            "engine": "pdfplumber",
+            "source": "ICD10_2010.pdf",
+            "chunk_index": 11815
+          },
+          "latency_ms": 80.8
+        },
+        {
+          "rank": 5,
+          "score": 0.9797,
+          "text": "of bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si",
+          "collection": "icd10",
+          "source": "ICD10_2010.pdf",
+          "metadata": {
+            "source": "ICD10_2010.pdf",
+            "total_chunks": 15498,
+            "source_file": "data/regulatory_docs/icd10/ICD10_2010.pdf",
+            "source_name": "ICD10_2010.pdf",
+            "chunk_index": 6839,
+            "pages": 1999,
+            "collection": "icd10",
+            "engine": "pdfplumber"
+          },
+          "latency_ms": 80.8
+        }
+      ],
+      "context_str": "[1] sumber: ICD10_2010.pdf | score: 0.981\n8.2\n- tropical B55.1\n86\n\nWHO’s ICD-10 version for 2010\nBombé, iris H21.4 Boyd's dysentery A03.2\nBone — see condition Brachial — see condition\nBonnevie-Ullrich syndrome Q87.1 Brachycardia (sinoatrial)(sinus)(vagal)\nBonnier's syndrome H81.8 R00.1\nBonvale dam\n\n[2] sumber: ICD10_2010.pdf | score: 0.981\na) (Laguna negra) - arm, meaning upper limb\nLechiguanas) (New York) (Oran) (Sin — see Dislocation, limb, upper\nNombre) B33.4† J17.1* - astragalus S93.0\n- - Hantaan (Korean hemorrhagic - atlantoaxial S13.1\nfever) A98.5† N08.0* - atlas S13.1\n- - human immuno\n\n[3] sumber: ICD10_2010.pdf | score: 0.981\ncidental section of phrenic - jake T62.2\nnerve during procedure T81.2 - Jamaica ginger G62.2\n- diplegic — see Diplegia - juvenile general A50.4\n- divergence (nuclear) H51.8 - Klumpke(-Déjerine) (birth injury)\n- diver's T70.3 (newborn) P14.1\n- Duchenne's - \n\n[4] sumber: ICD10_2010.pdf | score: 0.980\nne's curse G47.3\n- wound — see Wound, open\nOneirophrenia F23.2\nOpenbite (anterior) (posterior) K07.2\nOnychauxis L60.2\n- congenital Q84.5\n508\n\nWHO’s ICD-10 version for 2010\nOperation R69 Opiumism F11.2\n- for delivery, affecting fetus or newborn Oppenheim's \n\n[5] sumber: ICD10_2010.pdf | score: 0.980\nof bone and deafness\n- Wenckebach (types I and II) I44.1 Q78.0\nBlockage — see Obstruction Blueness — see Cyanosis\nBlocq's disease F44.4 Blushing (abnormal) (excessive) R23.2\nBlood Boarder, hospital NEC Z76.4\n- constituents, abnormal R78.9 - accompanying si",
+      "llm_analysis": {
+        "relevant_codes": [],
+        "clinical_notes": "The clinical diagnosis provided is 'HHD' (Hypertensive Heart Disease). The provided ICD-10 source documents do not contain the code for Hypertensive Heart Disease (typically I11.-). The documents only contain references for Brachycardia (R00.1), Wenckebach (I44.1), and other unrelated conditions. No specific billable code for HHD can be accurately mapped from the provided source text.",
+        "confidence": "low"
+      },
+      "llm_raw": "{\n  \"relevant_codes\": [],\n  \"clinical_notes\": \"The clinical diagnosis provided is 'HHD' (Hypertensive Heart Disease). The provided ICD-10 source documents do not contain the code for Hypertensive Heart Disease (typically I11.-). The documents only contain references for Brachycardia (R00.1), Wenckebach (I44.1), and other unrelated conditions. No specific billable code for HHD can be accurately mapped from the provided source text.\",\n  \"confidence\": \"low\"\n}",
+      "usage": {
+        "input_tokens": 947,
+        "output_tokens": 118,
+        "latency_ms": 4937
+      },
+      "error": null
+    },
+    "rag_context_used": false
+  }
+]

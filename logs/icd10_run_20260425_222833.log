@@ -1,0 +1,116 @@
+2026-04-25 22:28:33,082 [INFO] ICD10_Runner — Mode: infer
+2026-04-25 22:28:33,476 [INFO] ICD10_Runner — Loaded 108 records from data/cppt_labeled.json
+2026-04-25 22:28:37,457 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 22:28:45,136 [INFO] Agent.DocumentFinder — DocumentFinderAgent ready | llm=deepseek-v3.2 | embed=microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-25 22:28:45,137 [INFO] ICD10_Runner — DocumentFinderAgent ready | model=deepseek-v3.2
+2026-04-25 22:28:45,141 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=deepseek-v3.2 | model=deepseek/deepseek-v3.2
+2026-04-25 22:29:32,726 [INFO] Agent.ICD10Coder — [1/108] #6 | codes=['I21.1', 'I44.0', 'I50.9', 'E11.9', 'Z98.61'] | rag=True | ETA 5092s
+2026-04-25 22:29:58,813 [INFO] Agent.ICD10Coder — [2/108] #7 | codes=['I25.10', 'I50.9', 'I24.9', 'Z98.61', 'I49.3'] | rag=True | ETA 3905s
+2026-04-25 22:30:16,347 [INFO] Agent.ICD10Coder — [3/108] #8 | codes=['I25.1', 'K62.5'] | rag=True | ETA 3192s
+2026-04-25 22:30:37,673 [INFO] Agent.ICD10Coder — [4/108] #10 | codes=['I50.9', 'N18.9', 'E11.9', 'A15.0', 'K30'] | rag=True | ETA 2926s
+2026-04-25 22:30:58,334 [INFO] Agent.ICD10Coder — [5/108] #12 | codes=['I50.1', 'I34.0', 'E87.6', 'R20.1'] | rag=True | ETA 2744s
+2026-04-25 22:31:22,104 [INFO] Agent.ICD10Coder — [6/108] #13 | codes=['E87.6', 'I50.9', 'I10', 'I49.3'] | rag=True | ETA 2668s
+2026-04-25 22:31:41,795 [INFO] Agent.ICD10Coder — [7/108] #14 | codes=['I25.1', 'J44.9'] | rag=False | ETA 2549s
+2026-04-25 22:32:00,114 [INFO] Agent.ICD10Coder — [8/108] #16 | codes=['I25.1', 'E11.9'] | rag=True | ETA 2437s
+2026-04-25 22:32:20,560 [INFO] Agent.ICD10Coder — [9/108] #17 | codes=['I50.1', 'I25.10', 'I20.0'] | rag=True | ETA 2370s
+2026-04-25 22:32:39,630 [INFO] Agent.ICD10Coder — [10/108] #18 | codes=['I25.1', 'E78.2', 'E11.9', 'Z98.61'] | rag=True | ETA 2298s
+2026-04-25 22:32:52,002 [INFO] Agent.ICD10Coder — [11/108] #19 | codes=['I11.9', 'I50.9'] | rag=True | ETA 2177s
+2026-04-25 22:33:07,561 [INFO] Agent.ICD10Coder — [12/108] #20 | codes=['I73.9', 'Z95.1'] | rag=True | ETA 2099s
+2026-04-25 22:33:33,366 [INFO] Agent.ICD10Coder — [13/108] #21 | codes=['I50.9', 'N18.9', 'E11.9', 'J90', 'I10', 'I07.1'] | rag=True | ETA 2106s
+2026-04-25 22:33:57,889 [INFO] Agent.ICD10Coder — [14/108] #22 | codes=['I25.110', 'I50.9', 'R07.4', 'R06.00', 'K30'] | rag=True | ETA 2100s
+2026-04-25 22:34:10,735 [INFO] Agent.ICD10Coder — [15/108] #23 | codes=['I11.0', 'I35.2'] | rag=True | ETA 2019s
+2026-04-25 22:34:48,037 [INFO] Agent.ICD10Coder — [16/108] #24 | codes=['I25.1', 'I70.1'] | rag=True | ETA 2087s
+2026-04-25 22:35:01,140 [INFO] Agent.ICD10Coder — [17/108] #25 | codes=['I48.0', 'I34.0'] | rag=False | ETA 2013s
+2026-04-25 22:35:16,335 [INFO] Agent.ICD10Coder — [18/108] #26 | codes=['I25.110'] | rag=True | ETA 1956s
+2026-04-25 22:35:34,011 [INFO] Agent.ICD10Coder — [19/108] #27 | codes=['I25.119', 'E11.9', 'J45.909'] | rag=True | ETA 1915s
+2026-04-25 22:35:51,176 [INFO] Agent.ICD10Coder — [20/108] #28 | codes=['I50.9', 'I42.9', 'I10'] | rag=True | ETA 1875s
+2026-04-25 22:37:24,762 [INFO] Agent.ICD10Coder — [21/108] #29 | codes=['I25.10', 'N18.9', 'I87.2', 'E79.0', 'I73.9', 'J44.9'] | rag=True | ETA 2153s
+2026-04-25 22:37:53,974 [INFO] Agent.ICD10Coder — [22/108] #30 | codes=['I48.0', 'I25.1', 'E11.9', 'K30', 'I10'] | rag=True | ETA 2145s
+2026-04-25 22:38:10,054 [INFO] Agent.ICD10Coder — [23/108] #32 | codes=['I25.1', 'I20.9', 'N18.9', 'I11.9', 'I10'] | rag=True | ETA 2088s
+2026-04-25 22:38:25,615 [INFO] Agent.ICD10Coder — [24/108] #33 | codes=['I25.2', 'Z98.61'] | rag=True | ETA 2032s
+2026-04-25 22:38:39,908 [INFO] Agent.ICD10Coder — [25/108] #34 | codes=['R07.4', 'I10'] | rag=True | ETA 1975s
+2026-04-25 22:38:54,087 [INFO] Agent.ICD10Coder — [26/108] #35 | codes=['I25.10', 'I25.9'] | rag=False | ETA 1921s
+2026-04-25 22:39:04,312 [INFO] Agent.ICD10Coder — [27/108] #36 | codes=['I25.1', 'I11.9'] | rag=False | ETA 1858s
+2026-04-25 22:39:31,177 [INFO] Agent.ICD10Coder — [28/108] #37 | codes=['I11.9', 'E11.9', 'K30', 'R06.0'] | rag=True | ETA 1846s
+2026-04-25 22:39:51,368 [INFO] Agent.ICD10Coder — [29/108] #39 | codes=['I50.9', 'N19', 'E11.9', 'R73.9', 'K30'] | rag=True | ETA 1815s
+2026-04-25 22:40:13,848 [INFO] Agent.ICD10Coder — [30/108] #40 | codes=['I25.1', 'I50.9'] | rag=True | ETA 1791s
+2026-04-25 22:40:25,413 [INFO] Agent.ICD10Coder — [31/108] #41 | codes=['I25.2', 'I50.9'] | rag=True | ETA 1739s
+2026-04-25 22:40:40,173 [INFO] Agent.ICD10Coder — [32/108] #42 | codes=['I25.1', 'I10', 'E11.9', 'K21.9'] | rag=True | ETA 1698s
+2026-04-25 22:40:54,948 [INFO] Agent.ICD10Coder — [33/108] #43 | codes=['I25.1', 'I48.9'] | rag=True | ETA 1659s
+2026-04-25 22:41:22,051 [INFO] Agent.ICD10Coder — [34/108] #44 | codes=['I11.9', 'I25.10'] | rag=True | ETA 1647s
+2026-04-25 22:41:55,127 [INFO] Agent.ICD10Coder — [35/108] #45 | codes=['I48.0', 'I11.9', 'H54.7'] | rag=True | ETA 1648s
+2026-04-25 22:42:10,422 [INFO] Agent.ICD10Coder — [36/108] #46 | codes=['I25.1', 'I50.2', 'I10'] | rag=True | ETA 1611s
+2026-04-25 22:42:47,555 [INFO] Agent.ICD10Coder — [37/108] #47 | codes=['I25.1', 'I42.0'] | rag=True | ETA 1617s
+2026-04-25 22:43:00,840 [INFO] Agent.ICD10Coder — [38/108] #48 | codes=['I50.9'] | rag=True | ETA 1576s
+2026-04-25 22:43:35,768 [INFO] Agent.ICD10Coder — [39/108] #49 | codes=['Q25.0', 'Q21.1', 'F88'] | rag=True | ETA 1576s
+2026-04-25 22:43:58,211 [INFO] Agent.ICD10Coder — [40/108] #50 | codes=['I50.9', 'L03.90', 'R06.00'] | rag=True | ETA 1552s
+2026-04-25 22:44:14,899 [INFO] Agent.ICD10Coder — [41/108] #51 | codes=['I11.0', 'I20.9', 'I10'] | rag=True | ETA 1519s
+2026-04-25 22:44:32,819 [INFO] Agent.ICD10Coder — [42/108] #52 | codes=['I21.1', 'I25.10', 'I50.9', 'E11.9', 'Z98.61'] | rag=True | ETA 1489s
+2026-04-25 22:44:41,524 [INFO] Agent.ICD10Coder — [43/108] #53 | codes=['I25.10', 'I11.9', 'E78.5'] | rag=False | ETA 1446s
+2026-04-25 22:44:55,654 [INFO] Agent.ICD10Coder — [44/108] #54 | codes=['I25.2', 'I50.9', 'E11.9'] | rag=True | ETA 1412s
+2026-04-25 22:45:09,150 [INFO] Agent.ICD10Coder — [45/108] #55 | codes=['I20.9'] | rag=True | ETA 1378s
+2026-04-25 22:45:25,968 [INFO] Agent.ICD10Coder — [46/108] #56 | codes=['I25.10', 'M54.2'] | rag=True | ETA 1349s
+2026-04-25 22:46:08,768 [INFO] Agent.ICD10Coder — [47/108] #57 | codes=['I25.5', 'I50.9', 'I44.7'] | rag=True | ETA 1354s
+2026-04-25 22:46:42,091 [INFO] Agent.ICD10Coder — [48/108] #58 | codes=['I25.10', 'E78.1', 'I34.1'] | rag=True | ETA 1346s
+2026-04-25 22:46:51,781 [INFO] Agent.ICD10Coder — [49/108] #59 | codes=['I25.1', 'Q24.5'] | rag=True | ETA 1308s
+2026-04-25 22:47:21,520 [INFO] Agent.ICD10Coder — [50/108] #60 | codes=['I25.10', 'I11.9'] | rag=False | ETA 1295s
+2026-04-25 22:47:32,848 [INFO] Agent.ICD10Coder — [51/108] #61 | codes=['I25.2', 'Z95.5'] | rag=False | ETA 1260s
+2026-04-25 22:47:49,712 [INFO] Agent.ICD10Coder — [52/108] #62 | codes=['I25.1', 'K30', 'J44.9'] | rag=True | ETA 1233s
+2026-04-25 22:48:04,703 [INFO] Agent.ICD10Coder — [53/108] #63 | codes=['I11.9'] | rag=False | ETA 1203s
+2026-04-25 22:48:23,497 [INFO] Agent.ICD10Coder — [54/108] #64 | codes=['I11.9', 'K30'] | rag=True | ETA 1178s
+2026-04-25 22:48:38,891 [INFO] Agent.ICD10Coder — [55/108] #65 | codes=['I25.2', 'I11.9', 'I87.2'] | rag=True | ETA 1150s
+2026-04-25 22:49:20,171 [INFO] Agent.ICD10Coder — [56/108] #66 | codes=['I20.9', 'E11.9', 'I10'] | rag=True | ETA 1147s
+2026-04-25 22:49:40,737 [INFO] Agent.ICD10Coder — [57/108] #67 | codes=['I21.0', 'I50.9', 'J45.9'] | rag=True | ETA 1123s
+2026-04-25 22:49:52,751 [INFO] Agent.ICD10Coder — [58/108] #68 | codes=['I50.1'] | rag=True | ETA 1093s
+2026-04-25 22:50:12,039 [INFO] Agent.ICD10Coder — [59/108] #69 | codes=['I50.21', 'I10', 'I25.1', 'I25.3'] | rag=True | ETA 1069s
+2026-04-25 22:50:32,203 [INFO] Agent.ICD10Coder — [60/108] #70 | codes=['I11.0', 'I25.1', 'I50.1', 'I51.3'] | rag=True | ETA 1046s
+2026-04-25 22:50:41,357 [INFO] Agent.ICD10Coder — [61/108] #71 | codes=['I25.2', 'I87.2', 'I10', 'M19.90'] | rag=True | ETA 1014s
+2026-04-25 22:50:55,420 [INFO] Agent.ICD10Coder — [62/108] #72 | codes=['I25.1', 'I11.0', 'I25.2'] | rag=True | ETA 987s
+2026-04-25 22:51:08,521 [INFO] Agent.ICD10Coder — [63/108] #73 | codes=['I25.4', 'K30', 'Q24.5'] | rag=True | ETA 960s
+2026-04-25 22:51:19,200 [INFO] Agent.ICD10Coder — [64/108] #75 | codes=['I25.1', 'K30', 'R06.0'] | rag=True | ETA 931s
+2026-04-25 22:51:42,389 [INFO] Agent.ICD10Coder — [65/108] #76 | codes=['I25.110', 'I50.1', 'I11.9', 'I20.0'] | rag=True | ETA 911s
+2026-04-25 22:51:56,508 [INFO] Agent.ICD10Coder — [66/108] #78 | codes=['I25.10', 'I11.9'] | rag=True | ETA 885s
+2026-04-25 22:52:17,770 [INFO] Agent.ICD10Coder — [67/108] #79 | codes=['I25.10'] | rag=True | ETA 864s
+2026-04-25 22:52:33,793 [INFO] Agent.ICD10Coder — [68/108] #80 | codes=['I25.10', 'I10'] | rag=True | ETA 840s
+2026-04-25 22:52:48,544 [INFO] Agent.ICD10Coder — [69/108] #81 | codes=['I50.9', 'I25.5', 'I11.9', 'E11.9', 'R06.00'] | rag=True | ETA 816s
+2026-04-25 22:53:18,951 [INFO] Agent.ICD10Coder — [70/108] #82 | codes=['I25.1', 'I10'] | rag=True | ETA 800s
+2026-04-25 22:54:06,569 [INFO] Agent.ICD10Coder — [71/108] #83 | codes=['I21.4', 'I25.110', 'E11.9', 'M54.12'] | rag=True | ETA 793s
+2026-04-25 22:54:22,475 [INFO] Agent.ICD10Coder — [72/108] #84 | codes=['M10.9', 'Z98.61'] | rag=True | ETA 769s
+2026-04-25 22:54:50,635 [INFO] Agent.ICD10Coder — [73/108] #85 | codes=['I20.0', 'I05.0', 'I07.1', 'I50.1', 'Z48.2', 'I51.7'] | rag=True | ETA 751s
+2026-04-25 22:55:15,226 [INFO] Agent.ICD10Coder — [74/108] #86 | codes=['I25.1', 'I11.9', 'I10'] | rag=True | ETA 731s
+2026-04-25 22:55:27,160 [INFO] Agent.ICD10Coder — [75/108] #89 | codes=['E05.90'] | rag=True | ETA 705s
+2026-04-25 22:55:37,511 [INFO] Agent.ICD10Coder — [76/108] #90 | codes=['I25.1', 'N18.9'] | rag=True | ETA 679s
+2026-04-25 22:55:53,291 [INFO] Agent.ICD10Coder — [77/108] #91 | codes=['I25.82', 'I11.0', 'I10'] | rag=True | ETA 655s
+2026-04-25 22:56:14,613 [INFO] Agent.ICD10Coder — [78/108] #92 | codes=['I11.9'] | rag=True | ETA 634s
+2026-04-25 22:56:34,333 [INFO] Agent.ICD10Coder — [79/108] #93 | codes=['I50.9', 'E11.9', 'E87.6'] | rag=True | ETA 613s
+2026-04-25 22:56:59,307 [INFO] Agent.ICD10Coder — [80/108] #94 | codes=['I11.0', 'I21.1', 'I25.1', 'I10', 'E11.9'] | rag=True | ETA 593s
+2026-04-25 22:57:09,950 [INFO] Agent.ICD10Coder — [81/108] #95 | codes=['I50.9', 'I25.10'] | rag=True | ETA 568s
+2026-04-25 22:57:24,203 [INFO] Agent.ICD10Coder — [82/108] #96 | codes=['I11.0', 'I50.9'] | rag=True | ETA 545s
+2026-04-25 22:57:40,121 [INFO] Agent.ICD10Coder — [83/108] #97 | codes=['I21.09', 'I50.9', 'E11.9', 'Z98.61', 'I63.9'] | rag=True | ETA 523s
+2026-04-25 22:58:01,453 [INFO] Agent.ICD10Coder — [84/108] #98 | codes=['I21.4', 'K30', 'I10', 'N19'] | rag=True | ETA 502s
+2026-04-25 22:58:15,603 [INFO] Agent.ICD10Coder — [85/108] #99 | codes=['I50.9', 'I25.10'] | rag=True | ETA 479s
+2026-04-25 22:58:36,555 [INFO] Agent.ICD10Coder — [86/108] #100 | codes=['I21.0', 'I50.9', 'E11.9'] | rag=True | ETA 458s
+2026-04-25 22:59:09,775 [INFO] Agent.ICD10Coder — [87/108] #101 | codes=['I11.9', 'I25.10'] | rag=False | ETA 440s
+2026-04-25 22:59:23,423 [INFO] Agent.ICD10Coder — [88/108] #103 | codes=['I25.1', 'I11.0', 'E11.9'] | rag=True | ETA 418s
+2026-04-25 23:00:02,720 [INFO] Agent.ICD10Coder — [89/108] #104 | codes=['I05.0', 'I06.0'] | rag=False | ETA 401s
+2026-04-25 23:00:19,129 [INFO] Agent.ICD10Coder — [90/108] #105 | codes=['I25.1', 'I10', 'I34.0'] | rag=True | ETA 379s
+2026-04-25 23:00:30,071 [INFO] Agent.ICD10Coder — [91/108] #106 | codes=['I12.9', 'N17.9'] | rag=False | ETA 356s
+2026-04-25 23:00:48,798 [INFO] Agent.ICD10Coder — [92/108] #107 | codes=['I25.10'] | rag=False | ETA 335s
+2026-04-25 23:01:13,095 [INFO] Agent.ICD10Coder — [93/108] #108 | codes=['I10'] | rag=True | ETA 314s
+2026-04-25 23:01:35,595 [INFO] Agent.ICD10Coder — [94/108] #109 | codes=['I50.9', 'N17.9', 'I34.0'] | rag=True | ETA 293s
+2026-04-25 23:02:03,970 [INFO] Agent.ICD10Coder — [95/108] #110 | codes=['I25.10', 'K21.9'] | rag=False | ETA 274s
+2026-04-25 23:02:15,416 [INFO] Agent.ICD10Coder — [96/108] #111 | codes=['I10', 'E78.5'] | rag=True | ETA 251s
+2026-04-25 23:02:34,966 [INFO] Agent.ICD10Coder — [97/108] #112 | codes=['I25.10', 'K30', 'G62.9'] | rag=True | ETA 230s
+2026-04-25 23:02:56,798 [INFO] Agent.ICD10Coder — [98/108] #113 | codes=['I20.9', 'I15.9'] | rag=True | ETA 209s
+2026-04-25 23:03:29,359 [INFO] Agent.ICD10Coder — [99/108] #114 | codes=['I25.1', 'I50.9', 'R07.4', 'R06.0', 'K30'] | rag=True | ETA 189s
+2026-04-25 23:03:40,010 [INFO] Agent.ICD10Coder — [100/108] #115 | codes=['I42.0', 'I50.9'] | rag=True | ETA 168s
+2026-04-25 23:03:53,255 [INFO] Agent.ICD10Coder — [101/108] #116 | codes=['I25.10', 'N52.9'] | rag=True | ETA 146s
+2026-04-25 23:04:06,123 [INFO] Agent.ICD10Coder — [102/108] #117 | codes=['I11.0', 'E79.0'] | rag=True | ETA 125s
+2026-04-25 23:04:46,360 [INFO] Agent.ICD10Coder — [103/108] #118 | codes=['I50.9', 'K30', 'E11.9', 'R73.9', 'N19'] | rag=True | ETA 105s
+2026-04-25 23:05:06,231 [INFO] Agent.ICD10Coder — [104/108] #119 | codes=['I21.4', 'N18.9', 'E11.9', 'I10'] | rag=True | ETA 84s
+2026-04-25 23:05:18,465 [INFO] Agent.ICD10Coder — [105/108] #120 | codes=['I25.1', 'I10'] | rag=True | ETA 63s
+2026-04-25 23:05:32,230 [INFO] Agent.ICD10Coder — [106/108] #121 | codes=['Q21.1', 'I27.0'] | rag=True | ETA 42s
+2026-04-25 23:06:14,126 [INFO] Agent.ICD10Coder — [107/108] #122 | codes=['I25.2', 'I11.9', 'I10', 'Z98.61'] | rag=True | ETA 21s
+2026-04-25 23:06:50,854 [INFO] Agent.ICD10Coder — [108/108] #123 | codes=['I07.1', 'E05.90'] | rag=True | ETA 0s
+2026-04-25 23:06:50,856 [INFO] Agent.ICD10Coder — Batch done: 108 records in 2285.7s
+2026-04-25 23:06:50,892 [INFO] ICD10_Runner — Results saved → results/icd10_deepseek_v3.2.json

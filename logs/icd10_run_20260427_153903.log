@@ -1,0 +1,5 @@
+2026-04-27 15:39:03,768 [INFO] ICD10_Runner — Mode: infer
+2026-04-27 15:39:04,611 [INFO] ICD10_Runner — Loaded 19 records from data/cppt_test_set.json
+2026-04-27 15:39:05,499 [INFO] torch._subclasses.fake_tensor — FakeTensor cache stats:
+2026-04-27 15:39:05,499 [INFO] torch._subclasses.fake_tensor —   cache_hits: 0
+2026-04-27 15:39:05,499 [INFO] torch._subclasses.fake_tensor —   cache_misses: 0

@@ -1,0 +1,102 @@
+2026-04-23 21:39:28,179 [INFO] ICD10_Runner — Mode: benchmark
+2026-04-23 21:39:31,370 [INFO] ICD10_Runner — Loaded 19 records from data/cppt_test_set.json
+2026-04-23 21:39:31,370 [INFO] ICD10_Runner — Benchmark: 3 models × 19 records
+2026-04-23 21:39:31,370 [INFO] ICD10_Runner — Models: ['gemma-4', 'qwen-3.5', 'kimi-k2.5']
+2026-04-23 21:39:31,387 [INFO] Evaluator.ICD10 — Loading embedding model: 'microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext' on mps
+2026-04-23 21:39:50,172 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 21:39:55,942 [INFO] Evaluator.ICD10 — Evaluator ready | embed_dim=768
+2026-04-23 21:39:55,943 [INFO] ICD10_Runner — 
+──────────────────────────────────────────────────
+2026-04-23 21:39:55,943 [INFO] ICD10_Runner — Running model: gemma-4
+2026-04-23 21:39:55,943 [INFO] ICD10_Runner — ──────────────────────────────────────────────────
+2026-04-23 21:40:05,428 [INFO] Agent.DocumentFinder — DocumentFinderAgent ready | llm=gemma-4 | embed=microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-23 21:40:05,432 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=gemma-4 | model=google/gemma-4-31b-it
+2026-04-23 21:40:40,662 [INFO] Agent.ICD10Coder — [1/19] #96 | codes=['I11.0'] | rag=True | ETA 634s
+2026-04-23 21:41:26,637 [INFO] Agent.ICD10Coder — [2/19] #23 | codes=['I11.0', 'I35.2'] | rag=True | ETA 690s
+2026-04-23 21:41:50,949 [INFO] Agent.ICD10Coder — [3/19] #10 | codes=['I50.0', 'N18.9', 'E11.9', 'A15.0', 'K30'] | rag=True | ETA 563s
+2026-04-23 21:42:23,871 [INFO] Agent.ICD10Coder — [4/19] #110 | codes=['I25.1', 'K21.9'] | rag=True | ETA 519s
+2026-04-23 21:42:59,009 [INFO] Agent.ICD10Coder — [5/19] #46 | codes=['I50.2', 'I25.1', 'I10'] | rag=True | ETA 486s
+2026-04-23 21:43:27,830 [INFO] Agent.ICD10Coder — [6/19] #42 | codes=['I25.1', 'E11.9', 'K21.9', 'I10'] | rag=True | ETA 439s
+2026-04-23 21:43:41,713 [INFO] Agent.ICD10Coder — [7/19] #39 | codes=['I50.9', 'N19', 'E11.9', 'K30', 'R73.9'] | rag=True | ETA 371s
+2026-04-23 21:44:08,957 [INFO] Agent.ICD10Coder — [8/19] #26 | codes=['I25.1', 'I20.9'] | rag=True | ETA 335s
+2026-04-23 21:45:19,930 [INFO] Agent.ICD10Coder — [9/19] #22 | codes=['I21.9', 'I25.10', 'I50.9', 'J81.0', 'K30'] | rag=True | ETA 349s
+2026-04-23 21:45:41,294 [INFO] Agent.ICD10Coder — [10/19] #101 | codes=['I11.9'] | rag=True | ETA 302s
+2026-04-23 21:46:05,825 [INFO] Agent.ICD10Coder — [11/19] #82 | codes=['I25.1', 'I10'] | rag=True | ETA 262s
+2026-04-23 21:46:59,934 [INFO] Agent.ICD10Coder — [12/19] #20 | codes=['I70.209', 'Z95.1'] | rag=True | ETA 242s
+2026-04-23 21:50:41,094 [INFO] Agent.ICD10Coder — [13/19] #90 | codes=['I50.9', 'I25.1', 'N19'] | rag=True | ETA 293s
+2026-04-23 21:51:16,819 [INFO] Agent.ICD10Coder — [14/19] #65 | codes=['I25.1', 'I50.9', 'I11.9', 'Z95.5'] | rag=True | ETA 240s
+2026-04-23 21:51:30,936 [INFO] Agent.ICD10Coder — [15/19] #12 | codes=['I50.1', 'I33.0', 'I33.0', 'E89.4', 'R20.2'] | rag=True | ETA 183s
+2026-04-23 21:51:45,967 [INFO] Agent.ICD10Coder — [16/19] #37 | codes=['I11.0', 'I50.9', 'E11.9', 'K30', 'R06.0'] | rag=True | ETA 131s
+2026-04-23 21:51:52,638 [INFO] Agent.ICD10Coder — [17/19] #40 | codes=['I25.1', 'I50.0'] | rag=True | ETA 83s
+2026-04-23 21:52:19,151 [INFO] Agent.ICD10Coder — [18/19] #76 | codes=['I20.0', 'I25.11', 'I11.0', 'I10'] | rag=True | ETA 41s
+2026-04-23 21:52:35,734 [INFO] Agent.ICD10Coder — [19/19] #92 | codes=['I11.0'] | rag=True | ETA 0s
+2026-04-23 21:52:35,735 [INFO] Agent.ICD10Coder — Batch done: 19 records in 750.3s
+2026-04-23 21:52:35,746 [INFO] ICD10_Runner — Results saved → results/icd10_gemma_4.json
+2026-04-23 21:52:35,746 [INFO] Evaluator.ICD10 — Evaluating 19 records | run=gemma-4
+2026-04-23 21:52:36,776 [INFO] Evaluator.ICD10 — Report saved → results/icd10_gemma_4_eval.json
+2026-04-23 21:52:36,776 [INFO] ICD10_Runner — 
+──────────────────────────────────────────────────
+2026-04-23 21:52:36,776 [INFO] ICD10_Runner — Running model: qwen-3.5
+2026-04-23 21:52:36,776 [INFO] ICD10_Runner — ──────────────────────────────────────────────────
+2026-04-23 21:52:36,784 [INFO] Agent.DocumentFinder — DocumentFinderAgent ready | llm=qwen-3.5 | embed=microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-23 21:52:36,788 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=qwen-3.5 | model=qwen/qwen3.5-27b
+2026-04-23 21:56:00,542 [INFO] Agent.ICD10Coder — [1/19] #96 | codes=['I50.9', 'I11.9'] | rag=True | ETA 3668s
+2026-04-23 21:58:13,965 [INFO] Agent.ICD10Coder — [2/19] #23 | codes=['I11.9', 'I35.2'] | rag=True | ETA 2866s
+2026-04-23 21:59:37,656 [INFO] Agent.ICD10Coder — [3/19] #10 | codes=['I50.9', 'A15.0', 'N18.9', 'E11.9', 'K30'] | rag=True | ETA 2245s
+2026-04-23 22:01:42,558 [INFO] Agent.ICD10Coder — [4/19] #110 | codes=['I25.1', 'K21.9'] | rag=True | ETA 2047s
+2026-04-23 22:03:52,814 [INFO] Agent.ICD10Coder — [5/19] #46 | codes=['I25.1', 'I50.1', 'I10'] | rag=True | ETA 1893s
+2026-04-23 22:06:00,770 [INFO] Agent.ICD10Coder — [6/19] #42 | codes=['I25.10', 'I10', 'E11.9', 'K21.9'] | rag=True | ETA 1742s
+2026-04-23 22:08:13,426 [INFO] Agent.ICD10Coder — [7/19] #39 | codes=['I50.9', 'E11.9', 'N18.9', 'K30'] | rag=True | ETA 1606s
+2026-04-23 22:10:24,373 [INFO] Agent.ICD10Coder — [8/19] #26 | codes=['I25.1', 'I20.9'] | rag=True | ETA 1468s
+2026-04-23 22:12:24,913 [INFO] Agent.ICD10Coder — [9/19] #22 | codes=['I50.1', 'I25.1', 'R06.0', 'K30'] | rag=True | ETA 1320s
+2026-04-23 22:14:17,777 [INFO] Agent.ICD10Coder — [10/19] #101 | codes=['I11.9'] | rag=True | ETA 1171s
+2026-04-23 22:17:15,744 [INFO] Agent.ICD10Coder — [11/19] #82 | codes=['I25.1', 'I10'] | rag=True | ETA 1076s
+2026-04-23 22:18:41,770 [INFO] Agent.ICD10Coder — [12/19] #20 | codes=['I73.9', 'Z95.1'] | rag=True | ETA 913s
+2026-04-23 22:21:37,342 [INFO] Agent.ICD10Coder — [13/19] #90 | codes=['I25.10', 'I20.9', 'N18.9'] | rag=True | ETA 803s
+2026-04-23 22:26:13,939 [INFO] Agent.ICD10Coder — [14/19] #65 | codes=['I25.1', 'I50.9', 'I11.9', 'I49.0', 'Z98.8'] | rag=True | ETA 720s
+2026-04-23 22:27:45,373 [INFO] Agent.ICD10Coder — [15/19] #12 | codes=['I50.9', 'I38.0', 'I34.0', 'E86.1', 'R20.2'] | rag=True | ETA 562s
+2026-04-23 22:29:58,024 [INFO] Agent.ICD10Coder — [16/19] #37 | codes=['I10', 'E11.9', 'R06.0', 'K30'] | rag=True | ETA 420s
+2026-04-23 22:31:56,918 [INFO] Agent.ICD10Coder — [17/19] #40 | codes=['I25.1', 'I50.9'] | rag=True | ETA 278s
+2026-04-23 22:34:16,176 [INFO] Agent.ICD10Coder — [18/19] #76 | codes=['I20.0', 'I25.1', 'I10', 'R06.0'] | rag=True | ETA 139s
+2026-04-23 22:36:28,272 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:38:05,454 [INFO] Agent.ICD10Coder — [19/19] #92 | codes=['I11.9'] | rag=True | ETA 0s
+2026-04-23 22:38:05,454 [INFO] Agent.ICD10Coder — Batch done: 19 records in 2728.7s
+2026-04-23 22:38:05,466 [INFO] ICD10_Runner — Results saved → results/icd10_qwen_3.5.json
+2026-04-23 22:38:05,467 [INFO] Evaluator.ICD10 — Evaluating 19 records | run=qwen-3.5
+2026-04-23 22:38:06,064 [INFO] Evaluator.ICD10 — Report saved → results/icd10_qwen_3.5_eval.json
+2026-04-23 22:38:06,064 [INFO] ICD10_Runner — 
+──────────────────────────────────────────────────
+2026-04-23 22:38:06,064 [INFO] ICD10_Runner — Running model: kimi-k2.5
+2026-04-23 22:38:06,064 [INFO] ICD10_Runner — ──────────────────────────────────────────────────
+2026-04-23 22:38:06,074 [INFO] Agent.DocumentFinder — DocumentFinderAgent ready | llm=kimi-k2.5 | embed=microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-23 22:38:06,078 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=kimi-k2.5 | model=moonshotai/kimi-k2.5
+2026-04-23 22:38:12,927 [WARNING] Agent.DocumentFinder — LLM attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:42:02,510 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:42:34,766 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 22:42:56,064 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 22:43:08,069 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 22:43:08,069 [INFO] Agent.ICD10Coder — [1/19] #96 | codes=[] | rag=True | ETA 5436s
+2026-04-23 22:43:51,258 [WARNING] Agent.DocumentFinder — LLM attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:44:29,557 [WARNING] Agent.DocumentFinder — LLM attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 22:45:09,820 [WARNING] Agent.DocumentFinder — LLM attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 22:45:28,334 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:46:04,294 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 22:46:52,667 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 22:47:04,673 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 22:47:04,673 [INFO] Agent.ICD10Coder — [2/19] #23 | codes=[] | rag=False | ETA 4578s
+2026-04-23 22:47:29,326 [WARNING] Agent.DocumentFinder — LLM attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:47:56,204 [WARNING] Agent.DocumentFinder — LLM attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 22:48:54,177 [WARNING] Agent.DocumentFinder — LLM attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 22:49:29,468 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:49:55,810 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 22:50:30,242 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 22:50:42,248 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 22:50:42,249 [INFO] Agent.ICD10Coder — [3/19] #10 | codes=[] | rag=False | ETA 4033s
+2026-04-23 22:51:25,511 [WARNING] Agent.DocumentFinder — LLM attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:51:51,486 [WARNING] Agent.DocumentFinder — LLM attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 22:52:38,830 [WARNING] Agent.DocumentFinder — LLM attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 22:53:24,321 [WARNING] Agent.ICD10Coder — Attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 22:54:02,088 [WARNING] Agent.ICD10Coder — Attempt 2/3: 'NoneType' object has no attribute 'strip' — retry in 6s
+2026-04-23 22:54:45,478 [WARNING] Agent.ICD10Coder — Attempt 3/3: 'NoneType' object has no attribute 'strip' — retry in 12s
+2026-04-23 22:54:57,484 [ERROR] Agent.ICD10Coder — All retries failed: 'NoneType' object has no attribute 'strip'
+2026-04-23 22:54:57,486 [INFO] Agent.ICD10Coder — [4/19] #110 | codes=[] | rag=False | ETA 3793s

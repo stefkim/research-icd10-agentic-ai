@@ -1,0 +1,12 @@
+2026-04-23 21:27:53,752 [INFO] ICD10_Runner — Mode: infer
+2026-04-23 21:27:54,144 [INFO] ICD10_Runner — Loaded 19 records from data/cppt_test_set.json
+2026-04-23 21:27:57,255 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-23 21:28:05,803 [INFO] Agent.DocumentFinder — DocumentFinderAgent ready | llm=qwen-3.5 | embed=microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext
+2026-04-23 21:28:05,804 [INFO] ICD10_Runner — DocumentFinderAgent ready | model=qwen-3.5
+2026-04-23 21:28:05,808 [INFO] Agent.ICD10Coder — ICD10CodingAgent ready | alias=qwen-3.5 | model=qwen/qwen3.5-27b
+2026-04-23 21:29:51,232 [INFO] Agent.ICD10Coder — [1/19] #96 | codes=['I11.0', 'R00.1'] | rag=True | ETA 1898s
+2026-04-23 21:30:04,383 [WARNING] Agent.DocumentFinder — LLM attempt 1/3: 'NoneType' object has no attribute 'strip' — retry in 3s
+2026-04-23 21:32:14,490 [INFO] Agent.ICD10Coder — [2/19] #23 | codes=['I35.2', 'I11.9'] | rag=True | ETA 2114s
+2026-04-23 21:34:05,800 [INFO] Agent.ICD10Coder — [3/19] #10 | codes=['I50.9', 'A15.0', 'N18.9', 'E11.9', 'K30'] | rag=True | ETA 1920s
+2026-04-23 21:35:29,972 [INFO] Agent.ICD10Coder — [4/19] #110 | codes=['I25.1', 'K21.9'] | rag=True | ETA 1666s
+2026-04-23 21:37:40,038 [INFO] Agent.ICD10Coder — [5/19] #46 | codes=['I50.1', 'I25.1', 'I10'] | rag=True | ETA 1608s

@@ -1,0 +1,3 @@
+2026-04-27 15:31:26,206 [INFO] ICD10_Runner — Mode: infer
+2026-04-27 15:31:26,985 [INFO] ICD10_Runner — Loaded 19 records from data/cppt_test_set.json
+2026-04-27 15:31:34,073 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
